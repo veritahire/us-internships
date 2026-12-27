@@ -1,11 +1,286 @@
 {
  "list": "us-internships",
  "title": "US internships and co-ops",
- "generated_at": "2026-12-26T05:50Z",
+ "generated_at": "2026-12-27T05:50Z",
  "count": 300,
  "source": "VeritaHire - live US jobs read straight from employers' own career sites, re-checked daily",
  "license": "CC BY 4.0 - credit \"VeritaHire (veritahire.com)\"",
  "jobs": [
+  {
+   "title": "Human Resources Intern",
+   "employer": "JM",
+   "location": "OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$42K–$53K",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 04:01",
+   "url": "https://veritahire.com/j/147875118"
+  },
+  {
+   "title": "2027 Summer Intern - Client Management Account Analyst, US",
+   "employer": "PIMCO",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$43.26/hr",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 04:00",
+   "url": "https://veritahire.com/j/147874268"
+  },
+  {
+   "title": "2027 MBA Summer Intern - Account Manager, US",
+   "employer": "PIMCO",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$180K",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 04:00",
+   "url": "https://veritahire.com/j/147874254"
+  },
+  {
+   "title": "Quality - Safety Intern",
+   "employer": "Taylor Corporation",
+   "location": "IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$17/hr",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 03:33",
+   "url": "https://veritahire.com/j/147824900"
+  },
+  {
+   "title": "Client Tech Summer Intern",
+   "employer": "Trinity Life Sciences",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$35/hour",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:01",
+   "url": "https://veritahire.com/j/147824763"
+  },
+  {
+   "title": "Civil Survey Intern | Rock Island, IL",
+   "employer": "IMEG",
+   "location": "Peoria, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.00-$20.00 per hour",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 02:01",
+   "url": "https://veritahire.com/j/147819825"
+  },
+  {
+   "title": "Civil Engineering Intern",
+   "employer": "IMEG",
+   "location": "Peoria, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$22.00-$24.00 per hour",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 02:01",
+   "url": "https://veritahire.com/j/147819823"
+  },
+  {
+   "title": "Upstream Weekend Bioprocess Associate Co-Op (Part-Time)",
+   "employer": "Bristol Myers Squibb",
+   "location": "MA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$24–$45/hr",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 01:00",
+   "url": "https://veritahire.com/j/147765565"
+  },
+  {
+   "title": "Summer 2027 Intern, Cell Therapy Drug Product Process Development",
+   "employer": "Bristol Myers Squibb",
+   "location": "WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$24–$45/hr",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 01:00",
+   "url": "https://veritahire.com/j/147765563"
+  },
+  {
+   "title": "Shell Assessed Internship Program 2027 - United States",
+   "employer": "Shell",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:31",
+   "url": "https://veritahire.com/j/147916693"
+  },
+  {
+   "title": "Supply Chain, Purchasing & Procurement Intern 2027",
+   "employer": "Rehlko (formerly Kohler Energy)",
+   "location": "Kohler, WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:02",
+   "url": "https://veritahire.com/j/147906211"
+  },
+  {
+   "title": "Intern",
+   "employer": "Adolfson & Peterson Construction",
+   "location": "Dallas, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:02",
+   "url": "https://veritahire.com/j/147904805"
+  },
+  {
+   "title": "Sustainability Internship",
+   "employer": "Strategic Materials",
+   "location": "WV",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:02",
+   "url": "https://veritahire.com/j/147904361"
+  },
+  {
+   "title": "Whey Ingredients Technical Services Intern",
+   "employer": "Agropur US",
+   "location": "WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:01",
+   "url": "https://veritahire.com/j/147902411"
+  },
+  {
+   "title": "Operations Intern",
+   "employer": "Agropur US",
+   "location": "SD",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:01",
+   "url": "https://veritahire.com/j/147902409"
+  },
+  {
+   "title": "Intern, Supply Chain",
+   "employer": "Endo",
+   "location": "Hobart, NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 04:06",
+   "url": "https://veritahire.com/j/147880441"
+  },
+  {
+   "title": "Summer Intern - Commercial Strategy, London (Hybrid)",
+   "employer": "Trinity Life Sciences",
+   "location": "KY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:01",
+   "url": "https://veritahire.com/j/147824769"
+  },
+  {
+   "title": "Summer Intern, Insights - London, Hybrid",
+   "employer": "Trinity Life Sciences",
+   "location": "KY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:01",
+   "url": "https://veritahire.com/j/147824768"
+  },
+  {
+   "title": "Structural Engineering Intern | Houston, TX",
+   "employer": "IMEG",
+   "location": "Dallas, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 02:01",
+   "url": "https://veritahire.com/j/147819862"
+  },
+  {
+   "title": "Mechanical Engineering Spring/Fall Co-op 2027 (Wisconsin)",
+   "employer": "Rehlko (formerly Kohler Energy)",
+   "location": "Milwaukee, WI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-27 05:02",
+   "url": "https://veritahire.com/j/147906206"
+  },
+  {
+   "title": "Emergency Management and Business Continuity Internship (Summer 2027)",
+   "employer": "American Sentinel University",
+   "location": "Media, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18/hr",
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 23:37",
+   "url": "https://veritahire.com/j/147703809"
+  },
+  {
+   "title": "Summer 2027 Business Planning and Strategic Initiatives MBA Internship | Titleist",
+   "employer": "Acushnet Holdings Corp",
+   "location": "Fairhaven, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$40/hr",
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 19:33",
+   "url": "https://veritahire.com/j/147384941"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "Walgreens",
+   "location": "Cherry Hill, NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$19.50 per hour",
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 14:55",
+   "url": "https://veritahire.com/j/147116959"
+  },
+  {
+   "title": "Fall 2027 Baking and Pastry and Culinary Arts Internship",
+   "employer": "Biltmore",
+   "location": "NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.00 hourly",
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 11:02",
+   "url": "https://veritahire.com/j/146988624"
+  },
+  {
+   "title": "Intern, AI for Material Science",
+   "employer": "Futurewei Technologies, Inc.",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18 to $59,",
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 09:55",
+   "url": "https://veritahire.com/j/146964600"
+  },
   {
    "title": "Intern, Electrical Engineering (Thermal)",
    "employer": "Invenergy",
@@ -14,7 +289,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22–$27/hr",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-26 05:02",
+   "last_confirmed": "2026-12-27 02:01",
    "url": "https://veritahire.com/j/146777735"
   },
   {
@@ -25,41 +300,107 @@
    "employment_type": "internship",
    "pay_as_posted": "$43.46–$67.40/hr",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-26 01:38",
+   "last_confirmed": "2026-12-26 21:46",
    "url": "https://veritahire.com/j/146436749"
   },
   {
-   "title": "(#R13790) Summer 2027 Internship - Phoenix, AZ - IT Service",
-   "employer": "American Sentinel University",
-   "location": "Phoenix, AZ",
+   "title": "2027 Technology Risk Management Summer Intern",
+   "employer": "Amherst Pierpont Securities LLC",
+   "location": "TX",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-26 03:32",
-   "url": "https://veritahire.com/j/146699210"
+   "last_confirmed": "2026-12-27 02:03",
+   "url": "https://veritahire.com/j/147607127"
   },
   {
-   "title": "(#R13793) Summer 2027 Internship - Phoenix, AZ - IT Service",
-   "employer": "American Sentinel University",
-   "location": "Phoenix, AZ",
+   "title": "2027 Digital Product Management & Transformation Summer Intern",
+   "employer": "Amherst Pierpont Securities LLC",
+   "location": "FL",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-26 03:32",
-   "url": "https://veritahire.com/j/146699196"
+   "last_confirmed": "2026-12-27 02:03",
+   "url": "https://veritahire.com/j/147607090"
   },
   {
-   "title": "Sales Intern - La Crosse, WI",
-   "employer": "American Sentinel University",
-   "location": "La Crosse, WI",
+   "title": "2027 Data & Analytics Summer Intern",
+   "employer": "Amherst Pierpont Securities LLC",
+   "location": "NY",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-26 03:32",
-   "url": "https://veritahire.com/j/146699181"
+   "last_confirmed": "2026-12-27 02:03",
+   "url": "https://veritahire.com/j/147607088"
+  },
+  {
+   "title": "Tax Analyst Co-Op",
+   "employer": "Cencora",
+   "location": "Remote (PA)",
+   "remote": true,
+   "employment_type": "part_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 20:41",
+   "url": "https://veritahire.com/j/147466758"
+  },
+  {
+   "title": "Intern, Operational Maintenance Technician",
+   "employer": "Cencora",
+   "location": "Roanoke, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 20:41",
+   "url": "https://veritahire.com/j/147466639"
+  },
+  {
+   "title": "Engineering Intern - MS Level",
+   "employer": "Viavi Solutions",
+   "location": "Bothell, WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-27 02:30",
+   "url": "https://veritahire.com/j/147064036"
+  },
+  {
+   "title": "Applied Heritage Internship (Summer 2027)",
+   "employer": "Biltmore",
+   "location": "NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 11:02",
+   "url": "https://veritahire.com/j/146988423"
+  },
+  {
+   "title": "Corporate HR Intern I (Summer 2027)",
+   "employer": "Mclane Company, Inc.",
+   "location": "Temple, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-26 23:11",
+   "url": "https://veritahire.com/j/146626125"
+  },
+  {
+   "title": "Software Engineering Co-Op",
+   "employer": "Viavi Solutions",
+   "location": "Bothell, WA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-27 02:30",
+   "url": "https://veritahire.com/j/147064023"
   },
   {
    "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
@@ -69,7 +410,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.90-$50.90 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 23:02",
+   "last_confirmed": "2026-12-26 20:00",
    "url": "https://veritahire.com/j/146383535"
   },
   {
@@ -80,7 +421,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$35,152.00 - $44,865.60 Annually",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:03",
+   "last_confirmed": "2026-12-26 16:07",
    "url": "https://veritahire.com/j/146249315"
   },
   {
@@ -91,7 +432,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 - $24.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:41",
+   "last_confirmed": "2026-12-26 15:44",
    "url": "https://veritahire.com/j/146236356"
   },
   {
@@ -102,7 +443,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 - $16.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:48",
    "url": "https://veritahire.com/j/146232789"
   },
   {
@@ -113,7 +454,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:48",
    "url": "https://veritahire.com/j/146232781"
   },
   {
@@ -124,7 +465,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.33 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:33",
+   "last_confirmed": "2026-12-26 15:42",
    "url": "https://veritahire.com/j/146229240"
   },
   {
@@ -135,7 +476,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.33 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:32",
+   "last_confirmed": "2026-12-26 15:42",
    "url": "https://veritahire.com/j/146229239"
   },
   {
@@ -146,7 +487,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$19.67 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:32",
+   "last_confirmed": "2026-12-26 15:42",
    "url": "https://veritahire.com/j/146229238"
   },
   {
@@ -157,7 +498,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.00 - $26.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:29",
+   "last_confirmed": "2026-12-26 15:33",
    "url": "https://veritahire.com/j/146221569"
   },
   {
@@ -168,7 +509,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:29",
+   "last_confirmed": "2026-12-26 15:33",
    "url": "https://veritahire.com/j/146221568"
   },
   {
@@ -179,7 +520,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$21.40 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:26",
+   "last_confirmed": "2026-12-26 15:38",
    "url": "https://veritahire.com/j/146220199"
   },
   {
@@ -190,7 +531,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.00 - $19.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:24",
+   "last_confirmed": "2026-12-26 15:34",
    "url": "https://veritahire.com/j/146216817"
   },
   {
@@ -201,7 +542,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.34 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:19",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146213727"
   },
   {
@@ -212,7 +553,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:19",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146213682"
   },
   {
@@ -223,7 +564,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 - $17.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:19",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146213579"
   },
   {
@@ -234,7 +575,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$28.70 - $32.70 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:15",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146208129"
   },
   {
@@ -245,7 +586,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:11",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146206517"
   },
   {
@@ -256,7 +597,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:11",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146206508"
   },
   {
@@ -267,7 +608,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$25.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:05",
+   "last_confirmed": "2026-12-26 15:15",
    "url": "https://veritahire.com/j/146201787"
   },
   {
@@ -278,7 +619,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$47,000.00 - $50,000.00 Annually",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:48",
+   "last_confirmed": "2026-12-26 14:51",
    "url": "https://veritahire.com/j/146180894"
   },
   {
@@ -289,7 +630,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:44",
+   "last_confirmed": "2026-12-26 14:56",
    "url": "https://veritahire.com/j/146178582"
   },
   {
@@ -300,7 +641,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:38",
+   "last_confirmed": "2026-12-26 14:41",
    "url": "https://veritahire.com/j/146168801"
   },
   {
@@ -311,7 +652,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$47,000.00 Annually",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:37",
+   "last_confirmed": "2026-12-26 14:40",
    "url": "https://veritahire.com/j/146168458"
   },
   {
@@ -322,7 +663,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$35–$41/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:37",
+   "last_confirmed": "2026-12-26 14:40",
    "url": "https://veritahire.com/j/146168297"
   },
   {
@@ -333,7 +674,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:27",
+   "last_confirmed": "2026-12-26 14:30",
    "url": "https://veritahire.com/j/146157536"
   },
   {
@@ -344,7 +685,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$13.75 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:24",
+   "last_confirmed": "2026-12-26 14:35",
    "url": "https://veritahire.com/j/146155989"
   },
   {
@@ -355,7 +696,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$75.32 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:17",
+   "last_confirmed": "2026-12-26 14:19",
    "url": "https://veritahire.com/j/146152984"
   },
   {
@@ -366,7 +707,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:09",
+   "last_confirmed": "2026-12-26 14:19",
    "url": "https://veritahire.com/j/146149977"
   },
   {
@@ -377,7 +718,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$16/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:08",
+   "last_confirmed": "2026-12-26 14:09",
    "url": "https://veritahire.com/j/146149868"
   },
   {
@@ -388,7 +729,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$16/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:08",
+   "last_confirmed": "2026-12-26 14:09",
    "url": "https://veritahire.com/j/146149867"
   },
   {
@@ -399,7 +740,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$16/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:08",
+   "last_confirmed": "2026-12-26 14:09",
    "url": "https://veritahire.com/j/146149866"
   },
   {
@@ -410,7 +751,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.75/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 16:42",
+   "last_confirmed": "2026-12-26 12:46",
    "url": "https://veritahire.com/j/146096763"
   },
   {
@@ -421,7 +762,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$33.50–$45.30/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:49",
+   "last_confirmed": "2026-12-26 14:55",
    "url": "https://veritahire.com/j/146082790"
   },
   {
@@ -432,7 +773,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$28 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:24",
+   "last_confirmed": "2026-12-26 11:31",
    "url": "https://veritahire.com/j/146042138"
   },
   {
@@ -443,7 +784,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$26 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:24",
+   "last_confirmed": "2026-12-26 11:31",
    "url": "https://veritahire.com/j/146042135"
   },
   {
@@ -454,7 +795,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$28 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:24",
+   "last_confirmed": "2026-12-26 11:31",
    "url": "https://veritahire.com/j/146042132"
   },
   {
@@ -465,7 +806,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.35–$24.29/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:02",
+   "last_confirmed": "2026-12-26 15:01",
    "url": "https://veritahire.com/j/146025478"
   },
   {
@@ -476,7 +817,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$21/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:25",
+   "last_confirmed": "2026-12-27 01:43",
    "url": "https://veritahire.com/j/146013282"
   },
   {
@@ -487,7 +828,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22–$25/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 14:33",
+   "last_confirmed": "2026-12-27 03:32",
    "url": "https://veritahire.com/j/146000655"
   },
   {
@@ -498,7 +839,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18–$48/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:31",
+   "last_confirmed": "2026-12-26 21:33",
    "url": "https://veritahire.com/j/145977965"
   },
   {
@@ -509,7 +850,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18–$48/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:31",
+   "last_confirmed": "2026-12-26 21:33",
    "url": "https://veritahire.com/j/145977963"
   },
   {
@@ -520,7 +861,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$27 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:02",
+   "last_confirmed": "2026-12-26 18:30",
    "url": "https://veritahire.com/j/145977229"
   },
   {
@@ -531,7 +872,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$27/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:02",
+   "last_confirmed": "2026-12-26 18:30",
    "url": "https://veritahire.com/j/145977208"
   },
   {
@@ -542,7 +883,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$40/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 16:03",
+   "last_confirmed": "2026-12-26 12:31",
    "url": "https://veritahire.com/j/145976494"
   },
   {
@@ -553,7 +894,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24–$28.50/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 14:01",
+   "last_confirmed": "2026-12-27 02:38",
    "url": "https://veritahire.com/j/145976183"
   },
   {
@@ -564,7 +905,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20–$35/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:37",
+   "last_confirmed": "2026-12-27 02:04",
    "url": "https://veritahire.com/j/145934188"
   },
   {
@@ -575,7 +916,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20–$35/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:37",
+   "last_confirmed": "2026-12-27 02:04",
    "url": "https://veritahire.com/j/145934176"
   },
   {
@@ -586,7 +927,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.14 - $28.15",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 14:31",
+   "last_confirmed": "2026-12-27 03:21",
    "url": "https://veritahire.com/j/145881628"
   },
   {
@@ -597,7 +938,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$27-$40/hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:49",
+   "last_confirmed": "2026-12-27 00:58",
    "url": "https://veritahire.com/j/145817381"
   },
   {
@@ -608,7 +949,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20 - $24 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:51",
+   "last_confirmed": "2026-12-27 01:05",
    "url": "https://veritahire.com/j/145817278"
   },
   {
@@ -619,7 +960,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$19.00/hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:30",
+   "last_confirmed": "2026-12-27 00:39",
    "url": "https://veritahire.com/j/145797585"
   },
   {
@@ -630,7 +971,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$19.00/Hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:30",
+   "last_confirmed": "2026-12-27 00:39",
    "url": "https://veritahire.com/j/145797576"
   },
   {
@@ -641,7 +982,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.50–$20/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 07:00",
+   "last_confirmed": "2026-12-27 05:00",
    "url": "https://veritahire.com/j/145742427"
   },
   {
@@ -652,7 +993,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18–$30/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 03:00",
+   "last_confirmed": "2026-12-27 05:00",
    "url": "https://veritahire.com/j/145742381"
   },
   {
@@ -663,7 +1004,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.50–$20/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 07:00",
+   "last_confirmed": "2026-12-27 05:00",
    "url": "https://veritahire.com/j/145740659"
   },
   {
@@ -674,7 +1015,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$32.50–$42/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 03:36",
+   "last_confirmed": "2026-12-27 00:22",
    "url": "https://veritahire.com/j/145740235"
   },
   {
@@ -685,7 +1026,7 @@
    "employment_type": "internship",
    "pay_as_posted": "USD 17 / hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 02:16",
+   "last_confirmed": "2026-12-26 22:42",
    "url": "https://veritahire.com/j/145717934"
   },
   {
@@ -696,7 +1037,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 02:17",
+   "last_confirmed": "2026-12-26 22:43",
    "url": "https://veritahire.com/j/145717269"
   },
   {
@@ -707,7 +1048,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 02:17",
+   "last_confirmed": "2026-12-26 22:43",
    "url": "https://veritahire.com/j/145717267"
   },
   {
@@ -718,7 +1059,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 02:17",
+   "last_confirmed": "2026-12-26 22:43",
    "url": "https://veritahire.com/j/145717265"
   },
   {
@@ -729,7 +1070,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22.14 - $25.66 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:38",
+   "last_confirmed": "2026-12-26 21:46",
    "url": "https://veritahire.com/j/145658867"
   },
   {
@@ -740,7 +1081,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22.14 - $25.66 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:38",
+   "last_confirmed": "2026-12-26 21:46",
    "url": "https://veritahire.com/j/145658866"
   },
   {
@@ -751,7 +1092,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22.14 - $25.66 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:38",
+   "last_confirmed": "2026-12-26 21:46",
    "url": "https://veritahire.com/j/145658864"
   },
   {
@@ -762,7 +1103,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$16.95 - $20.23 an hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:39",
+   "last_confirmed": "2026-12-26 21:53",
    "url": "https://veritahire.com/j/145650195"
   },
   {
@@ -773,7 +1114,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$23.30 - $28.32 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:16",
+   "last_confirmed": "2026-12-26 21:25",
    "url": "https://veritahire.com/j/145620580"
   },
   {
@@ -784,7 +1125,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$43.00 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 00:49",
+   "last_confirmed": "2026-12-26 20:58",
    "url": "https://veritahire.com/j/145563521"
   },
   {
@@ -795,7 +1136,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20–$29/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:30",
+   "last_confirmed": "2026-12-27 02:30",
    "url": "https://veritahire.com/j/145522756"
   },
   {
@@ -806,7 +1147,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$43.00 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 23:45",
+   "last_confirmed": "2026-12-26 20:03",
    "url": "https://veritahire.com/j/145472044"
   },
   {
@@ -817,7 +1158,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$16.94 - $22.28/Hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 00:37",
+   "last_confirmed": "2026-12-27 02:34",
    "url": "https://veritahire.com/j/145435193"
   },
   {
@@ -828,7 +1169,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:42",
+   "last_confirmed": "2026-12-26 19:03",
    "url": "https://veritahire.com/j/145407798"
   },
   {
@@ -839,7 +1180,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:39",
+   "last_confirmed": "2026-12-26 18:57",
    "url": "https://veritahire.com/j/145393719"
   },
   {
@@ -850,7 +1191,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:39",
+   "last_confirmed": "2026-12-26 18:57",
    "url": "https://veritahire.com/j/145393655"
   },
   {
@@ -861,7 +1202,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:39",
+   "last_confirmed": "2026-12-26 18:57",
    "url": "https://veritahire.com/j/145393588"
   },
   {
@@ -872,7 +1213,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18–$23/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:53",
+   "last_confirmed": "2026-12-26 18:08",
    "url": "https://veritahire.com/j/145305410"
   },
   {
@@ -883,7 +1224,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.50–$22.50/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:22",
+   "last_confirmed": "2026-12-26 17:40",
    "url": "https://veritahire.com/j/145302523"
   },
   {
@@ -894,7 +1235,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$23.50 / hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:10",
+   "last_confirmed": "2026-12-26 17:33",
    "url": "https://veritahire.com/j/145282789"
   },
   {
@@ -905,7 +1246,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$45.38 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:06",
+   "last_confirmed": "2026-12-26 17:20",
    "url": "https://veritahire.com/j/145256487"
   },
   {
@@ -916,7 +1257,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:42",
+   "last_confirmed": "2026-12-26 16:46",
    "url": "https://veritahire.com/j/145251908"
   },
   {
@@ -927,7 +1268,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.50 to $22.50 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:55",
+   "last_confirmed": "2026-12-26 17:08",
    "url": "https://veritahire.com/j/145251676"
   },
   {
@@ -938,8 +1279,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$19.50 to $21.50 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:55",
+   "last_confirmed": "2026-12-26 17:08",
    "url": "https://veritahire.com/j/145251675"
+  },
+  {
+   "title": "Sales Intern-Summer",
+   "employer": "Actalent",
+   "location": "Dublin, OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$45K",
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-26 16:37",
+   "url": "https://veritahire.com/j/145226422"
   },
   {
    "title": "Tax Audit Intern",
@@ -949,7 +1301,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 23:31",
+   "last_confirmed": "2026-12-26 19:40",
    "url": "https://veritahire.com/j/146417055"
   },
   {
@@ -960,7 +1312,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 23:31",
+   "last_confirmed": "2026-12-26 19:40",
    "url": "https://veritahire.com/j/146417051"
   },
   {
@@ -971,7 +1323,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 23:31",
+   "last_confirmed": "2026-12-26 19:40",
    "url": "https://veritahire.com/j/146417049"
   },
   {
@@ -982,7 +1334,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:52",
+   "last_confirmed": "2026-12-26 15:54",
    "url": "https://veritahire.com/j/146240684"
   },
   {
@@ -993,7 +1345,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:43",
    "url": "https://veritahire.com/j/146232852"
   },
   {
@@ -1004,7 +1356,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:43",
    "url": "https://veritahire.com/j/146232849"
   },
   {
@@ -1015,7 +1367,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:43",
    "url": "https://veritahire.com/j/146232833"
   },
   {
@@ -1026,7 +1378,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:33",
+   "last_confirmed": "2026-12-26 15:37",
    "url": "https://veritahire.com/j/146229264"
   },
   {
@@ -1037,7 +1389,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:31",
+   "last_confirmed": "2026-12-26 19:33",
    "url": "https://veritahire.com/j/146226480"
   },
   {
@@ -1048,7 +1400,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:31",
+   "last_confirmed": "2026-12-26 19:33",
    "url": "https://veritahire.com/j/146226479"
   },
   {
@@ -1059,7 +1411,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:24",
+   "last_confirmed": "2026-12-26 15:35",
    "url": "https://veritahire.com/j/146218252"
   },
   {
@@ -1070,7 +1422,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:19",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146213678"
   },
   {
@@ -1081,7 +1433,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:19",
+   "last_confirmed": "2026-12-26 15:24",
    "url": "https://veritahire.com/j/146213568"
   },
   {
@@ -1092,7 +1444,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:19",
+   "last_confirmed": "2026-12-26 15:24",
    "url": "https://veritahire.com/j/146213368"
   },
   {
@@ -1103,7 +1455,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:18",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146213082"
   },
   {
@@ -1114,7 +1466,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:18",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146213081"
   },
   {
@@ -1125,7 +1477,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:11",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146206540"
   },
   {
@@ -1136,7 +1488,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:11",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146206538"
   },
   {
@@ -1147,7 +1499,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:11",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146206535"
   },
   {
@@ -1158,7 +1510,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:11",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/146206419"
   },
   {
@@ -1169,7 +1521,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:09",
+   "last_confirmed": "2026-12-26 15:11",
    "url": "https://veritahire.com/j/146204592"
   },
   {
@@ -1180,7 +1532,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:09",
+   "last_confirmed": "2026-12-26 15:11",
    "url": "https://veritahire.com/j/146204572"
   },
   {
@@ -1191,7 +1543,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:06",
+   "last_confirmed": "2026-12-26 15:17",
    "url": "https://veritahire.com/j/146202086"
   },
   {
@@ -1202,7 +1554,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:05",
+   "last_confirmed": "2026-12-26 15:16",
    "url": "https://veritahire.com/j/146201231"
   },
   {
@@ -1213,7 +1565,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 19:03",
+   "last_confirmed": "2026-12-26 15:10",
    "url": "https://veritahire.com/j/146199895"
   },
   {
@@ -1224,7 +1576,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:55",
+   "last_confirmed": "2026-12-26 15:06",
    "url": "https://veritahire.com/j/146188341"
   },
   {
@@ -1235,7 +1587,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:54",
+   "last_confirmed": "2026-12-26 15:05",
    "url": "https://veritahire.com/j/146186964"
   },
   {
@@ -1246,7 +1598,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:27",
+   "last_confirmed": "2026-12-26 14:30",
    "url": "https://veritahire.com/j/146157612"
   },
   {
@@ -1257,7 +1609,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:27",
+   "last_confirmed": "2026-12-26 14:30",
    "url": "https://veritahire.com/j/146157591"
   },
   {
@@ -1268,7 +1620,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:25",
+   "last_confirmed": "2026-12-26 14:29",
    "url": "https://veritahire.com/j/146156682"
   },
   {
@@ -1279,7 +1631,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 18:24",
+   "last_confirmed": "2026-12-26 14:35",
    "url": "https://veritahire.com/j/146155907"
   },
   {
@@ -1290,7 +1642,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 17:54",
+   "last_confirmed": "2026-12-26 13:59",
    "url": "https://veritahire.com/j/146137697"
   },
   {
@@ -1301,7 +1653,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 17:40",
+   "last_confirmed": "2026-12-26 13:51",
    "url": "https://veritahire.com/j/146131484"
   },
   {
@@ -1312,30 +1664,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 17:00",
+   "last_confirmed": "2026-12-27 03:30",
    "url": "https://veritahire.com/j/146098025"
-  },
-  {
-   "title": "Bachelors Intern",
-   "employer": "Ssi (us) Inc",
-   "location": "Sewell, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:19",
-   "url": "https://veritahire.com/j/146036584"
-  },
-  {
-   "title": "Maintenance Intern (1st Shift) - Broken Bow, OK",
-   "employer": "Ssi (us) Inc",
-   "location": "Broken Bow, OK",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:19",
-   "url": "https://veritahire.com/j/146036294"
   },
   {
    "title": "Intern - Warehousing & Inventory Control",
@@ -1345,7 +1675,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:18",
+   "last_confirmed": "2026-12-26 11:52",
    "url": "https://veritahire.com/j/146036173"
   },
   {
@@ -1356,7 +1686,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:18",
+   "last_confirmed": "2026-12-26 11:52",
    "url": "https://veritahire.com/j/146036172"
   },
   {
@@ -1367,7 +1697,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:18",
+   "last_confirmed": "2026-12-26 11:52",
    "url": "https://veritahire.com/j/146036170"
   },
   {
@@ -1378,7 +1708,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 15:12",
+   "last_confirmed": "2026-12-26 11:26",
    "url": "https://veritahire.com/j/146034310"
   },
   {
@@ -1389,7 +1719,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:31",
+   "last_confirmed": "2026-12-26 21:33",
    "url": "https://veritahire.com/j/145977962"
   },
   {
@@ -1400,7 +1730,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 14:01",
+   "last_confirmed": "2026-12-27 02:38",
    "url": "https://veritahire.com/j/145976182"
   },
   {
@@ -1411,7 +1741,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 13:39",
+   "last_confirmed": "2026-12-26 09:44",
    "url": "https://veritahire.com/j/145968359"
   },
   {
@@ -1422,7 +1752,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 13:14",
+   "last_confirmed": "2026-12-27 05:28",
    "url": "https://veritahire.com/j/145949486"
   },
   {
@@ -1433,7 +1763,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 13:12",
+   "last_confirmed": "2026-12-27 05:19",
    "url": "https://veritahire.com/j/145947671"
   },
   {
@@ -1444,7 +1774,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 13:08",
+   "last_confirmed": "2026-12-27 05:21",
    "url": "https://veritahire.com/j/145945456"
   },
   {
@@ -1455,7 +1785,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 13:08",
+   "last_confirmed": "2026-12-27 05:21",
    "url": "https://veritahire.com/j/145945455"
   },
   {
@@ -1466,7 +1796,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 13:01",
+   "last_confirmed": "2026-12-27 03:01",
    "url": "https://veritahire.com/j/145940420"
   },
   {
@@ -1477,7 +1807,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:30",
+   "last_confirmed": "2026-12-26 18:00",
    "url": "https://veritahire.com/j/145939854"
   },
   {
@@ -1488,7 +1818,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:30",
+   "last_confirmed": "2026-12-26 18:00",
    "url": "https://veritahire.com/j/145939850"
   },
   {
@@ -1499,7 +1829,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 14:00",
+   "last_confirmed": "2026-12-26 10:30",
    "url": "https://veritahire.com/j/145935310"
   },
   {
@@ -1510,7 +1840,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 11:00",
+   "last_confirmed": "2026-12-27 03:02",
    "url": "https://veritahire.com/j/145883034"
   },
   {
@@ -1521,7 +1851,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 10:35",
+   "last_confirmed": "2026-12-27 02:55",
    "url": "https://veritahire.com/j/145881546"
   },
   {
@@ -1532,7 +1862,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 10:27",
+   "last_confirmed": "2026-12-27 02:44",
    "url": "https://veritahire.com/j/145874101"
   },
   {
@@ -1543,7 +1873,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 10:27",
+   "last_confirmed": "2026-12-27 02:44",
    "url": "https://veritahire.com/j/145874084"
   },
   {
@@ -1554,7 +1884,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 10:16",
+   "last_confirmed": "2026-12-27 02:34",
    "url": "https://veritahire.com/j/145872154"
   },
   {
@@ -1565,7 +1895,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 09:49",
+   "last_confirmed": "2026-12-27 01:55",
    "url": "https://veritahire.com/j/145862456"
   },
   {
@@ -1576,7 +1906,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:43",
+   "last_confirmed": "2026-12-27 01:51",
    "url": "https://veritahire.com/j/145859921"
   },
   {
@@ -1587,7 +1917,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:42",
+   "last_confirmed": "2026-12-27 01:44",
    "url": "https://veritahire.com/j/145856521"
   },
   {
@@ -1598,7 +1928,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:41",
+   "last_confirmed": "2026-12-27 01:51",
    "url": "https://veritahire.com/j/145852856"
   },
   {
@@ -1609,7 +1939,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:10",
+   "last_confirmed": "2026-12-27 01:13",
    "url": "https://veritahire.com/j/145835495"
   },
   {
@@ -1620,7 +1950,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:00",
+   "last_confirmed": "2026-12-27 01:09",
    "url": "https://veritahire.com/j/145828139"
   },
   {
@@ -1631,7 +1961,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:01",
+   "last_confirmed": "2026-12-27 01:04",
    "url": "https://veritahire.com/j/145821443"
   },
   {
@@ -1642,7 +1972,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:50",
+   "last_confirmed": "2026-12-27 00:52",
    "url": "https://veritahire.com/j/145816551"
   },
   {
@@ -1653,7 +1983,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:50",
+   "last_confirmed": "2026-12-27 00:52",
    "url": "https://veritahire.com/j/145816550"
   },
   {
@@ -1664,7 +1994,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 04:24",
+   "last_confirmed": "2026-12-27 00:29",
    "url": "https://veritahire.com/j/145793747"
   },
   {
@@ -1675,7 +2005,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 02:40",
+   "last_confirmed": "2026-12-26 23:09",
    "url": "https://veritahire.com/j/145778650"
   },
   {
@@ -1686,7 +2016,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 03:43",
+   "last_confirmed": "2026-12-26 23:48",
    "url": "https://veritahire.com/j/145761866"
   },
   {
@@ -1708,7 +2038,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:47",
+   "last_confirmed": "2026-12-26 22:01",
    "url": "https://veritahire.com/j/145670392"
   },
   {
@@ -1719,7 +2049,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:39",
+   "last_confirmed": "2026-12-26 21:47",
    "url": "https://veritahire.com/j/145657713"
   },
   {
@@ -1730,7 +2060,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:27",
+   "last_confirmed": "2026-12-26 21:33",
    "url": "https://veritahire.com/j/145623000"
   },
   {
@@ -1741,7 +2071,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:22",
+   "last_confirmed": "2026-12-26 21:33",
    "url": "https://veritahire.com/j/145622342"
   },
   {
@@ -1752,7 +2082,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 02:24",
+   "last_confirmed": "2026-12-26 23:25",
    "url": "https://veritahire.com/j/145622118"
   },
   {
@@ -1763,7 +2093,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:18",
+   "last_confirmed": "2026-12-26 21:30",
    "url": "https://veritahire.com/j/145621411"
   },
   {
@@ -1774,7 +2104,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:15",
+   "last_confirmed": "2026-12-26 21:20",
    "url": "https://veritahire.com/j/145615580"
   },
   {
@@ -1785,7 +2115,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:15",
+   "last_confirmed": "2026-12-26 21:20",
    "url": "https://veritahire.com/j/145615481"
   },
   {
@@ -1796,7 +2126,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 01:02",
+   "last_confirmed": "2026-12-26 21:09",
    "url": "https://veritahire.com/j/145578114"
   },
   {
@@ -1807,7 +2137,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 00:46",
+   "last_confirmed": "2026-12-26 20:49",
    "url": "https://veritahire.com/j/145557342"
   },
   {
@@ -1818,7 +2148,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 00:44",
+   "last_confirmed": "2026-12-26 20:48",
    "url": "https://veritahire.com/j/145552649"
   },
   {
@@ -1829,7 +2159,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 00:07",
+   "last_confirmed": "2026-12-26 20:20",
    "url": "https://veritahire.com/j/145481604"
   },
   {
@@ -1840,7 +2170,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 00:33",
+   "last_confirmed": "2026-12-26 22:03",
    "url": "https://veritahire.com/j/145431269"
   },
   {
@@ -1851,7 +2181,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:41",
+   "last_confirmed": "2026-12-26 18:57",
    "url": "https://veritahire.com/j/145404971"
   },
   {
@@ -1862,7 +2192,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 22:39",
+   "last_confirmed": "2026-12-26 18:56",
    "url": "https://veritahire.com/j/145389639"
   },
   {
@@ -1873,7 +2203,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:30",
+   "last_confirmed": "2026-12-27 01:42",
    "url": "https://veritahire.com/j/145386260"
   },
   {
@@ -1884,7 +2214,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:30",
+   "last_confirmed": "2026-12-27 01:42",
    "url": "https://veritahire.com/j/145386259"
   },
   {
@@ -1895,41 +2225,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 05:30",
+   "last_confirmed": "2026-12-27 01:42",
    "url": "https://veritahire.com/j/145386257"
-  },
-  {
-   "title": "Brand Program Intern",
-   "employer": "Global Partners LP (Alltown, Miller Convenience)",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 02:02",
-   "url": "https://veritahire.com/j/145364374"
-  },
-  {
-   "title": "Oracle Support Intern",
-   "employer": "Global Partners LP (Alltown, Miller Convenience)",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 02:02",
-   "url": "https://veritahire.com/j/145364373"
-  },
-  {
-   "title": "HR Intern",
-   "employer": "Global Partners LP (Alltown, Miller Convenience)",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 02:02",
-   "url": "https://veritahire.com/j/145364372"
   },
   {
    "title": "Summer 2027 - Payment Services (Fraud) Internship",
@@ -1939,7 +2236,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:59",
+   "last_confirmed": "2026-12-26 18:12",
    "url": "https://veritahire.com/j/145345351"
   },
   {
@@ -1950,7 +2247,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:59",
+   "last_confirmed": "2026-12-26 18:12",
    "url": "https://veritahire.com/j/145345350"
   },
   {
@@ -1961,7 +2258,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:59",
+   "last_confirmed": "2026-12-26 18:12",
    "url": "https://veritahire.com/j/145345349"
   },
   {
@@ -1972,7 +2269,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:58",
+   "last_confirmed": "2026-12-26 18:11",
    "url": "https://veritahire.com/j/145341376"
   },
   {
@@ -1983,7 +2280,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:54",
+   "last_confirmed": "2026-12-26 18:08",
    "url": "https://veritahire.com/j/145332355"
   },
   {
@@ -1994,7 +2291,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:53",
+   "last_confirmed": "2026-12-26 18:07",
    "url": "https://veritahire.com/j/145305420"
   },
   {
@@ -2005,7 +2302,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:10",
+   "last_confirmed": "2026-12-26 17:33",
    "url": "https://veritahire.com/j/145283334"
   },
   {
@@ -2016,7 +2313,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:08",
+   "last_confirmed": "2026-12-26 17:31",
    "url": "https://veritahire.com/j/145264656"
   },
   {
@@ -2027,7 +2324,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:08",
+   "last_confirmed": "2026-12-26 17:31",
    "url": "https://veritahire.com/j/145264644"
   },
   {
@@ -2038,7 +2335,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:08",
+   "last_confirmed": "2026-12-26 17:31",
    "url": "https://veritahire.com/j/145264643"
   },
   {
@@ -2049,19 +2346,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 21:07",
+   "last_confirmed": "2026-12-26 17:29",
    "url": "https://veritahire.com/j/145259896"
-  },
-  {
-   "title": "Sales Intern-Summer",
-   "employer": "Actalent",
-   "location": "Dublin, OH",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:27",
-   "url": "https://veritahire.com/j/145227168"
   },
   {
    "title": "Pharmacy Technician Intern - $22hr",
@@ -2071,7 +2357,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:27",
+   "last_confirmed": "2026-12-26 16:37",
    "url": "https://veritahire.com/j/145227006"
   },
   {
@@ -2082,7 +2368,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-25 20:26",
+   "last_confirmed": "2026-12-26 16:39",
    "url": "https://veritahire.com/j/145209830"
   },
   {
@@ -2093,7 +2379,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.50/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:51",
+   "last_confirmed": "2026-12-26 15:54",
    "url": "https://veritahire.com/j/145191587"
   },
   {
@@ -2104,7 +2390,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.50/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:51",
+   "last_confirmed": "2026-12-26 15:54",
    "url": "https://veritahire.com/j/145191494"
   },
   {
@@ -2115,7 +2401,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.40–$20.10/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:26",
+   "last_confirmed": "2026-12-26 15:36",
    "url": "https://veritahire.com/j/145157918"
   },
   {
@@ -2126,7 +2412,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.40–$20.10/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:26",
+   "last_confirmed": "2026-12-26 15:36",
    "url": "https://veritahire.com/j/145157917"
   },
   {
@@ -2137,7 +2423,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$23.06/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:18",
+   "last_confirmed": "2026-12-26 15:23",
    "url": "https://veritahire.com/j/145148624"
   },
   {
@@ -2148,7 +2434,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$38K–$57K",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:10",
+   "last_confirmed": "2026-12-26 15:22",
    "url": "https://veritahire.com/j/145118251"
   },
   {
@@ -2159,7 +2445,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$38K–$57K",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:10",
+   "last_confirmed": "2026-12-26 15:22",
    "url": "https://veritahire.com/j/145118214"
   },
   {
@@ -2170,19 +2456,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$38K–$57K",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:10",
+   "last_confirmed": "2026-12-26 15:22",
    "url": "https://veritahire.com/j/145118170"
-  },
-  {
-   "title": "Pharmacy Intern",
-   "employer": "Walgreens",
-   "location": "Edison, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$19.50 per hour",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 18:49",
-   "url": "https://veritahire.com/j/145103291"
   },
   {
    "title": "Software Engineering Intern",
@@ -2192,7 +2467,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$27/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 05:35",
+   "last_confirmed": "2026-12-26 21:33",
    "url": "https://veritahire.com/j/145097083"
   },
   {
@@ -2203,8 +2478,41 @@
    "employment_type": "internship",
    "pay_as_posted": "$33.50–$45.30/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 18:49",
+   "last_confirmed": "2026-12-26 14:55",
    "url": "https://veritahire.com/j/145075394"
+  },
+  {
+   "title": "Business Development and Corporate Strategy Intern",
+   "employer": "Neurocrine Biosciences",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21–$28.12/hr",
+   "first_seen": "2026-12-24",
+   "last_confirmed": "2026-12-26 09:30",
+   "url": "https://veritahire.com/j/145051052"
+  },
+  {
+   "title": "Pipeline Commercial Insights and Analytics Intern",
+   "employer": "Neurocrine Biosciences",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21–$28.12/hr",
+   "first_seen": "2026-12-24",
+   "last_confirmed": "2026-12-26 09:30",
+   "url": "https://veritahire.com/j/145051051"
+  },
+  {
+   "title": "Medicinal Chemistry Intern",
+   "employer": "Neurocrine Biosciences",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21–$28.12/hr",
+   "first_seen": "2026-12-24",
+   "last_confirmed": "2026-12-26 09:30",
+   "url": "https://veritahire.com/j/145051049"
   },
   {
    "title": "Student Community Intern (Part-time)",
@@ -2214,7 +2522,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$12.50/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 17:24",
+   "last_confirmed": "2026-12-26 13:27",
    "url": "https://veritahire.com/j/145037537"
   },
   {
@@ -2225,7 +2533,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20 per hour",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:05",
+   "last_confirmed": "2026-12-26 21:11",
    "url": "https://veritahire.com/j/144979642"
   },
   {
@@ -2236,7 +2544,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20–$27/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 13:23",
+   "last_confirmed": "2026-12-27 05:45",
    "url": "https://veritahire.com/j/144850332"
   },
   {
@@ -2247,7 +2555,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20–$27/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 13:23",
+   "last_confirmed": "2026-12-27 05:45",
    "url": "https://veritahire.com/j/144850329"
   },
   {
@@ -2258,7 +2566,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$27–$40/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 13:21",
+   "last_confirmed": "2026-12-27 05:29",
    "url": "https://veritahire.com/j/144849717"
   },
   {
@@ -2269,7 +2577,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$23.03–$29.96/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 13:07",
+   "last_confirmed": "2026-12-27 05:30",
    "url": "https://veritahire.com/j/144828572"
   },
   {
@@ -2280,19 +2588,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$22/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 17:03",
+   "last_confirmed": "2026-12-26 17:30",
    "url": "https://veritahire.com/j/144801930"
-  },
-  {
-   "title": "Operations Leadership Development Program (OLDP) Summer Intern",
-   "employer": "The Cigna Group",
-   "location": "Bloomfield, CT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$25/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-24 14:32",
-   "url": "https://veritahire.com/j/144740805"
   },
   {
    "title": "Media Intelligence Internship",
@@ -2302,7 +2599,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20 per hour",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:31",
+   "last_confirmed": "2026-12-27 02:46",
    "url": "https://veritahire.com/j/144736172"
   },
   {
@@ -2313,7 +2610,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:18",
+   "last_confirmed": "2026-12-27 02:33",
    "url": "https://veritahire.com/j/144734494"
   },
   {
@@ -2324,7 +2621,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22–$30/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:17",
+   "last_confirmed": "2026-12-27 02:35",
    "url": "https://veritahire.com/j/144734330"
   },
   {
@@ -2335,7 +2632,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$25.18 - $35.19",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 14:31",
+   "last_confirmed": "2026-12-27 03:21",
    "url": "https://veritahire.com/j/144732960"
   },
   {
@@ -2346,7 +2643,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22.66 - $31.67",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 14:31",
+   "last_confirmed": "2026-12-27 03:21",
    "url": "https://veritahire.com/j/144732955"
   },
   {
@@ -2357,7 +2654,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22 - $34.10",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 09:47",
+   "last_confirmed": "2026-12-27 02:00",
    "url": "https://veritahire.com/j/144713877"
   },
   {
@@ -2368,7 +2665,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22 - $34.10",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 09:47",
+   "last_confirmed": "2026-12-27 02:00",
    "url": "https://veritahire.com/j/144713876"
   },
   {
@@ -2379,7 +2676,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22 - $34.10",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 09:47",
+   "last_confirmed": "2026-12-27 02:00",
    "url": "https://veritahire.com/j/144713875"
   },
   {
@@ -2390,7 +2687,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.00 to $38.00 per hour",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:01",
+   "last_confirmed": "2026-12-27 00:08",
    "url": "https://veritahire.com/j/144612367"
   },
   {
@@ -2401,7 +2698,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.00 to $38.00 per hour",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:01",
+   "last_confirmed": "2026-12-27 00:08",
    "url": "https://veritahire.com/j/144612366"
   },
   {
@@ -2412,7 +2709,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.00 to $38.00 per hour",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:01",
+   "last_confirmed": "2026-12-27 00:08",
    "url": "https://veritahire.com/j/144612365"
   },
   {
@@ -2423,7 +2720,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.00 - $25.00",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:41",
+   "last_confirmed": "2026-12-26 23:47",
    "url": "https://veritahire.com/j/144595761"
   },
   {
@@ -2434,7 +2731,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 to $19.00 hourly",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:30",
+   "last_confirmed": "2026-12-26 23:36",
    "url": "https://veritahire.com/j/144594213"
   },
   {
@@ -2445,7 +2742,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 to $19.00 hourly",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:30",
+   "last_confirmed": "2026-12-26 23:36",
    "url": "https://veritahire.com/j/144594212"
   },
   {
@@ -2456,7 +2753,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 to $19.00 hourly",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:30",
+   "last_confirmed": "2026-12-26 23:36",
    "url": "https://veritahire.com/j/144594211"
   },
   {
@@ -2467,7 +2764,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$25–$46/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:01",
+   "last_confirmed": "2026-12-26 23:31",
    "url": "https://veritahire.com/j/144571538"
   },
   {
@@ -2478,7 +2775,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20–$25/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:30",
+   "last_confirmed": "2026-12-27 04:31",
    "url": "https://veritahire.com/j/144571218"
   },
   {
@@ -2489,7 +2786,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$21.50 - $23.50/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:10",
+   "last_confirmed": "2026-12-26 23:14",
    "url": "https://veritahire.com/j/144569857"
   },
   {
@@ -2500,7 +2797,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$25/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:32",
+   "last_confirmed": "2026-12-26 23:41",
    "url": "https://veritahire.com/j/144564000"
   },
   {
@@ -2511,7 +2808,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$25/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:32",
+   "last_confirmed": "2026-12-26 23:41",
    "url": "https://veritahire.com/j/144563873"
   },
   {
@@ -2522,8 +2819,19 @@
    "employment_type": "part_time",
    "pay_as_posted": "$18–$20/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:10",
+   "last_confirmed": "2026-12-26 23:14",
    "url": "https://veritahire.com/j/144555409"
+  },
+  {
+   "title": "Mechanical Designer Intern",
+   "employer": "Crane Company",
+   "location": "Lynnwood, WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$26–$31/hr",
+   "first_seen": "2026-12-24",
+   "last_confirmed": "2026-12-26 22:33",
+   "url": "https://veritahire.com/j/144551897"
   },
   {
    "title": "Intern/RN",
@@ -2533,7 +2841,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$31.16/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:48",
+   "last_confirmed": "2026-12-26 23:03",
    "url": "https://veritahire.com/j/144550923"
   },
   {
@@ -2544,7 +2852,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$20/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 15:01",
+   "last_confirmed": "2026-12-26 15:01",
    "url": "https://veritahire.com/j/144549280"
   },
   {
@@ -2555,96 +2863,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$21–$36/hr",
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:38",
+   "last_confirmed": "2026-12-26 23:02",
    "url": "https://veritahire.com/j/144543309"
-  },
-  {
-   "title": "Local News Intern",
-   "employer": "QGenda",
-   "location": "Westbrook, ME",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 00:32",
-   "url": "https://veritahire.com/j/144542668"
-  },
-  {
-   "title": "Data Scientist (Summer 2027 Internship)",
-   "employer": "Motorola Solutions",
-   "location": "Schaumburg, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$24–$26/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:02",
-   "url": "https://veritahire.com/j/144499984"
-  },
-  {
-   "title": "University Intern-US",
-   "employer": "The Resort At Pelican Hill",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18.31–$21.55/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:11",
-   "url": "https://veritahire.com/j/144489411"
-  },
-  {
-   "title": "Student Intern 3- Transportation and Natural Resources",
-   "employer": "Travis County",
-   "location": "Austin, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$43K",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:52",
-   "url": "https://veritahire.com/j/144474848"
-  },
-  {
-   "title": "Intern, Clinical Pharmacist Year 1",
-   "employer": "Sutter Health",
-   "location": "Roseville, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$36/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:41",
-   "url": "https://veritahire.com/j/144436637"
-  },
-  {
-   "title": "Retail Management Internship (Stores) | Cedar Hill, TX - Summer 2027",
-   "employer": "TJX Companies",
-   "location": "Cedar Hill, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.00 per hour",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:27",
-   "url": "https://veritahire.com/j/144422609"
-  },
-  {
-   "title": "Retail Management Internship (Stores) | Grand Prairie, TX - Summer 2027",
-   "employer": "TJX Companies",
-   "location": "Grand Prairie, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.00 per hour",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:27",
-   "url": "https://veritahire.com/j/144422582"
-  },
-  {
-   "title": "Retail Management Internship (Stores) | Batavia, IL - Summer 2027",
-   "employer": "TJX Companies",
-   "location": "Batavia, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.00 per hour",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:27",
-   "url": "https://veritahire.com/j/144420993"
   },
   {
    "title": "Management Internship",
@@ -2654,7 +2874,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:51",
+   "last_confirmed": "2026-12-26 15:54",
    "url": "https://veritahire.com/j/145190772"
   },
   {
@@ -2665,7 +2885,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:43",
    "url": "https://veritahire.com/j/145187850"
   },
   {
@@ -2676,7 +2896,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:39",
+   "last_confirmed": "2026-12-26 15:43",
    "url": "https://veritahire.com/j/145186969"
   },
   {
@@ -2687,7 +2907,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:41",
+   "last_confirmed": "2026-12-26 15:51",
    "url": "https://veritahire.com/j/145176962"
   },
   {
@@ -2698,7 +2918,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 23:30",
+   "last_confirmed": "2026-12-27 03:01",
    "url": "https://veritahire.com/j/145172171"
   },
   {
@@ -2709,7 +2929,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:40",
+   "last_confirmed": "2026-12-26 18:40",
    "url": "https://veritahire.com/j/145170006"
   },
   {
@@ -2720,7 +2940,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 19:22",
+   "last_confirmed": "2026-12-26 15:26",
    "url": "https://veritahire.com/j/145154028"
   },
   {
@@ -2731,7 +2951,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 18:31",
+   "last_confirmed": "2026-12-26 14:33",
    "url": "https://veritahire.com/j/145087273"
   },
   {
@@ -2742,7 +2962,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 18:26",
+   "last_confirmed": "2026-12-26 14:30",
    "url": "https://veritahire.com/j/145085331"
   },
   {
@@ -2753,7 +2973,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 17:55",
+   "last_confirmed": "2026-12-26 13:59",
    "url": "https://veritahire.com/j/145050392"
   },
   {
@@ -2764,7 +2984,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 17:34",
+   "last_confirmed": "2026-12-26 13:38",
    "url": "https://veritahire.com/j/145037587"
   },
   {
@@ -2775,7 +2995,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 22:32",
+   "last_confirmed": "2026-12-27 02:39",
    "url": "https://veritahire.com/j/144964566"
   },
   {
@@ -2797,7 +3017,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 14:42",
+   "last_confirmed": "2026-12-26 10:52",
    "url": "https://veritahire.com/j/144899264"
   },
   {
@@ -2808,7 +3028,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 17:31",
+   "last_confirmed": "2026-12-27 03:00",
    "url": "https://veritahire.com/j/144837753"
   },
   {
@@ -2819,7 +3039,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 00:31",
+   "last_confirmed": "2026-12-26 20:30",
    "url": "https://veritahire.com/j/144829912"
   },
   {
@@ -2830,7 +3050,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 00:31",
+   "last_confirmed": "2026-12-26 20:30",
    "url": "https://veritahire.com/j/144829909"
   },
   {
@@ -2841,7 +3061,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 05:34",
+   "last_confirmed": "2026-12-27 02:03",
    "url": "https://veritahire.com/j/144822501"
   },
   {
@@ -2852,7 +3072,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:57",
+   "last_confirmed": "2026-12-27 03:06",
    "url": "https://veritahire.com/j/144756530"
   },
   {
@@ -2863,7 +3083,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:57",
+   "last_confirmed": "2026-12-27 03:06",
    "url": "https://veritahire.com/j/144756529"
   },
   {
@@ -2874,7 +3094,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:57",
+   "last_confirmed": "2026-12-27 03:06",
    "url": "https://veritahire.com/j/144756528"
   },
   {
@@ -2885,7 +3105,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:32",
+   "last_confirmed": "2026-12-27 02:46",
    "url": "https://veritahire.com/j/144736808"
   },
   {
@@ -2896,7 +3116,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 10:27",
+   "last_confirmed": "2026-12-27 02:45",
    "url": "https://veritahire.com/j/144735408"
   },
   {
@@ -2907,7 +3127,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 09:53",
+   "last_confirmed": "2026-12-27 02:05",
    "url": "https://veritahire.com/j/144715261"
   },
   {
@@ -2918,7 +3138,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 05:04",
+   "last_confirmed": "2026-12-27 01:16",
    "url": "https://veritahire.com/j/144675760"
   },
   {
@@ -2929,7 +3149,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 05:00",
+   "last_confirmed": "2026-12-27 01:09",
    "url": "https://veritahire.com/j/144673507"
   },
   {
@@ -2940,7 +3160,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:50",
+   "last_confirmed": "2026-12-27 00:59",
    "url": "https://veritahire.com/j/144668583"
   },
   {
@@ -2951,7 +3171,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 05:00",
+   "last_confirmed": "2026-12-27 01:03",
    "url": "https://veritahire.com/j/144668003"
   },
   {
@@ -2962,7 +3182,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:37",
+   "last_confirmed": "2026-12-27 00:39",
    "url": "https://veritahire.com/j/144654933"
   },
   {
@@ -2973,7 +3193,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:40",
+   "last_confirmed": "2026-12-27 00:50",
    "url": "https://veritahire.com/j/144654159"
   },
   {
@@ -2984,7 +3204,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:40",
+   "last_confirmed": "2026-12-27 00:50",
    "url": "https://veritahire.com/j/144654154"
   },
   {
@@ -2995,7 +3215,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:32",
+   "last_confirmed": "2026-12-27 00:40",
    "url": "https://veritahire.com/j/144652434"
   },
   {
@@ -3006,7 +3226,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:41",
+   "last_confirmed": "2026-12-27 01:02",
    "url": "https://veritahire.com/j/144628258"
   },
   {
@@ -3017,7 +3237,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:41",
+   "last_confirmed": "2026-12-27 01:02",
    "url": "https://veritahire.com/j/144628212"
   },
   {
@@ -3028,7 +3248,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 04:02",
+   "last_confirmed": "2026-12-27 00:08",
    "url": "https://veritahire.com/j/144613716"
   },
   {
@@ -3039,7 +3259,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 14:38",
+   "last_confirmed": "2026-12-26 10:47",
    "url": "https://veritahire.com/j/144596358"
   },
   {
@@ -3050,7 +3270,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:30",
+   "last_confirmed": "2026-12-27 00:00",
    "url": "https://veritahire.com/j/144572447"
   },
   {
@@ -3061,7 +3281,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:01",
+   "last_confirmed": "2026-12-26 23:31",
    "url": "https://veritahire.com/j/144571542"
   },
   {
@@ -3072,239 +3292,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 03:09",
+   "last_confirmed": "2026-12-26 23:14",
    "url": "https://veritahire.com/j/144559378"
   },
   {
-   "title": "WISN Spring Intern",
-   "employer": "QGenda",
-   "location": "Milwaukee, WI",
+   "title": "Industrial Engineering Co-Op",
+   "employer": "Aprilaire",
+   "location": "Poynette, WI",
    "remote": false,
-   "employment_type": "internship",
+   "employment_type": null,
    "pay_as_posted": null,
    "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 00:32",
-   "url": "https://veritahire.com/j/144542706"
-  },
-  {
-   "title": "Audience Team Intern - Summer 2027",
-   "employer": "QGenda",
-   "location": "Dallas, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 00:32",
-   "url": "https://veritahire.com/j/144542638"
-  },
-  {
-   "title": "2027 Summer Intern - Supply Chain",
-   "employer": "Papa John's",
-   "location": "Louisville, KY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:27",
-   "url": "https://veritahire.com/j/144542099"
-  },
-  {
-   "title": "PDS/FM Summer 2027 Internship - Charlotte, NC",
-   "employer": "JLL",
-   "location": "Charlotte, NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 00:31",
-   "url": "https://veritahire.com/j/144522810"
-  },
-  {
-   "title": "Undergraduate Research Intern - Minority Serving Institutions Partnership Program",
-   "employer": "Los Alamos National Laboratory",
-   "location": "Los Alamos, NM",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:16",
-   "url": "https://veritahire.com/j/144517219"
-  },
-  {
-   "title": "Post-Master's Research Intern - Minority Serving Institutions Partnership Program",
-   "employer": "Los Alamos National Laboratory",
-   "location": "Los Alamos, NM",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:16",
-   "url": "https://veritahire.com/j/144517218"
-  },
-  {
-   "title": "Graduate Research Intern - Minority Serving Institutions Partnership Program",
-   "employer": "Los Alamos National Laboratory",
-   "location": "Los Alamos, NM",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:16",
-   "url": "https://veritahire.com/j/144517209"
-  },
-  {
-   "title": "Finance & Accounting Intern (2027 Internship)",
-   "employer": "Motorola Solutions",
-   "location": "Chicago, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 02:02",
-   "url": "https://veritahire.com/j/144499982"
-  },
-  {
-   "title": "Administrative Intern",
-   "employer": "Kerberrose",
-   "location": "WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:53",
-   "url": "https://veritahire.com/j/144482731"
-  },
-  {
-   "title": "Manufacturing Engineer Intern - Fall",
-   "employer": "Ingersoll Rand",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:36",
-   "url": "https://veritahire.com/j/144482699"
-  },
-  {
-   "title": "AI SAP, COE Intern",
-   "employer": "Ingersoll Rand",
-   "location": "NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:36",
-   "url": "https://veritahire.com/j/144482695"
-  },
-  {
-   "title": "MRSGM NA Sales & Service Intern",
-   "employer": "Munich Re",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:49",
-   "url": "https://veritahire.com/j/144474284"
-  },
-  {
-   "title": "MRSGM NA Marine Claims Intern",
-   "employer": "Munich Re",
-   "location": "Schaumburg, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:49",
-   "url": "https://veritahire.com/j/144474283"
-  },
-  {
-   "title": "MRSGM NA Finance Intern",
-   "employer": "Munich Re",
-   "location": "Schaumburg, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:49",
-   "url": "https://veritahire.com/j/144474282"
-  },
-  {
-   "title": "Registered Intern Outpatient Mental Health RMHCI RCSWI RMFTI",
-   "employer": "Ellie",
-   "location": "Ponte Vedra Beach, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 15:32",
-   "url": "https://veritahire.com/j/144453578"
-  },
-  {
-   "title": "Athletic Ops Intern",
-   "employer": "Spooky Nook Sports",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:45",
-   "url": "https://veritahire.com/j/144442421"
-  },
-  {
-   "title": "Marketing Intern",
-   "employer": "Harbor Freight Tools",
-   "location": "Calabasas, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:26",
-   "url": "https://veritahire.com/j/144431541"
-  },
-  {
-   "title": "Pharmacy Intern",
-   "employer": "K-VA-T Food Stores (Food City)",
-   "location": "Whitesburg, KY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-25 16:34",
-   "url": "https://veritahire.com/j/144431243"
-  },
-  {
-   "title": "Sales Planning Intern",
-   "employer": "Guardant Health",
-   "location": "Palo Alto, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:39",
-   "url": "https://veritahire.com/j/144430598"
-  },
-  {
-   "title": "Service Engineering Intern",
-   "employer": "Guardant Health",
-   "location": "Redwood City, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:39",
-   "url": "https://veritahire.com/j/144430597"
-  },
-  {
-   "title": "Performance Analytics Intern",
-   "employer": "Guardant Health",
-   "location": "Palo Alto, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-26 01:39",
-   "url": "https://veritahire.com/j/144430596"
+   "last_confirmed": "2026-12-27 05:02",
+   "url": "https://veritahire.com/j/144592244"
   }
  ]
 }
