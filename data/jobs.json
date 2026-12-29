@@ -1,32 +1,1110 @@
 {
  "list": "us-internships",
  "title": "US internships and co-ops",
- "generated_at": "2026-12-28T05:50Z",
+ "generated_at": "2026-12-29T05:50Z",
  "count": 300,
  "source": "VeritaHire - live US jobs read straight from employers' own career sites, re-checked daily",
  "license": "CC BY 4.0 - credit \"VeritaHire (veritahire.com)\"",
  "jobs": [
   {
-   "title": "2027 Technical Sales Intern - Services (Oklahoma City, OK)",
-   "employer": "Shippensburg University of Pennsylvania",
-   "location": "Oklahoma City, OK",
+   "title": "General Manager - Cissna Park Co-op - Cissna Park, IL",
+   "employer": "Growmark, Inc.",
+   "location": "IL",
    "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$21–$30/hr",
-   "first_seen": "2026-12-28",
-   "last_confirmed": "2026-12-28 04:55",
-   "url": "https://veritahire.com/j/149104035"
+   "employment_type": "full_time",
+   "pay_as_posted": "$125K–$155K",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 05:48",
+   "url": "https://veritahire.com/j/150403985"
   },
   {
-   "title": "2027 Technical Sales Intern - Services (Maitland, FL)",
-   "employer": "Shippensburg University of Pennsylvania",
-   "location": "Maitland, FL",
+   "title": "Pharmacist Intern Behavioral Health",
+   "employer": "UnitedHealth Group",
+   "location": "Johnson City, TN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18 - $25 per hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:44",
+   "url": "https://veritahire.com/j/150358524"
+  },
+  {
+   "title": "Technology Development Program Internship",
+   "employer": "UnitedHealth Group",
+   "location": "Eden Prairie, MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.00 to $32.00 per hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:44",
+   "url": "https://veritahire.com/j/150358520"
+  },
+  {
+   "title": "Inflight Reliability Intern (Summer 2027)",
+   "employer": "Frontier Airlines",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20.00-$24.50/hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/150350635"
+  },
+  {
+   "title": "Production Management Intern- Summer 2027 (Multiple Locations)- Campus Recruiting",
+   "employer": "Hormel Foods",
+   "location": "Austin, MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$24.50/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/150349538"
+  },
+  {
+   "title": "Intern Support Technician - Communications Division - Austin, TX",
+   "employer": "Texas Department of Transportation",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$15.54–$22.77/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:13",
+   "url": "https://veritahire.com/j/150333688"
+  },
+  {
+   "title": "Human Resources Internship",
+   "employer": "Flexco",
+   "location": "Downers Grove, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20/hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:53",
+   "url": "https://veritahire.com/j/150314938"
+  },
+  {
+   "title": "Digital Marketing Internship",
+   "employer": "Flexco",
+   "location": "Downers Grove, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20/hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:53",
+   "url": "https://veritahire.com/j/150314937"
+  },
+  {
+   "title": "Pharmacy Intern Grad",
+   "employer": "Walgreens",
+   "location": "Amarillo, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$33.50–$45.30/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:47",
+   "url": "https://veritahire.com/j/150314131"
+  },
+  {
+   "title": "Pharmacy Graduate Intern (Non-US Education)",
+   "employer": "Walgreens",
+   "location": "Newberg, OR",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$33.50–$45.30/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:47",
+   "url": "https://veritahire.com/j/150314013"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "Walgreens",
+   "location": "Statesboro, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$19.50/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:47",
+   "url": "https://veritahire.com/j/150314039"
+  },
+  {
+   "title": "Space Food Systems Intern",
+   "employer": "Vast",
+   "location": "Long Beach, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$30–$35/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:38",
+   "url": "https://veritahire.com/j/150267678"
+  },
+  {
+   "title": "Engineering Co-Op",
+   "employer": "Thermo Fisher Scientific",
+   "location": "Allentown, PA",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": "$21–$22/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:36",
+   "url": "https://veritahire.com/j/150267255"
+  },
+  {
+   "title": "Engineering Internship",
+   "employer": "Conagra Brands",
+   "location": "Russellville, AR",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20–$28/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:30",
+   "url": "https://veritahire.com/j/150256478"
+  },
+  {
+   "title": "Future Capabilities & Strategy Intern, Summer 2027",
+   "employer": "BAE Systems",
+   "location": "Broomfield, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$26.50–$37.75/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:04",
+   "url": "https://veritahire.com/j/150240301"
+  },
+  {
+   "title": "Viticulture Internship 2027 - Rombauer Vineyards",
+   "employer": "E. & J. Gallo Winery",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25.50–$26.50/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:45",
+   "url": "https://veritahire.com/j/150219792"
+  },
+  {
+   "title": "Safety Analysis Intern",
+   "employer": "X-energy",
+   "location": "MD",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:03",
+   "url": "https://veritahire.com/j/150189616"
+  },
+  {
+   "title": "Commercial Strategy & Ops Intern",
+   "employer": "X-energy",
+   "location": "Rockville, MD",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:03",
+   "url": "https://veritahire.com/j/150189651"
+  },
+  {
+   "title": "Operations Intern",
+   "employer": "X-energy",
+   "location": "Oak Ridge, TN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:03",
+   "url": "https://veritahire.com/j/150189609"
+  },
+  {
+   "title": "Operations Finance Intern",
+   "employer": "Carpenter Technology",
+   "location": "Latrobe, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20–$23/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:01",
+   "url": "https://veritahire.com/j/150180568"
+  },
+  {
+   "title": "Design Engineer Intern",
+   "employer": "Carpenter Technology",
+   "location": "Latrobe, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$22–$26/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:01",
+   "url": "https://veritahire.com/j/150180574"
+  },
+  {
+   "title": "Mechanical Engineering Intern",
+   "employer": "Carpenter Technology",
+   "location": "Reading, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$22–$26/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:01",
+   "url": "https://veritahire.com/j/150180579"
+  },
+  {
+   "title": "Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027",
+   "employer": "NVIDIA USA",
+   "location": "CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$38–$94/hr",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 00:31",
+   "url": "https://veritahire.com/j/150164506"
+  },
+  {
+   "title": "Pharmacy Pre-Grad Intern - WM",
+   "employer": "Ssi (us) Inc",
+   "location": "Vancouver, WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.0 - $36.0 per hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 00:25",
+   "url": "https://veritahire.com/j/150158551"
+  },
+  {
+   "title": "Pharmacy Grad Intern (Hrly) - $40,000 Sign On Bonus (2027 Grad Sign On Program)",
+   "employer": "Ssi (us) Inc",
+   "location": "Owatonna, MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.0 - $37.0 per hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 00:24",
+   "url": "https://veritahire.com/j/150158454"
+  },
+  {
+   "title": "Pharmacy Grad Intern (Hrly) - $25,000 Sign On Bonus (2027 Grad Sign On Program)",
+   "employer": "Ssi (us) Inc",
+   "location": "Cambridge, MD",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.0 - $37.0 per hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 00:24",
+   "url": "https://veritahire.com/j/150158433"
+  },
+  {
+   "title": "Software Application Developer Intern for GOES-R Series Satellites",
+   "employer": "Trinzic",
+   "location": "Silver Spring, MD",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$19.86 to $29.81/hour",
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 00:16",
+   "url": "https://veritahire.com/j/150157295"
+  },
+  {
+   "title": "Counterparty Risk Management Intern - Summer 2027",
+   "employer": "Rocket Companies",
+   "location": "Detroit, MI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:57",
+   "url": "https://veritahire.com/j/150365362"
+  },
+  {
+   "title": "Culinary Internship Program Manager",
+   "employer": "Ccarc, Inc.",
+   "location": "Berlin, CT",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:53",
+   "url": "https://veritahire.com/j/150362974"
+  },
+  {
+   "title": "Intern-Marketing & Communications",
+   "employer": "Itc Holdings Corp.",
+   "location": "Novi, MI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:49",
+   "url": "https://veritahire.com/j/150360396"
+  },
+  {
+   "title": "Summer Internship: Solutions Engineering",
+   "employer": "Cologix",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:41",
+   "url": "https://veritahire.com/j/150355173"
+  },
+  {
+   "title": "Summer Internship - IT Helpdesk",
+   "employer": "Cologix",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:41",
+   "url": "https://veritahire.com/j/150355151"
+  },
+  {
+   "title": "Summer Internship - Billing Financial Systems",
+   "employer": "Cologix",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:41",
+   "url": "https://veritahire.com/j/150355131"
+  },
+  {
+   "title": "Document Control / Environmental Health & Safety (EHS) Intern",
+   "employer": "Vobev",
+   "location": "UT",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/150350294"
+  },
+  {
+   "title": "Management Internship",
+   "employer": "Menards",
+   "location": "INDEPENDENCE, MO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/150350187"
+  },
+  {
+   "title": "Intern & Co-op - Electrical/Controls Engineer - Whitehall, MI (2027)",
+   "employer": "Howmet Aerospace",
+   "location": "Whitehall, MI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:33",
+   "url": "https://veritahire.com/j/150346576"
+  },
+  {
+   "title": "Intern: Warehouse Associate",
+   "employer": "EquipmentShare",
+   "location": "Columbia, MO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 04:12",
+   "url": "https://veritahire.com/j/150333129"
+  },
+  {
+   "title": "Medical Assistant Internship",
+   "employer": "Latham Centers, Inc.",
+   "location": "Brewster, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:59",
+   "url": "https://veritahire.com/j/150318480"
+  },
+  {
+   "title": "Project Management Intern",
+   "employer": "Springs Window Fashions",
+   "location": "Middleton, WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:54",
+   "url": "https://veritahire.com/j/150315541"
+  },
+  {
+   "title": "Intern, Business Performance",
+   "employer": "Goto Foods",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:46",
+   "url": "https://veritahire.com/j/150313675"
+  },
+  {
+   "title": "Intern, Supply Chain",
+   "employer": "Goto Foods",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:46",
+   "url": "https://veritahire.com/j/150313670"
+  },
+  {
+   "title": "Intern, Training",
+   "employer": "Goto Foods",
+   "location": "Atlanta, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:46",
+   "url": "https://veritahire.com/j/150313660"
+  },
+  {
+   "title": "BSH (Bosch) Intern, Credit",
+   "employer": "BSH Home Appliances (Thermador, Bosch, Gaggenau)",
+   "location": "Irvine, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:39",
+   "url": "https://veritahire.com/j/150309686"
+  },
+  {
+   "title": "Intern- Marketing",
+   "employer": "Orrstown Bank",
+   "location": "Harrisburg, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/150308504"
+  },
+  {
+   "title": "Student Intern- Performance Measurement & Improvement",
+   "employer": "Blue Cross Blue Shield of Massachusetts",
+   "location": "Boston, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/150307709"
+  },
+  {
+   "title": "Student Intern- Event & Experiential Marketing",
+   "employer": "Blue Cross Blue Shield of Massachusetts",
+   "location": "Hingham, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/150307701"
+  },
+  {
+   "title": "Student Intern- Actuary",
+   "employer": "Blue Cross Blue Shield of Massachusetts",
+   "location": "Boston, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/150307699"
+  },
+  {
+   "title": "PHARMACY INTERN - EAST ALABAMA APOTHECARY",
+   "employer": "East Alabama Health (EAMC, Medical Center Barbour)",
+   "location": "OPELIKA, AL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:10",
+   "url": "https://veritahire.com/j/150284987"
+  },
+  {
+   "title": "Performance Analyst Intern",
+   "employer": "Fussball Club Cincinnati LLC (“FC Cincinnati”)",
+   "location": "Cincinnati, OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 03:01",
+   "url": "https://veritahire.com/j/150278121"
+  },
+  {
+   "title": "Intern - Credit Risk",
+   "employer": "Valley Bank",
+   "location": "Morristown, NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:59",
+   "url": "https://veritahire.com/j/150272932"
+  },
+  {
+   "title": "Student Intern Advanced Cardiac Therapy",
+   "employer": "Community Health Systems",
+   "location": "Fort Wayne, IN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:55",
+   "url": "https://veritahire.com/j/150269922"
+  },
+  {
+   "title": "AEO Digital Marketing Intern",
+   "employer": "Dycom",
+   "location": "FL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:13",
+   "url": "https://veritahire.com/j/150249430"
+  },
+  {
+   "title": "Tax and Audit Intern - Winter 2028 - Indianapolis, IN",
+   "employer": "CliftonLarsonAllen",
+   "location": "Indianapolis, IN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:01",
+   "url": "https://veritahire.com/j/150225833"
+  },
+  {
+   "title": "Facilities Management Summer 2027 Internship - Brooklyn, NY",
+   "employer": "JLL",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:01",
+   "url": "https://veritahire.com/j/150223554"
+  },
+  {
+   "title": "Consulting Summer 2027 Internship - Pleasanton, CA",
+   "employer": "JLL",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:01",
+   "url": "https://veritahire.com/j/150223544"
+  },
+  {
+   "title": "Occupancy Planning Summer 2027 Internship - Charlotte, NC",
+   "employer": "JLL",
+   "location": "Charlotte, NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 02:01",
+   "url": "https://veritahire.com/j/150223549"
+  },
+  {
+   "title": "Credit Intern",
+   "employer": "Ariensco",
+   "location": "WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:35",
+   "url": "https://veritahire.com/j/150213093"
+  },
+  {
+   "title": "Strategic Sourcing/Supply Chain Intern",
+   "employer": "Ariensco",
+   "location": "WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:35",
+   "url": "https://veritahire.com/j/150213081"
+  },
+  {
+   "title": "Manufacturing Operations Intern",
+   "employer": "Ariensco",
+   "location": "WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:35",
+   "url": "https://veritahire.com/j/150213086"
+  },
+  {
+   "title": "Research Intern - AI Frameworks",
+   "employer": "Microsoft",
+   "location": "WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:33",
+   "url": "https://veritahire.com/j/150206128"
+  },
+  {
+   "title": "Finance Intern",
+   "employer": "Liberator Medical",
+   "location": "GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 01:37",
+   "url": "https://veritahire.com/j/150169531"
+  },
+  {
+   "title": "Culinary Intern",
+   "employer": "Marriott International",
+   "location": "Lake Buena Vista, FL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-29",
+   "last_confirmed": "2026-12-29 00:13",
+   "url": "https://veritahire.com/j/150156144"
+  },
+  {
+   "title": "Sales Intern - Houston, TX",
+   "employer": "Atlas Copco Certified Pre-owned North America",
+   "location": "TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:07",
+   "url": "https://veritahire.com/j/150101867"
+  },
+  {
+   "title": "Kids and Aquatics Operations Intern",
+   "employer": "Life Time",
+   "location": "MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$15.50/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 00:00",
+   "url": "https://veritahire.com/j/150069856"
+  },
+  {
+   "title": "Corporate Affairs Intern",
+   "employer": "Zoetis",
+   "location": "NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$16/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:30",
+   "url": "https://veritahire.com/j/150064503"
+  },
+  {
+   "title": "Pharmaceutical Formulations Intern",
+   "employer": "Zoetis",
+   "location": "MI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$16/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:30",
+   "url": "https://veritahire.com/j/150064487"
+  },
+  {
+   "title": "Program Management Intern",
+   "employer": "Trace3",
+   "location": "Colorado Springs, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$17–$21/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:25",
+   "url": "https://veritahire.com/j/150061664"
+  },
+  {
+   "title": "Geology Intern - Summer 2027",
+   "employer": "WSP",
+   "location": "Morristown, NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.47–$30.53/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:44",
+   "url": "https://veritahire.com/j/150034441"
+  },
+  {
+   "title": "Mechanical Engineering Intern - Summer 2027",
+   "employer": "WSP",
+   "location": "San Diego, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.90–$31.11/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:44",
+   "url": "https://veritahire.com/j/150034274"
+  },
+  {
+   "title": "Summer Intern - Ascendis 2027",
+   "employer": "Ascendis Pharma",
+   "location": "Princeton, NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$26-38/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:41",
+   "url": "https://veritahire.com/j/150032144"
+  },
+  {
+   "title": "AI Software Engineering Summer Intern",
+   "employer": "Intel",
+   "location": "AZ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$133K–$134K",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 01:30",
+   "url": "https://veritahire.com/j/150015817"
+  },
+  {
+   "title": "Intern - Energy Analytics",
+   "employer": "Wec Energy Group",
+   "location": "WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.10/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:19",
+   "url": "https://veritahire.com/j/150012479"
+  },
+  {
+   "title": "Intern - Property Accounting",
+   "employer": "Wec Energy Group",
+   "location": "WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21.30/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:19",
+   "url": "https://veritahire.com/j/150012477"
+  },
+  {
+   "title": "Intern - Construction Safety",
+   "employer": "Wec Energy Group",
+   "location": "IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21.30/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:19",
+   "url": "https://veritahire.com/j/150012478"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "CVS Health",
+   "location": "Williston, VT",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20–$42/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:42",
+   "url": "https://veritahire.com/j/149885378"
+  },
+  {
+   "title": "Foreign Pharmacy Grad - International Pharmacy Intern",
+   "employer": "CVS Health",
+   "location": "Aloha, OR",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$30–$42/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:42",
+   "url": "https://veritahire.com/j/149885358"
+  },
+  {
+   "title": "Events Marketing Intern (2027)",
+   "employer": "PTC",
+   "location": "Boston, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25–$27/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 20:02",
+   "url": "https://veritahire.com/j/149874731"
+  },
+  {
+   "title": "Summer 2027 Intern - Supervision",
+   "employer": "Empower",
+   "location": "CT",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$22–$24/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:30",
+   "url": "https://veritahire.com/j/149869010"
+  },
+  {
+   "title": "RNA Biology Intern",
+   "employer": "Bristol Myers Squibb",
+   "location": "MA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$21–$30/hr",
    "first_seen": "2026-12-28",
-   "last_confirmed": "2026-12-28 04:55",
-   "url": "https://veritahire.com/j/149104034"
+   "last_confirmed": "2026-12-28 17:29",
+   "url": "https://veritahire.com/j/149867751"
+  },
+  {
+   "title": "Recreation Intern",
+   "employer": "St. Charles Park District",
+   "location": "IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$16.00 - $16.00 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:21",
+   "url": "https://veritahire.com/j/149864756"
+  },
+  {
+   "title": "Plumbing Intern - Buildings (Summer 2027)",
+   "employer": "Stantec",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.47 - $34.50 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:54",
+   "url": "https://veritahire.com/j/149837083"
+  },
+  {
+   "title": "Sustainability Intern - Buildings (Summer 2027)",
+   "employer": "Stantec",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.47 - $34.50 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:54",
+   "url": "https://veritahire.com/j/149837084"
+  },
+  {
+   "title": "Mechanical Engineering Intern - Buildings (Summer 2027)",
+   "employer": "Stantec",
+   "location": "Denver, CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23.47 - $34.50 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:54",
+   "url": "https://veritahire.com/j/149837079"
+  },
+  {
+   "title": "Intern, Operational Technology",
+   "employer": "TerraForm Power",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:36",
+   "url": "https://veritahire.com/j/149828457"
+  },
+  {
+   "title": "Intern Pharmacist- 2nd St Pharmacy (casual hours)",
+   "employer": "Dermatology Times",
+   "location": "Duluth, MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:33",
+   "url": "https://veritahire.com/j/149746177"
+  },
+  {
+   "title": "Intern - Pharmacist, Inpatient Pharmacy",
+   "employer": "Dermatology Times",
+   "location": "Fargo, ND",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:33",
+   "url": "https://veritahire.com/j/149746167"
+  },
+  {
+   "title": "Pharmacist Intern - Year One",
+   "employer": "Dermatology Times",
+   "location": "Seattle, WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$28.3 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:33",
+   "url": "https://veritahire.com/j/149746138"
+  },
+  {
+   "title": "Paid Intern (Atlantic/Cape May) - Multiple Divisions & Locations - Summer 2027 Only",
+   "employer": "New Jersey Courts",
+   "location": "NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$20/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 15:25",
+   "url": "https://veritahire.com/j/149746014"
+  },
+  {
+   "title": "Analyst, Summer 2027 (Internship) - 10 Weeks",
+   "employer": "BMO",
+   "location": "Chicago, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$45K–$95K",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:32",
+   "url": "https://veritahire.com/j/149672778"
+  },
+  {
+   "title": "AI Intern, Summer 2027 (Internship) - 10 weeks",
+   "employer": "BMO",
+   "location": "Chicago, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$45K–$95K",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:32",
+   "url": "https://veritahire.com/j/149672772"
+  },
+  {
+   "title": "Intern - IT Support",
+   "employer": "Sierra Pacific Industries",
+   "location": "Redding, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21 to $23 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 12:57",
+   "url": "https://veritahire.com/j/149509763"
+  },
+  {
+   "title": "Intern - Diesel Mechanic",
+   "employer": "Sierra Pacific Industries",
+   "location": "Shelton, WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$21 to $23 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 12:57",
+   "url": "https://veritahire.com/j/149509759"
+  },
+  {
+   "title": "Intern, Sustainability Engineering",
+   "employer": "Ball Corporation",
+   "location": "CO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$24–$26/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 11:10",
+   "url": "https://veritahire.com/j/149398800"
+  },
+  {
+   "title": "Quality Control Intern - 2027",
+   "employer": "Seneca Foods Corporation",
+   "location": "MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.54 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 05:04",
+   "url": "https://veritahire.com/j/149283691"
+  },
+  {
+   "title": "Operations Intern - 2027",
+   "employer": "Seneca Foods Corporation",
+   "location": "MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.54 per hour",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 05:04",
+   "url": "https://veritahire.com/j/149283692"
+  },
+  {
+   "title": "Student Intern II (Temporary) (Vacancy)",
+   "employer": "City of Columbus",
+   "location": "Columbus, OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$14.00 - $23.00 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 04:53",
+   "url": "https://veritahire.com/j/149279451"
+  },
+  {
+   "title": "Summer Internship - Accounting (58866)",
+   "employer": "Applied Technical Services, LLC",
+   "location": "MARIETTA, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.00 - $18.00 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/149249057"
+  },
+  {
+   "title": "Summer Internship - Continuous Process Improvement / Quality Assurance (58868)",
+   "employer": "Applied Technical Services, LLC",
+   "location": "MARIETTA, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.00 - $18.00 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/149249053"
+  },
+  {
+   "title": "Chemistry Lab Intern - Marietta (58867)",
+   "employer": "Applied Technical Services, LLC",
+   "location": "MARIETTA, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$18.00 - $18.00 Hourly",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 04:37",
+   "url": "https://veritahire.com/j/149249055"
+  },
+  {
+   "title": "Engineering Intern",
+   "employer": "Marmon Holdings, Inc.",
+   "location": "Hartselle, AL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$23–$27/hr",
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 20:00",
+   "url": "https://veritahire.com/j/149173459"
   },
   {
    "title": "Newsroom Intern, KSBY",
@@ -36,19 +1114,569 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.40/hr",
    "first_seen": "2026-12-28",
-   "last_confirmed": "2026-12-28 05:02",
+   "last_confirmed": "2026-12-29 02:05",
    "url": "https://veritahire.com/j/149104003"
   },
   {
-   "title": "Pharmacy Intern",
-   "employer": "Walgreens",
-   "location": "American Canyon, CA",
+   "title": "Laboratory Student Intern - Southwestern PA Hospitals",
+   "employer": "UPMC",
+   "location": "Pittsburgh, PA",
    "remote": false,
    "employment_type": "internship",
-   "pay_as_posted": "$19.50 per hour",
+   "pay_as_posted": null,
    "first_seen": "2026-12-28",
-   "last_confirmed": "2026-12-28 04:27",
-   "url": "https://veritahire.com/j/149096367"
+   "last_confirmed": "2026-12-28 23:47",
+   "url": "https://veritahire.com/j/150132119"
+  },
+  {
+   "title": "Laboratory Student Intern - Northcentral PA Hospitals",
+   "employer": "UPMC",
+   "location": "Coudersport, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:47",
+   "url": "https://veritahire.com/j/150132102"
+  },
+  {
+   "title": "Laboratory Student Intern - Northwestern PA Hospitals",
+   "employer": "UPMC",
+   "location": "Pittsburgh, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:47",
+   "url": "https://veritahire.com/j/150132126"
+  },
+  {
+   "title": "Summer 2027 - Human Resources Intern",
+   "employer": "Shamrock Foods",
+   "location": "Phoenix, AZ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:25",
+   "url": "https://veritahire.com/j/150112120"
+  },
+  {
+   "title": "Spring 2027 Corporate Tax Intern",
+   "employer": "Shaw Industries",
+   "location": "Dalton, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:23",
+   "url": "https://veritahire.com/j/150110791"
+  },
+  {
+   "title": "Operations Associate Intern",
+   "employer": "The Voleon Group",
+   "location": "Remote (Berkeley, CA)",
+   "remote": true,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:12",
+   "url": "https://veritahire.com/j/150104930"
+  },
+  {
+   "title": "Pharmacy Intern",
+   "employer": "CVS Health (jobs.cvshealth.com, Oak Street)",
+   "location": "New Orleans, LA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:35",
+   "url": "https://veritahire.com/j/150073972"
+  },
+  {
+   "title": "Intern - Maintenance Technician",
+   "employer": "Centro, Inc.",
+   "location": "North Liberty, IA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:26",
+   "url": "https://veritahire.com/j/150062150"
+  },
+  {
+   "title": "Electrical Engineering Intern",
+   "employer": "Burgess & Niple",
+   "location": "Roanoke, VA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:26",
+   "url": "https://veritahire.com/j/150061966"
+  },
+  {
+   "title": "Optics and Photonics Research Intern",
+   "employer": "Futurewei Technologies, Inc.",
+   "location": "NJ",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 22:16",
+   "url": "https://veritahire.com/j/150058731"
+  },
+  {
+   "title": "Summer IT Help Desk Internship",
+   "employer": "Celsius",
+   "location": "Boca Raton, FL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:42",
+   "url": "https://veritahire.com/j/150032745"
+  },
+  {
+   "title": "Field Sales Internship - Tampa",
+   "employer": "Celsius",
+   "location": "Remote (FL)",
+   "remote": true,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:42",
+   "url": "https://veritahire.com/j/150032738"
+  },
+  {
+   "title": "Field Sales Intern - Boston",
+   "employer": "Celsius",
+   "location": "Remote (MA)",
+   "remote": true,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:42",
+   "url": "https://veritahire.com/j/150032733"
+  },
+  {
+   "title": "Business Development Representative Intern",
+   "employer": "Malin",
+   "location": "Addison, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:34",
+   "url": "https://veritahire.com/j/150027651"
+  },
+  {
+   "title": "Structural Engineering Intern",
+   "employer": "HDR",
+   "location": "Providence, RI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:32",
+   "url": "https://veritahire.com/j/150019337"
+  },
+  {
+   "title": "Architecture Intern (Charlotte)",
+   "employer": "HDR",
+   "location": "Charlotte, NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:32",
+   "url": "https://veritahire.com/j/150019238"
+  },
+  {
+   "title": "Architecture Intern (Raleigh)",
+   "employer": "HDR",
+   "location": "Raleigh, NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:32",
+   "url": "https://veritahire.com/j/150019239"
+  },
+  {
+   "title": "ERS - Actuarial Analyst Intern",
+   "employer": "State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...)",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:43",
+   "url": "https://veritahire.com/j/149981328"
+  },
+  {
+   "title": "ERS - Investment Accounting Intern",
+   "employer": "State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...)",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:43",
+   "url": "https://veritahire.com/j/149981331"
+  },
+  {
+   "title": "ERS - Operations Support Intern",
+   "employer": "State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...)",
+   "location": "Austin, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 21:43",
+   "url": "https://veritahire.com/j/149981334"
+  },
+  {
+   "title": "FW FTL Intern",
+   "employer": "Sandisk",
+   "location": "Milpitas, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 02:29",
+   "url": "https://veritahire.com/j/149971223"
+  },
+  {
+   "title": "Summer Sales Intern",
+   "employer": "Glatfelter Insurance Group",
+   "location": "York, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 19:09",
+   "url": "https://veritahire.com/j/149955367"
+  },
+  {
+   "title": "Technical Sales Intern",
+   "employer": "Hydrite",
+   "location": "Cleveland, OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 19:08",
+   "url": "https://veritahire.com/j/149955227"
+  },
+  {
+   "title": "FT Pharmacy Intern (Unpaid)",
+   "employer": "Hannaford Supermarkets",
+   "location": "Gorham, ME",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 18:59",
+   "url": "https://veritahire.com/j/149943993"
+  },
+  {
+   "title": "Facilities Intern",
+   "employer": "U.s. Autoforce",
+   "location": "Appleton, WI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 18:35",
+   "url": "https://veritahire.com/j/149938427"
+  },
+  {
+   "title": "Seasonal - Summer Program Internship - Bryant Pond 4-H Learning Center",
+   "employer": "University of Maine At Augusta",
+   "location": "Bryant Pond, ME",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 18:05",
+   "url": "https://veritahire.com/j/149919522"
+  },
+  {
+   "title": "Enterprise Solution Specialist Co-Op",
+   "employer": "Motorola Solutions",
+   "location": "Chicago, IL",
+   "remote": false,
+   "employment_type": "full_time",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 18:01",
+   "url": "https://veritahire.com/j/149899399"
+  },
+  {
+   "title": "Retail Pharmacy Intern",
+   "employer": "Hy-Vee",
+   "location": "Lawrence, KS",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 18:00",
+   "url": "https://veritahire.com/j/149893811"
+  },
+  {
+   "title": "PHARMACY/PHARMCST-INTERN (300)",
+   "employer": "Kroger",
+   "location": "Hutchinson, KS",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:47",
+   "url": "https://veritahire.com/j/149890808"
+  },
+  {
+   "title": "Social Media Intern",
+   "employer": "Lima One Capital, LLC",
+   "location": "SC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:27",
+   "url": "https://veritahire.com/j/149867406"
+  },
+  {
+   "title": "Serving Internship Program- Top Of The Gate",
+   "employer": "The Watergate Hotel",
+   "location": "DC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:26",
+   "url": "https://veritahire.com/j/149867366"
+  },
+  {
+   "title": "Operations Engineering Intern",
+   "employer": "Legrand North America",
+   "location": "Mascoutah, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:18",
+   "url": "https://veritahire.com/j/149862949"
+  },
+  {
+   "title": "Internship",
+   "employer": "The Fort Miller Group, Inc.",
+   "location": "Greenwich, NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 17:13",
+   "url": "https://veritahire.com/j/149861372"
+  },
+  {
+   "title": "Civil Engineering Intern - Summer 2027",
+   "employer": "Bolton & Menk",
+   "location": "ROCHESTER, MN",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:37",
+   "url": "https://veritahire.com/j/149829145"
+  },
+  {
+   "title": "Intern, Projects and Optimization",
+   "employer": "TerraForm Power",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:36",
+   "url": "https://veritahire.com/j/149828460"
+  },
+  {
+   "title": "Intern, Finance",
+   "employer": "TerraForm Power",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:36",
+   "url": "https://veritahire.com/j/149828463"
+  },
+  {
+   "title": "Graphic Design Intern",
+   "employer": "Trinity Industries, Inc.",
+   "location": "Dallas, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 16:11",
+   "url": "https://veritahire.com/j/149802062"
+  },
+  {
+   "title": "F&B Intern",
+   "employer": "StepStone Hospitality",
+   "location": "MO",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 15:55",
+   "url": "https://veritahire.com/j/149782905"
+  },
+  {
+   "title": "Intern - Data Analytics",
+   "employer": "Cintas",
+   "location": "OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 15:39",
+   "url": "https://veritahire.com/j/149764639"
+  },
+  {
+   "title": "Mechanical Engineering Intern",
+   "employer": "Powell",
+   "location": "Houston, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:18",
+   "url": "https://veritahire.com/j/149643939"
+  },
+  {
+   "title": "Manufacturing Engineering Intern",
+   "employer": "Powell",
+   "location": "Northlake, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:18",
+   "url": "https://veritahire.com/j/149643942"
+  },
+  {
+   "title": "Electrical Engineering Intern",
+   "employer": "Powell",
+   "location": "Houston, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:18",
+   "url": "https://veritahire.com/j/149643940"
+  },
+  {
+   "title": "Legal Intern - Board of Appeal",
+   "employer": "Commonwealth of Massachusetts",
+   "location": "Boston, MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:10",
+   "url": "https://veritahire.com/j/149623054"
+  },
+  {
+   "title": "Intern - Global Supply Chain - Sourcing",
+   "employer": "Cintas",
+   "location": "OH",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 15:37",
+   "url": "https://veritahire.com/j/149585539"
+  },
+  {
+   "title": "Corporate Communications Intern",
+   "employer": "Proofpoint",
+   "location": "Sunnyvale, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 19:02",
+   "url": "https://veritahire.com/j/149461067"
+  },
+  {
+   "title": "Field Marketing Programs Intern",
+   "employer": "Proofpoint",
+   "location": "Sunnyvale, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 19:02",
+   "url": "https://veritahire.com/j/149461070"
+  },
+  {
+   "title": "Talent Planning & Intelligence Intern",
+   "employer": "Proofpoint",
+   "location": "Sunnyvale, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 19:02",
+   "url": "https://veritahire.com/j/149461081"
+  },
+  {
+   "title": "College Intern - Technical",
+   "employer": "Teledyne Technologies",
+   "location": "US - Woodridge, IL",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 23:03",
+   "url": "https://veritahire.com/j/149188138"
+  },
+  {
+   "title": "Culinary Internship/Externship Summer 2027",
+   "employer": "Salamander Resort & Spa",
+   "location": "Middleburg, VA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-29 03:10",
+   "url": "https://veritahire.com/j/149182894"
+  },
+  {
+   "title": "Athens Manufacturing, Summer 2027 Co-Op",
+   "employer": "Johnson & Johnson",
+   "location": "Athens, GA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:35",
+   "url": "https://veritahire.com/j/149682173"
+  },
+  {
+   "title": "GTO Manufacturing Engineering Co-op, Summer 2027",
+   "employer": "Johnson & Johnson",
+   "location": "Cornelia, GA",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-28",
+   "last_confirmed": "2026-12-28 14:35",
+   "url": "https://veritahire.com/j/149682171"
   },
   {
    "title": "Intern",
@@ -58,8 +1686,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.48/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 20:01",
-   "url": "https://veritahire.com/j/148760510"
+   "last_confirmed": "2026-12-28 16:15",
+   "url": "https://veritahire.com/j/148760506"
   },
   {
    "title": "2027 Technical Sales Intern - Services (Jacksonville, FL)",
@@ -69,7 +1697,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$21–$30/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 19:11",
+   "last_confirmed": "2026-12-28 15:18",
    "url": "https://veritahire.com/j/148708120"
   },
   {
@@ -80,7 +1708,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 an hour",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 12:13",
+   "last_confirmed": "2026-12-29 04:42",
    "url": "https://veritahire.com/j/148216239"
   },
   {
@@ -91,7 +1719,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$38.00 - $51.00 hourly",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:37",
    "url": "https://veritahire.com/j/148179503"
   },
   {
@@ -102,7 +1730,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$38.00 - $51.00 hourly",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:37",
    "url": "https://veritahire.com/j/148179501"
   },
   {
@@ -113,7 +1741,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$45.00 - $55.00 hourly",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:37",
    "url": "https://veritahire.com/j/148179477"
   },
   {
@@ -124,7 +1752,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$26 per hour",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 02:17",
+   "last_confirmed": "2026-12-28 22:26",
    "url": "https://veritahire.com/j/147922857"
   },
   {
@@ -135,41 +1763,41 @@
    "employment_type": "internship",
    "pay_as_posted": "$26 per hour",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 02:17",
+   "last_confirmed": "2026-12-28 22:26",
    "url": "https://veritahire.com/j/147922856"
   },
   {
-   "title": "Revenue Enablement Intern",
+   "title": "Engineering Intern",
    "employer": "CLEAR - Corporate",
    "location": "NY",
    "remote": false,
    "employment_type": "internship",
-   "pay_as_posted": "$26 per hour",
+   "pay_as_posted": "$50 per hour",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 02:17",
-   "url": "https://veritahire.com/j/147922855"
+   "last_confirmed": "2026-12-28 22:26",
+   "url": "https://veritahire.com/j/147922851"
   },
   {
    "title": "Forward Deployment Engineering Intern",
    "employer": "Equinix",
-   "location": "IL",
+   "location": "CA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$25–$40/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 06:01",
-   "url": "https://veritahire.com/j/147919343"
+   "last_confirmed": "2026-12-29 04:01",
+   "url": "https://veritahire.com/j/147919342"
   },
   {
    "title": "Summer Internship Program, Media Network, Summer 2027",
    "employer": "Havas North America",
-   "location": "NY",
+   "location": "Boston, MA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$18–$22/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 06:00",
-   "url": "https://veritahire.com/j/147918752"
+   "last_confirmed": "2026-12-29 04:00",
+   "url": "https://veritahire.com/j/147918751"
   },
   {
    "title": "Summer Internship Program, Creative Network (Creative Roles), Summer 2027",
@@ -179,19 +1807,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$18–$22/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 17:30",
+   "last_confirmed": "2026-12-29 04:00",
    "url": "https://veritahire.com/j/147918696"
   },
   {
    "title": "Summer Internship Program, Health Network (General Roles), Summer 2027",
    "employer": "Havas North America",
-   "location": "NY",
+   "location": "Chicago, IL",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$18–$22/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 17:30",
-   "url": "https://veritahire.com/j/147918692"
+   "last_confirmed": "2026-12-29 04:00",
+   "url": "https://veritahire.com/j/147918690"
   },
   {
    "title": "Meteorology Intern",
@@ -201,7 +1829,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$62K–$67K",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
+   "last_confirmed": "2026-12-29 05:36",
    "url": "https://veritahire.com/j/147916633"
   },
   {
@@ -212,7 +1840,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$117K–$124K",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
+   "last_confirmed": "2026-12-29 05:36",
    "url": "https://veritahire.com/j/147916598"
   },
   {
@@ -223,19 +1851,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$20/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
+   "last_confirmed": "2026-12-29 05:35",
    "url": "https://veritahire.com/j/147916419"
-  },
-  {
-   "title": "Mechanical Engineer Intern (Dynapower) - Summer 2027",
-   "employer": "Sensata Technologies",
-   "location": "Dynapower South Burlington, VT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$25/hr",
-   "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:30",
-   "url": "https://veritahire.com/j/147915122"
   },
   {
    "title": "Electrical Engineer Intern (Dynapower) - Summer 2027",
@@ -245,19 +1862,30 @@
    "employment_type": "internship",
    "pay_as_posted": "$25/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:30",
+   "last_confirmed": "2026-12-29 05:30",
    "url": "https://veritahire.com/j/147915121"
   },
   {
    "title": "Mechanical Engineer Intern (Aerospace) - Summer 2027",
    "employer": "Sensata Technologies",
-   "location": "Vista, CA",
+   "location": "Thousand Oaks, CA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$25/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:30",
-   "url": "https://veritahire.com/j/147915120"
+   "last_confirmed": "2026-12-29 05:30",
+   "url": "https://veritahire.com/j/147915119"
+  },
+  {
+   "title": "Mechanical Engineer Intern (Dynapower) - Summer 2027",
+   "employer": "Sensata Technologies",
+   "location": "Dynapower South Burlington, VT",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$25/hr",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-29 05:30",
+   "url": "https://veritahire.com/j/147915122"
   },
   {
    "title": "Information Services Intern - Epic (Per Diem, temporary)",
@@ -267,7 +1895,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.35–$24.78/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 01:07",
+   "last_confirmed": "2026-12-29 01:37",
    "url": "https://veritahire.com/j/147881452"
   },
   {
@@ -278,7 +1906,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$10/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 05:03",
    "url": "https://veritahire.com/j/147878696"
   },
   {
@@ -289,7 +1917,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$27–$35/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 04:32",
    "url": "https://veritahire.com/j/147876120"
   },
   {
@@ -300,19 +1928,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$16.26–$24.38/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 04:32",
    "url": "https://veritahire.com/j/147875633"
-  },
-  {
-   "title": "Sales Internship- Roofing Systems",
-   "employer": "JM",
-   "location": "Remote (NV)",
-   "remote": true,
-   "employment_type": "internship",
-   "pay_as_posted": "$42K–$53K",
-   "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:02",
-   "url": "https://veritahire.com/j/147875140"
   },
   {
    "title": "Human Resources Intern",
@@ -322,8 +1939,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$42K–$53K",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:02",
-   "url": "https://veritahire.com/j/147875118"
+   "last_confirmed": "2026-12-29 02:05",
+   "url": "https://veritahire.com/j/147875117"
+  },
+  {
+   "title": "Sales Internship- Roofing Systems",
+   "employer": "JM",
+   "location": "Remote (NV)",
+   "remote": true,
+   "employment_type": "internship",
+   "pay_as_posted": "$42K–$53K",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-29 02:05",
+   "url": "https://veritahire.com/j/147875140"
   },
   {
    "title": "2027 Summer Intern - Client Management Account Analyst, US",
@@ -333,8 +1961,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$43.26/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 04:30",
    "url": "https://veritahire.com/j/147874268"
+  },
+  {
+   "title": "2027 Summer Intern - PhD Quant Research Analyst, Client Solutions & Analytics, US",
+   "employer": "PIMCO",
+   "location": "Newport Beach, CA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$205K",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-29 04:30",
+   "url": "https://veritahire.com/j/147874257"
   },
   {
    "title": "2027 Summer Intern - Trade Support Analyst",
@@ -344,19 +1983,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$43.26/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 04:30",
    "url": "https://veritahire.com/j/147874265"
-  },
-  {
-   "title": "2027 Summer Intern - Technology Analyst, Software Engineering",
-   "employer": "PIMCO",
-   "location": "Austin, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$52.88/hr",
-   "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
-   "url": "https://veritahire.com/j/147874264"
   },
   {
    "title": "Quality - Safety Intern",
@@ -366,19 +1994,30 @@
    "employment_type": "internship",
    "pay_as_posted": "$17/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 00:02",
+   "last_confirmed": "2026-12-28 20:34",
    "url": "https://veritahire.com/j/147824900"
   },
   {
    "title": "Client Tech Summer Intern",
    "employer": "Trinity Life Sciences",
-   "location": "NY",
+   "location": "Waltham, MA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$35/hour",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 01:32",
-   "url": "https://veritahire.com/j/147824763"
+   "last_confirmed": "2026-12-28 22:31",
+   "url": "https://veritahire.com/j/147824762"
+  },
+  {
+   "title": "Civil Engineering Intern | Manassas, VA",
+   "employer": "IMEG",
+   "location": "DC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$22.50–$24.50/hr",
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-29 02:30",
+   "url": "https://veritahire.com/j/147819837"
   },
   {
    "title": "Upstream Weekend Bioprocess Associate Co-Op (Part-Time)",
@@ -388,7 +2027,7 @@
    "employment_type": "full_time",
    "pay_as_posted": "$24–$45/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 21:08",
+   "last_confirmed": "2026-12-28 17:29",
    "url": "https://veritahire.com/j/147765565"
   },
   {
@@ -399,7 +2038,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$24–$45/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 21:08",
+   "last_confirmed": "2026-12-28 17:29",
    "url": "https://veritahire.com/j/147765563"
   },
   {
@@ -410,7 +2049,7 @@
    "employment_type": null,
    "pay_as_posted": "$27/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 20:01",
+   "last_confirmed": "2026-12-28 16:15",
    "url": "https://veritahire.com/j/148760599"
   },
   {
@@ -421,8 +2060,19 @@
    "employment_type": null,
    "pay_as_posted": "$24/hr",
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 20:01",
+   "last_confirmed": "2026-12-28 16:15",
    "url": "https://veritahire.com/j/148760596"
+  },
+  {
+   "title": "Healthcare Marketing Digital Strategy and Community Relations Intern",
+   "employer": "Homewell Care Services",
+   "location": "Norcross, GA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-29 05:02",
+   "url": "https://veritahire.com/j/148772594"
   },
   {
    "title": "Program Management Intern",
@@ -432,7 +2082,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 19:50",
+   "last_confirmed": "2026-12-28 16:10",
    "url": "https://veritahire.com/j/148750933"
   },
   {
@@ -443,7 +2093,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 19:50",
+   "last_confirmed": "2026-12-28 16:10",
    "url": "https://veritahire.com/j/148750932"
   },
   {
@@ -454,7 +2104,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 14:52",
+   "last_confirmed": "2026-12-28 11:10",
    "url": "https://veritahire.com/j/148333229"
   },
   {
@@ -465,7 +2115,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 10:03",
+   "last_confirmed": "2026-12-29 02:13",
    "url": "https://veritahire.com/j/148153043"
   },
   {
@@ -476,19 +2126,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 18:00",
+   "last_confirmed": "2026-12-28 14:30",
    "url": "https://veritahire.com/j/147918970"
   },
   {
    "title": "Shell Assessed Internship Program 2027 - United States",
    "employer": "Shell",
-   "location": "CA",
+   "location": "LA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:32",
-   "url": "https://veritahire.com/j/147916693"
+   "last_confirmed": "2026-12-29 05:36",
+   "url": "https://veritahire.com/j/147916692"
   },
   {
    "title": "Marketing Intern 2027 (Product & Digital Marketing)",
@@ -498,30 +2148,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 05:02",
+   "last_confirmed": "2026-12-29 04:29",
    "url": "https://veritahire.com/j/147906212"
   },
   {
    "title": "Supply Chain, Purchasing & Procurement Intern 2027",
    "employer": "Rehlko (formerly Kohler Energy)",
-   "location": "Kohler, WI",
+   "location": "Sheboygan, WI",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 05:02",
-   "url": "https://veritahire.com/j/147906211"
-  },
-  {
-   "title": "Finance & Accounting Intern 2027",
-   "employer": "Rehlko (formerly Kohler Energy)",
-   "location": "Milwaukee, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-27 05:02",
-   "url": "https://veritahire.com/j/147906209"
+   "last_confirmed": "2026-12-29 04:29",
+   "url": "https://veritahire.com/j/147906210"
   },
   {
    "title": "Intern",
@@ -531,7 +2170,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 00:32",
+   "last_confirmed": "2026-12-28 21:05",
    "url": "https://veritahire.com/j/147904805"
   },
   {
@@ -542,7 +2181,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
+   "last_confirmed": "2026-12-29 05:35",
    "url": "https://veritahire.com/j/147904467"
   },
   {
@@ -553,7 +2192,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
+   "last_confirmed": "2026-12-29 05:35",
    "url": "https://veritahire.com/j/147904361"
   },
   {
@@ -564,30 +2203,30 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:02",
+   "last_confirmed": "2026-12-29 01:36",
    "url": "https://veritahire.com/j/147903111"
   },
   {
-   "title": "Whey Ingredients Technical Services Intern",
+   "title": "Operations Intern",
    "employer": "Agropur US",
    "location": "WI",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
-   "url": "https://veritahire.com/j/147902411"
+   "last_confirmed": "2026-12-29 05:33",
+   "url": "https://veritahire.com/j/147902407"
   },
   {
-   "title": "Operations Intern",
+   "title": "Whey Ingredients Technical Services Intern",
    "employer": "Agropur US",
-   "location": "SD",
+   "location": "MN",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 05:31",
-   "url": "https://veritahire.com/j/147902409"
+   "last_confirmed": "2026-12-29 05:33",
+   "url": "https://veritahire.com/j/147902410"
   },
   {
    "title": "2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern",
@@ -597,8 +2236,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
-   "url": "https://veritahire.com/j/147890116"
+   "last_confirmed": "2026-12-29 04:32",
+   "url": "https://veritahire.com/j/147890115"
   },
   {
    "title": "Mechanical Engineer Intern",
@@ -608,7 +2247,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 04:32",
    "url": "https://veritahire.com/j/147890102"
   },
   {
@@ -619,7 +2258,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:31",
+   "last_confirmed": "2026-12-29 05:03",
    "url": "https://veritahire.com/j/147880441"
   },
   {
@@ -630,7 +2269,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 04:30",
+   "last_confirmed": "2026-12-29 05:00",
    "url": "https://veritahire.com/j/147874551"
   },
   {
@@ -641,7 +2280,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 01:32",
+   "last_confirmed": "2026-12-28 22:31",
    "url": "https://veritahire.com/j/147824769"
   },
   {
@@ -652,30 +2291,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 01:32",
+   "last_confirmed": "2026-12-28 22:31",
    "url": "https://veritahire.com/j/147824768"
   },
   {
    "title": "Structural Engineering Intern | Houston, TX",
    "employer": "IMEG",
-   "location": "Houston, TX",
+   "location": "Dallas, TX",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 02:30",
-   "url": "https://veritahire.com/j/147819865"
-  },
-  {
-   "title": "Structural Engineering Intern | Fort Worth, TX",
-   "employer": "IMEG",
-   "location": "Fort Worth, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 02:30",
-   "url": "https://veritahire.com/j/147819860"
+   "last_confirmed": "2026-12-29 02:30",
+   "url": "https://veritahire.com/j/147819862"
   },
   {
    "title": "Transportation Engineering Intern | Fort Lauderdale, FL",
@@ -685,8 +2313,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-27",
-   "last_confirmed": "2026-12-28 02:30",
+   "last_confirmed": "2026-12-29 02:30",
    "url": "https://veritahire.com/j/147819858"
+  },
+  {
+   "title": "Mechanical Engineering Spring/Fall Co-op 2027 (Wisconsin)",
+   "employer": "Rehlko (formerly Kohler Energy)",
+   "location": "Milwaukee, WI",
+   "remote": false,
+   "employment_type": null,
+   "pay_as_posted": null,
+   "first_seen": "2026-12-27",
+   "last_confirmed": "2026-12-29 04:29",
+   "url": "https://veritahire.com/j/147906206"
   },
   {
    "title": "Engineering Technician Co-op",
@@ -707,7 +2346,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$40/hr",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 03:32",
+   "last_confirmed": "2026-12-29 00:03",
    "url": "https://veritahire.com/j/147384941"
   },
   {
@@ -718,7 +2357,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 hourly",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 05:03",
+   "last_confirmed": "2026-12-29 02:05",
    "url": "https://veritahire.com/j/146988624"
   },
   {
@@ -729,7 +2368,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18 to $59,",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 02:07",
+   "last_confirmed": "2026-12-28 22:16",
    "url": "https://veritahire.com/j/146964600"
   },
   {
@@ -740,7 +2379,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$22–$27/hr",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 02:30",
+   "last_confirmed": "2026-12-29 03:30",
    "url": "https://veritahire.com/j/146777735"
   },
   {
@@ -751,19 +2390,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$43.46–$67.40/hr",
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 04:03",
+   "last_confirmed": "2026-12-28 22:04",
    "url": "https://veritahire.com/j/146436749"
-  },
-  {
-   "title": "2027 Technology Risk Management Summer Intern",
-   "employer": "Amherst Pierpont Securities LLC",
-   "location": "TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-27 02:03",
-   "url": "https://veritahire.com/j/147607127"
   },
   {
    "title": "2027 Digital Product Management & Transformation Summer Intern",
@@ -773,7 +2401,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 01:07",
+   "last_confirmed": "2026-12-28 21:32",
    "url": "https://veritahire.com/j/147607090"
   },
   {
@@ -784,8 +2412,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 01:07",
+   "last_confirmed": "2026-12-28 21:32",
    "url": "https://veritahire.com/j/147607088"
+  },
+  {
+   "title": "2027 Digital Product Management Summer Intern",
+   "employer": "Amherst Pierpont Securities LLC",
+   "location": "MA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-28 21:32",
+   "url": "https://veritahire.com/j/147607075"
   },
   {
    "title": "Tax Analyst Co-Op",
@@ -795,7 +2434,7 @@
    "employment_type": "part_time",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-27 17:40",
+   "last_confirmed": "2026-12-28 13:51",
    "url": "https://veritahire.com/j/147466758"
   },
   {
@@ -806,7 +2445,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-27 17:40",
+   "last_confirmed": "2026-12-28 13:51",
    "url": "https://veritahire.com/j/147466639"
   },
   {
@@ -817,7 +2456,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-27 23:06",
+   "last_confirmed": "2026-12-28 20:02",
    "url": "https://veritahire.com/j/147064036"
   },
   {
@@ -828,19 +2467,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-28 05:03",
+   "last_confirmed": "2026-12-29 02:05",
    "url": "https://veritahire.com/j/146988423"
-  },
-  {
-   "title": "Corporate HR Intern I (Summer 2027)",
-   "employer": "Mclane Company, Inc.",
-   "location": "Temple, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-27 19:41",
-   "url": "https://veritahire.com/j/146626125"
   },
   {
    "title": "Financial Planning & Analysis Intern I (Summer 2027)",
@@ -850,8 +2478,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-26",
-   "last_confirmed": "2026-12-27 19:41",
+   "last_confirmed": "2026-12-28 18:01",
    "url": "https://veritahire.com/j/146626117"
+  },
+  {
+   "title": "Corporate HR Intern I (Summer 2027)",
+   "employer": "Mclane Company, Inc.",
+   "location": "Temple, TX",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-26",
+   "last_confirmed": "2026-12-28 18:01",
+   "url": "https://veritahire.com/j/146626125"
   },
   {
    "title": "Software Engineering Co-Op",
@@ -867,13 +2506,13 @@
   {
    "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
    "employer": "Regeneron Pharmaceuticals",
-   "location": "MA",
+   "location": "NY",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$17.90-$50.90 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 02:31",
-   "url": "https://veritahire.com/j/146383535"
+   "last_confirmed": "2026-12-28 23:02",
+   "url": "https://veritahire.com/j/146383519"
   },
   {
    "title": "Technical Intern (Public Works)",
@@ -883,7 +2522,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$35,152.00 - $44,865.60 Annually",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:10",
+   "last_confirmed": "2026-12-29 04:40",
    "url": "https://veritahire.com/j/146249315"
   },
   {
@@ -894,7 +2533,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 - $24.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:49",
+   "last_confirmed": "2026-12-29 04:37",
    "url": "https://veritahire.com/j/146236356"
   },
   {
@@ -905,7 +2544,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 - $16.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:37",
+   "last_confirmed": "2026-12-29 04:55",
    "url": "https://veritahire.com/j/146232789"
   },
   {
@@ -916,7 +2555,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:37",
+   "last_confirmed": "2026-12-29 04:55",
    "url": "https://veritahire.com/j/146232781"
   },
   {
@@ -927,19 +2566,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$24.33 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:49",
+   "last_confirmed": "2026-12-29 04:38",
    "url": "https://veritahire.com/j/146229240"
-  },
-  {
-   "title": "Administrative Intern II",
-   "employer": "Hacla",
-   "location": "Various Locations, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$24.33 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:49",
-   "url": "https://veritahire.com/j/146229239"
   },
   {
    "title": "Administrative Intern I",
@@ -949,19 +2577,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$19.67 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:49",
+   "last_confirmed": "2026-12-29 04:38",
    "url": "https://veritahire.com/j/146229238"
   },
   {
-   "title": "TOWN MANAGER'S OFFICE GRADUATE SUMMER INTERNSHIP",
-   "employer": "Town of Chapel Hill, Nc",
-   "location": "Chapel Hill, NC",
+   "title": "Administrative Intern II",
+   "employer": "Hacla",
+   "location": "Various Locations, CA",
    "remote": false,
    "employment_type": "internship",
-   "pay_as_posted": "$24.00 - $26.00 Hourly",
+   "pay_as_posted": "$24.33 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:38",
-   "url": "https://veritahire.com/j/146221569"
+   "last_confirmed": "2026-12-29 04:38",
+   "url": "https://veritahire.com/j/146229239"
   },
   {
    "title": "THORPE UNDERGRADUATE INTERNSHIP - SPRING SEMESTER",
@@ -971,8 +2599,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$20.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:38",
+   "last_confirmed": "2026-12-29 03:46",
    "url": "https://veritahire.com/j/146221568"
+  },
+  {
+   "title": "TOWN MANAGER'S OFFICE GRADUATE SUMMER INTERNSHIP",
+   "employer": "Town of Chapel Hill, Nc",
+   "location": "Chapel Hill, NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$24.00 - $26.00 Hourly",
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-29 03:46",
+   "url": "https://veritahire.com/j/146221569"
   },
   {
    "title": "Engineering Intern",
@@ -982,7 +2621,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$21.40 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:18",
+   "last_confirmed": "2026-12-29 04:47",
    "url": "https://veritahire.com/j/146220199"
   },
   {
@@ -993,7 +2632,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.00 - $19.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:55",
+   "last_confirmed": "2026-12-29 04:40",
    "url": "https://veritahire.com/j/146216817"
   },
   {
@@ -1004,7 +2643,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.34 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146213727"
   },
   {
@@ -1015,7 +2654,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146213682"
   },
   {
@@ -1026,7 +2665,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 - $17.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146213579"
   },
   {
@@ -1037,19 +2676,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$28.70 - $32.70 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:44",
+   "last_confirmed": "2026-12-29 04:14",
    "url": "https://veritahire.com/j/146208129"
-  },
-  {
-   "title": "SOCIAL AND HUMAN SERVICES ASSISTANT INTERN (RCCC STUDENTS)",
-   "employer": "Cabarrus County North Carolina",
-   "location": "Cabarrus County, NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$15.00 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:26",
-   "url": "https://veritahire.com/j/146206517"
   },
   {
    "title": "PAID INTERNSHIP (ACTIVE LIVING & PARKS DEPARTMENT)",
@@ -1059,8 +2687,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:26",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146206508"
+  },
+  {
+   "title": "SOCIAL AND HUMAN SERVICES ASSISTANT INTERN (RCCC STUDENTS)",
+   "employer": "Cabarrus County North Carolina",
+   "location": "Cabarrus County, NC",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$15.00 Hourly",
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/146206517"
   },
   {
    "title": "Administrative Intern (As-Needed)",
@@ -1070,7 +2709,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$25.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:39",
+   "last_confirmed": "2026-12-29 04:02",
    "url": "https://veritahire.com/j/146201787"
   },
   {
@@ -1081,7 +2720,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$47,000.00 - $50,000.00 Annually",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:54",
+   "last_confirmed": "2026-12-29 03:05",
    "url": "https://veritahire.com/j/146180894"
   },
   {
@@ -1092,7 +2731,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$18/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:02",
+   "last_confirmed": "2026-12-29 03:31",
    "url": "https://veritahire.com/j/146178582"
   },
   {
@@ -1103,7 +2742,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:44",
+   "last_confirmed": "2026-12-29 02:55",
    "url": "https://veritahire.com/j/146168801"
   },
   {
@@ -1114,7 +2753,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$47,000.00 Annually",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:43",
+   "last_confirmed": "2026-12-29 02:55",
    "url": "https://veritahire.com/j/146168458"
   },
   {
@@ -1125,7 +2764,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$35–$41/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:45",
+   "last_confirmed": "2026-12-29 02:57",
    "url": "https://veritahire.com/j/146168297"
   },
   {
@@ -1136,7 +2775,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$15.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:34",
+   "last_confirmed": "2026-12-29 02:45",
    "url": "https://veritahire.com/j/146157536"
   },
   {
@@ -1147,7 +2786,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$13.75 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:41",
+   "last_confirmed": "2026-12-29 02:59",
    "url": "https://veritahire.com/j/146155989"
   },
   {
@@ -1158,7 +2797,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$75.32 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:23",
+   "last_confirmed": "2026-12-29 02:34",
    "url": "https://veritahire.com/j/146152984"
   },
   {
@@ -1169,8 +2808,19 @@
    "employment_type": "internship",
    "pay_as_posted": "$18.00 Hourly",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:23",
+   "last_confirmed": "2026-12-29 02:35",
    "url": "https://veritahire.com/j/146149977"
+  },
+  {
+   "title": "Student - Treasury Services Intern",
+   "employer": "Utah Valley University",
+   "location": "Orem, UT",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$16.50 Hourly",
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-29 02:24",
+   "url": "https://veritahire.com/j/146149863"
   },
   {
    "title": "Undergraduate Intern - Capitol Reef, Natural Resources",
@@ -1180,19 +2830,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$16/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:13",
+   "last_confirmed": "2026-12-29 02:24",
    "url": "https://veritahire.com/j/146149868"
-  },
-  {
-   "title": "Undergraduate Intern - Capitol Reef, Interpretation",
-   "employer": "Utah Valley University",
-   "location": "Orem, UT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$16/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:13",
-   "url": "https://veritahire.com/j/146149867"
   },
   {
    "title": "Undergraduate Intern - Capitol Reef, Cultural Resources",
@@ -1202,41 +2841,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$16/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:13",
+   "last_confirmed": "2026-12-29 02:24",
    "url": "https://veritahire.com/j/146149866"
-  },
-  {
-   "title": "(#R0039045) Talent Acquisition Intern - Year Round - Green Bay, WI",
-   "employer": "Bridgewater State University",
-   "location": "Green Bay, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18.75/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-26 12:46",
-   "url": "https://veritahire.com/j/146096763"
-  },
-  {
-   "title": "Pharmacy Intern Grad",
-   "employer": "Walgreens",
-   "location": "Barnhart, MO",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$33.50–$45.30/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 04:27",
-   "url": "https://veritahire.com/j/146082790"
-  },
-  {
-   "title": "Engineering Intern - Summer 2027",
-   "employer": "MacLean-Fogg (Metform)",
-   "location": "Buffalo, NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$28 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 03:40",
-   "url": "https://veritahire.com/j/146042138"
   },
   {
    "title": "Human Resources (HR) Intern - Summer 2027",
@@ -1246,19 +2852,30 @@
    "employment_type": "internship",
    "pay_as_posted": "$26 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 03:40",
+   "last_confirmed": "2026-12-28 23:46",
    "url": "https://veritahire.com/j/146042135"
   },
   {
-   "title": "Quality Intern - Summer 2027",
+   "title": "Engineering Intern - Summer 2027",
    "employer": "MacLean-Fogg (Metform)",
    "location": "Buffalo, NY",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": "$28 per hour",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 03:40",
-   "url": "https://veritahire.com/j/146042132"
+   "last_confirmed": "2026-12-28 23:46",
+   "url": "https://veritahire.com/j/146042138"
+  },
+  {
+   "title": "Supply Chain Intern - Summer 2027",
+   "employer": "MacLean-Fogg (Metform)",
+   "location": "Plymouth, MI",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": "$26 per hour",
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-28 23:46",
+   "url": "https://veritahire.com/j/146042130"
   },
   {
    "title": "Summer Undergraduate Research Internship",
@@ -1268,7 +2885,7 @@
    "employment_type": "internship",
    "pay_as_posted": "$17.35–$24.29/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 02:31",
+   "last_confirmed": "2026-12-28 23:03",
    "url": "https://veritahire.com/j/146025478"
   },
   {
@@ -1279,503 +2896,8 @@
    "employment_type": "internship",
    "pay_as_posted": "$21/hr",
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:50",
+   "last_confirmed": "2026-12-28 18:00",
    "url": "https://veritahire.com/j/146013282"
-  },
-  {
-   "title": "Finance Intern",
-   "employer": "H.B. Fuller",
-   "location": "St. Paul, MN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$22–$25/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 00:02",
-   "url": "https://veritahire.com/j/146000655"
-  },
-  {
-   "title": "Internship - Process Engineer (Optical Coating)",
-   "employer": "ASML",
-   "location": "Wilton, CT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18–$48/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:02",
-   "url": "https://veritahire.com/j/145977965"
-  },
-  {
-   "title": "Internship - Process Engineer ( Optical Cleaning and Contamination Control)",
-   "employer": "ASML",
-   "location": "Wilton, CT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18–$48/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:02",
-   "url": "https://veritahire.com/j/145977963"
-  },
-  {
-   "title": "WGL - 2027 Finance & Accounting Intern",
-   "employer": "Washington Gas",
-   "location": "DC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$27 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:01",
-   "url": "https://veritahire.com/j/145977229"
-  },
-  {
-   "title": "WGL - 2027 Communications Intern",
-   "employer": "Washington Gas",
-   "location": "DC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$27/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:01",
-   "url": "https://veritahire.com/j/145977208"
-  },
-  {
-   "title": "Brand Management Intern",
-   "employer": "Ocean Spray Cranberries",
-   "location": "Lakeville, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$40/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 05:31",
-   "url": "https://veritahire.com/j/145976494"
-  },
-  {
-   "title": "Markel 2027 IT Internship Program",
-   "employer": "Markel",
-   "location": "Richmond, VA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$24–$28.50/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:06",
-   "url": "https://veritahire.com/j/145976183"
-  },
-  {
-   "title": "2027 Guardian Summer Intern, Group Benefits Marketing",
-   "employer": "Guardianlife",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20–$35/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:41",
-   "url": "https://veritahire.com/j/145934188"
-  },
-  {
-   "title": "2027 Guardian Summer Intern, Sales Trainee - Atlanta, GA",
-   "employer": "Guardianlife",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20–$35/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:41",
-   "url": "https://veritahire.com/j/145934176"
-  },
-  {
-   "title": "Software Engineering Intern",
-   "employer": "Lockheed Martin",
-   "location": "Orlando, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20.14 - $28.15",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:49",
-   "url": "https://veritahire.com/j/145881628"
-  },
-  {
-   "title": "Product Management Intern [2027 Internship Program]",
-   "employer": "The Depository Trust & Clearing Corporation (dtcc)",
-   "location": "Jersey City, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$27-$40/hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:06",
-   "url": "https://veritahire.com/j/145817381"
-  },
-  {
-   "title": "Geotechnical College Intern- Ashland, VA",
-   "employer": "Hillis-carnes Engineering Associates, Inc.",
-   "location": "Ashland, VA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20 - $24 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:16",
-   "url": "https://veritahire.com/j/145817278"
-  },
-  {
-   "title": "Wonderful CSR Internship, Graphic Design",
-   "employer": "The Wonderful Company",
-   "location": "Los Angeles, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$19.00/hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 20:46",
-   "url": "https://veritahire.com/j/145797585"
-  },
-  {
-   "title": "Wonderful CSR Internship, Strategy",
-   "employer": "The Wonderful Company",
-   "location": "Los Angeles, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$19.00/Hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 20:46",
-   "url": "https://veritahire.com/j/145797576"
-  },
-  {
-   "title": "Electrical Design Intern - Energy & Industrial",
-   "employer": "Sargent & Lundy",
-   "location": "Chicago, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$17.50–$20/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:30",
-   "url": "https://veritahire.com/j/145742427"
-  },
-  {
-   "title": "Energy Consulting Intern (Summer 2027) - Electrical",
-   "employer": "Sargent & Lundy",
-   "location": "Chicago, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18–$30/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:30",
-   "url": "https://veritahire.com/j/145742381"
-  },
-  {
-   "title": "Physical Design Intern -- Grid",
-   "employer": "Sargent & Lundy",
-   "location": "Wilmington, DE",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$17.50–$20/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:30",
-   "url": "https://veritahire.com/j/145740659"
-  },
-  {
-   "title": "Foreign Pharmacy Grad - International Pharmacy Intern",
-   "employer": "CVS Health",
-   "location": "Mill Creek, WA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$32.50–$42/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:01",
-   "url": "https://veritahire.com/j/145740235"
-  },
-  {
-   "title": "Lee Jofa Textile Design Internship",
-   "employer": "Kravet",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "USD 17 / hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:19",
-   "url": "https://veritahire.com/j/145717934"
-  },
-  {
-   "title": "Summer Internship - Data Engineering",
-   "employer": "Chartway Credit Union",
-   "location": "Virginia Beach, VA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:45",
-   "url": "https://veritahire.com/j/145717269"
-  },
-  {
-   "title": "Summer Internship - Learning & Development",
-   "employer": "Chartway Credit Union",
-   "location": "Virginia Beach, VA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:45",
-   "url": "https://veritahire.com/j/145717267"
-  },
-  {
-   "title": "Summer Internship - Core Developer",
-   "employer": "Chartway Credit Union",
-   "location": "Virginia Beach, VA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:45",
-   "url": "https://veritahire.com/j/145717265"
-  },
-  {
-   "title": "Parks and Recreation Intern",
-   "employer": "City of Lakeville",
-   "location": "Lakeville, MN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$22.14 - $25.66 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:47",
-   "url": "https://veritahire.com/j/145658867"
-  },
-  {
-   "title": "Human Resources Intern",
-   "employer": "City of Lakeville",
-   "location": "Lakeville, MN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$22.14 - $25.66 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:47",
-   "url": "https://veritahire.com/j/145658866"
-  },
-  {
-   "title": "Environmental Resources Intern",
-   "employer": "City of Lakeville",
-   "location": "Lakeville, MN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$22.14 - $25.66 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:47",
-   "url": "https://veritahire.com/j/145658864"
-  },
-  {
-   "title": "Nurse Intern Oncology",
-   "employer": "Ascension (Oracle Recruiting)",
-   "location": "Wichita, KS",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$16.95 - $20.23 an hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:56",
-   "url": "https://veritahire.com/j/145650195"
-  },
-  {
-   "title": "Human Services Job Link Intern",
-   "employer": "Sonoma County Sheriff’s Office",
-   "location": "Santa Rosa, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.30 - $28.32 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:28",
-   "url": "https://veritahire.com/j/145620580"
-  },
-  {
-   "title": "System App Dev & Sustainment Intern, Spring 2027",
-   "employer": "Disney Media & Entertainment Distribution",
-   "location": "Orlando, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$43.00 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 17:56",
-   "url": "https://veritahire.com/j/145563521"
-  },
-  {
-   "title": "Clinical Leader Intern - Salinas",
-   "employer": "Center for Social Dynamics (CSD)",
-   "location": "Salinas, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20–$29/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 02:30",
-   "url": "https://veritahire.com/j/145522756"
-  },
-  {
-   "title": "System App Dev & Sustainment Intern, Spring 2027",
-   "employer": "The Walt Disney Company",
-   "location": "Orlando, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$43.00 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 16:06",
-   "url": "https://veritahire.com/j/145472044"
-  },
-  {
-   "title": "Intern",
-   "employer": "Cintas",
-   "location": "CT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$16.94 - $22.28/Hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:32",
-   "url": "https://veritahire.com/j/145435193"
-  },
-  {
-   "title": "Intern (Spring/Summer)",
-   "employer": "Macon-bibb County Consolidated Government",
-   "location": "GA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20.00 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:41",
-   "url": "https://veritahire.com/j/145407798"
-  },
-  {
-   "title": "Oracle Support Intern",
-   "employer": "Global Partners LP",
-   "location": "Newton, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:28",
-   "url": "https://veritahire.com/j/145393719"
-  },
-  {
-   "title": "HR Intern",
-   "employer": "Global Partners LP",
-   "location": "Newton, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:28",
-   "url": "https://veritahire.com/j/145393655"
-  },
-  {
-   "title": "Brand Program Intern",
-   "employer": "Global Partners LP",
-   "location": "Newton, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:28",
-   "url": "https://veritahire.com/j/145393588"
-  },
-  {
-   "title": "Field Engineering and Integration Intern",
-   "employer": "Avi Systems",
-   "location": "Arlington Heights, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18–$23/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:09",
-   "url": "https://veritahire.com/j/145305410"
-  },
-  {
-   "title": "Intern (Part-Time/Year-Round) - City",
-   "employer": "City of Oklahoma City",
-   "location": "Oklahoma City, OK",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$17.50–$22.50/hr",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:54",
-   "url": "https://veritahire.com/j/145302523"
-  },
-  {
-   "title": "Nurse Intern, Observation, Per Diem, 07A-7:30P",
-   "employer": "Baptist Health",
-   "location": "Miami, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.50 / hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:46",
-   "url": "https://veritahire.com/j/145282789"
-  },
-  {
-   "title": "Faculty Intern Temporary -- Professional Expert",
-   "employer": "Kern Community College District",
-   "location": "Bakersfield College -- Panorama Campus, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$45.38 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:34",
-   "url": "https://veritahire.com/j/145256487"
-  },
-  {
-   "title": "Community/Cultural Calendar Development Intern",
-   "employer": "Boston Public Library",
-   "location": "Boston, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20.00 Hourly",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:55",
-   "url": "https://veritahire.com/j/145251908"
-  },
-  {
-   "title": "Digital Platforms Intern - Summer 2027",
-   "employer": "Consumers Credit Union, Illinois",
-   "location": "Lake Forest, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20.50 to $22.50 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:31",
-   "url": "https://veritahire.com/j/145251676"
-  },
-  {
-   "title": "Compliance Intern - Summer 2027",
-   "employer": "Consumers Credit Union, Illinois",
-   "location": "Lake Forest, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$19.50 to $21.50 per hour",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:31",
-   "url": "https://veritahire.com/j/145251675"
-  },
-  {
-   "title": "Sales Intern-Summer",
-   "employer": "Actalent",
-   "location": "Dublin, OH",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$45K",
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:25",
-   "url": "https://veritahire.com/j/145226422"
-  },
-  {
-   "title": "Tax Audit Intern",
-   "employer": "City of New York (cityjobs.nyc.gov)",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 16:09",
-   "url": "https://veritahire.com/j/146417055"
-  },
-  {
-   "title": "FDC Graduate Intern",
-   "employer": "City of New York (cityjobs.nyc.gov)",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 16:09",
-   "url": "https://veritahire.com/j/146417051"
   },
   {
    "title": "Bureau of Bridges - Civil Engineer Intern",
@@ -1785,8 +2907,30 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 16:09",
+   "last_confirmed": "2026-12-28 12:28",
    "url": "https://veritahire.com/j/146417049"
+  },
+  {
+   "title": "FDC Graduate Intern",
+   "employer": "City of New York (cityjobs.nyc.gov)",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-28 12:28",
+   "url": "https://veritahire.com/j/146417051"
+  },
+  {
+   "title": "Tax Audit Intern",
+   "employer": "City of New York (cityjobs.nyc.gov)",
+   "location": "NY",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-28 12:28",
+   "url": "https://veritahire.com/j/146417055"
   },
   {
    "title": "Environmental Intern",
@@ -1796,7 +2940,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:00",
+   "last_confirmed": "2026-12-29 04:37",
    "url": "https://veritahire.com/j/146240684"
   },
   {
@@ -1807,7 +2951,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:49",
+   "last_confirmed": "2026-12-29 03:57",
    "url": "https://veritahire.com/j/146232852"
   },
   {
@@ -1818,7 +2962,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:49",
+   "last_confirmed": "2026-12-29 03:57",
    "url": "https://veritahire.com/j/146232849"
   },
   {
@@ -1829,7 +2973,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:48",
+   "last_confirmed": "2026-12-29 03:57",
    "url": "https://veritahire.com/j/146232833"
   },
   {
@@ -1840,7 +2984,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:16",
+   "last_confirmed": "2026-12-29 04:45",
    "url": "https://veritahire.com/j/146229264"
   },
   {
@@ -1851,7 +2995,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 05:03",
+   "last_confirmed": "2026-12-29 01:36",
    "url": "https://veritahire.com/j/146226480"
   },
   {
@@ -1862,7 +3006,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 05:03",
+   "last_confirmed": "2026-12-29 01:36",
    "url": "https://veritahire.com/j/146226479"
   },
   {
@@ -1873,7 +3017,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:06",
+   "last_confirmed": "2026-12-29 04:40",
    "url": "https://veritahire.com/j/146218252"
   },
   {
@@ -1884,7 +3028,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146213678"
   },
   {
@@ -1895,7 +3039,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:38",
    "url": "https://veritahire.com/j/146213568"
   },
   {
@@ -1906,7 +3050,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:38",
    "url": "https://veritahire.com/j/146213368"
   },
   {
@@ -1917,7 +3061,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:37",
    "url": "https://veritahire.com/j/146213082"
   },
   {
@@ -1928,19 +3072,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:37",
    "url": "https://veritahire.com/j/146213081"
-  },
-  {
-   "title": "Junior High School Student Teacher/Intern",
-   "employer": "Colville School District 115",
-   "location": "Colville, WA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
-   "url": "https://veritahire.com/j/146206540"
   },
   {
    "title": "Hofstetter Elementary School Student Teacher/Intern",
@@ -1950,19 +3083,30 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146206538"
   },
   {
-   "title": "Fort Colville Elementary Student Teacher/Intern",
+   "title": "Junior High School Student Teacher/Intern",
    "employer": "Colville School District 115",
    "location": "Colville, WA",
    "remote": false,
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
-   "url": "https://veritahire.com/j/146206535"
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/146206540"
+  },
+  {
+   "title": "Colville High School Student Teacher/Intern",
+   "employer": "Colville School District 115",
+   "location": "Colville, WA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-29 03:36",
+   "url": "https://veritahire.com/j/146206531"
   },
   {
    "title": "Campus Security Student Intern",
@@ -1972,7 +3116,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:27",
+   "last_confirmed": "2026-12-29 03:36",
    "url": "https://veritahire.com/j/146206419"
   },
   {
@@ -1983,7 +3127,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:15",
+   "last_confirmed": "2026-12-29 03:25",
    "url": "https://veritahire.com/j/146204592"
   },
   {
@@ -1994,7 +3138,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:15",
+   "last_confirmed": "2026-12-29 03:25",
    "url": "https://veritahire.com/j/146204572"
   },
   {
@@ -2005,7 +3149,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:41",
+   "last_confirmed": "2026-12-29 04:38",
    "url": "https://veritahire.com/j/146202086"
   },
   {
@@ -2016,7 +3160,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:40",
+   "last_confirmed": "2026-12-29 04:38",
    "url": "https://veritahire.com/j/146201231"
   },
   {
@@ -2027,7 +3171,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:39",
+   "last_confirmed": "2026-12-29 04:35",
    "url": "https://veritahire.com/j/146199895"
   },
   {
@@ -2038,7 +3182,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:34",
+   "last_confirmed": "2026-12-29 04:03",
    "url": "https://veritahire.com/j/146188341"
   },
   {
@@ -2049,19 +3193,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 11:33",
+   "last_confirmed": "2026-12-29 04:02",
    "url": "https://veritahire.com/j/146186964"
-  },
-  {
-   "title": "Student Position - Student Research Assistant / Intern",
-   "employer": "Eastern University",
-   "location": "St. Davids, PA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:34",
-   "url": "https://veritahire.com/j/146157612"
   },
   {
    "title": "Student Position - CBL Marketing Intern",
@@ -2071,8 +3204,19 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:34",
+   "last_confirmed": "2026-12-29 02:45",
    "url": "https://veritahire.com/j/146157591"
+  },
+  {
+   "title": "Student Position - Student Research Assistant / Intern",
+   "employer": "Eastern University",
+   "location": "St. Davids, PA",
+   "remote": false,
+   "employment_type": "internship",
+   "pay_as_posted": null,
+   "first_seen": "2026-12-25",
+   "last_confirmed": "2026-12-29 02:45",
+   "url": "https://veritahire.com/j/146157612"
   },
   {
    "title": "Nurse Intern L, 6p-6a, PRN, Float Pool",
@@ -2082,19 +3226,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:33",
+   "last_confirmed": "2026-12-29 02:44",
    "url": "https://veritahire.com/j/146156682"
-  },
-  {
-   "title": "Community Engagement Intern",
-   "employer": "STCU",
-   "location": "Liberty Lake, WA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:41",
-   "url": "https://veritahire.com/j/146155907"
   },
   {
    "title": "Internship-Professional",
@@ -2104,7 +3237,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 10:03",
+   "last_confirmed": "2026-12-29 02:13",
    "url": "https://veritahire.com/j/146137697"
   },
   {
@@ -2115,7 +3248,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 09:59",
+   "last_confirmed": "2026-12-29 02:17",
    "url": "https://veritahire.com/j/146131484"
   },
   {
@@ -2126,7 +3259,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 02:30",
+   "last_confirmed": "2026-12-28 23:02",
    "url": "https://veritahire.com/j/146098025"
   },
   {
@@ -2137,7 +3270,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 04:07",
+   "last_confirmed": "2026-12-29 00:17",
    "url": "https://veritahire.com/j/146036173"
   },
   {
@@ -2148,7 +3281,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 04:07",
+   "last_confirmed": "2026-12-29 00:17",
    "url": "https://veritahire.com/j/146036172"
   },
   {
@@ -2159,7 +3292,7 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 04:07",
+   "last_confirmed": "2026-12-29 00:17",
    "url": "https://veritahire.com/j/146036170"
   },
   {
@@ -2170,1141 +3303,8 @@
    "employment_type": "internship",
    "pay_as_posted": null,
    "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 03:42",
+   "last_confirmed": "2026-12-28 23:48",
    "url": "https://veritahire.com/j/146034310"
-  },
-  {
-   "title": "Internship - Sustaining Operations & Digital Solutions Specialist",
-   "employer": "ASML",
-   "location": "Chandler, AZ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:02",
-   "url": "https://veritahire.com/j/145977962"
-  },
-  {
-   "title": "Surety Department - Summer Intern",
-   "employer": "Markel",
-   "location": "TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:06",
-   "url": "https://veritahire.com/j/145976182"
-  },
-  {
-   "title": "Working Assoc. PIP Intern",
-   "employer": "Tierra Del Sol Foundation",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:56",
-   "url": "https://veritahire.com/j/145968359"
-  },
-  {
-   "title": "Teens Make Health Happen Marketing & Communications Internship",
-   "employer": "HealthCorps",
-   "location": "Egg Harbor Township, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:36",
-   "url": "https://veritahire.com/j/145949486"
-  },
-  {
-   "title": "Internship - Project Management | MP Systems",
-   "employer": "Mp Systems Inc.",
-   "location": "WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:27",
-   "url": "https://veritahire.com/j/145947671"
-  },
-  {
-   "title": "Internship",
-   "employer": "SPIN",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:25",
-   "url": "https://veritahire.com/j/145945456"
-  },
-  {
-   "title": "Social Work Internship- Blended Case Management Program",
-   "employer": "SPIN",
-   "location": "PA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 01:25",
-   "url": "https://veritahire.com/j/145945455"
-  },
-  {
-   "title": "Post-Internship Clinical Residency",
-   "employer": "Miami University",
-   "location": "OH",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:32",
-   "url": "https://veritahire.com/j/145940420"
-  },
-  {
-   "title": "Event Specialist Intern",
-   "employer": "Veradigm",
-   "location": "Raleigh, NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:31",
-   "url": "https://veritahire.com/j/145939854"
-  },
-  {
-   "title": "Business Process Intern",
-   "employer": "Veradigm",
-   "location": "Raleigh, NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:31",
-   "url": "https://veritahire.com/j/145939850"
-  },
-  {
-   "title": "Safety Intern",
-   "employer": "Lhoist North America",
-   "location": "AL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 03:30",
-   "url": "https://veritahire.com/j/145935310"
-  },
-  {
-   "title": "Coordinator, Internship Programs",
-   "employer": "University of Nevada-reno",
-   "location": "University of Nevada, NV",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:32",
-   "url": "https://veritahire.com/j/145883034"
-  },
-  {
-   "title": "International Base Intern",
-   "employer": "The World Race",
-   "location": "GA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:04",
-   "url": "https://veritahire.com/j/145881546"
-  },
-  {
-   "title": "Legal Intern",
-   "employer": "Law Offices of Sabrina Li",
-   "location": "Dallas, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:55",
-   "url": "https://veritahire.com/j/145874101"
-  },
-  {
-   "title": "Bilingual Legal Intern (Mandarin)",
-   "employer": "Law Offices of Sabrina Li",
-   "location": "Santa Ana, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:55",
-   "url": "https://veritahire.com/j/145874084"
-  },
-  {
-   "title": "Aviation Administration Intern",
-   "employer": "Avports",
-   "location": "Farmingdale, NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:45",
-   "url": "https://veritahire.com/j/145872154"
-  },
-  {
-   "title": "High School Student Internship (48868)",
-   "employer": "Sandy Pine",
-   "location": "NE",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:05",
-   "url": "https://veritahire.com/j/145862456"
-  },
-  {
-   "title": "IT Intern",
-   "employer": "Molson Coors Beverage Company",
-   "location": "Milwaukee, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:00",
-   "url": "https://veritahire.com/j/145859921"
-  },
-  {
-   "title": "Elgato Social Media Intern",
-   "employer": "Corsair Gaming",
-   "location": "Milpitas, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:54",
-   "url": "https://veritahire.com/j/145856521"
-  },
-  {
-   "title": "Nurse Intern Oncology",
-   "employer": "Ascension",
-   "location": "Wichita, KS",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:59",
-   "url": "https://veritahire.com/j/145852856"
-  },
-  {
-   "title": "Marketing Intern - Fall 2026",
-   "employer": "First United Bank Texas",
-   "location": "TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:15",
-   "url": "https://veritahire.com/j/145835495"
-  },
-  {
-   "title": "Hardware and Systems Developer Intern 2027 -Austin, TX",
-   "employer": "IBM",
-   "location": "Austin",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:18",
-   "url": "https://veritahire.com/j/145828139"
-  },
-  {
-   "title": "Co-op",
-   "employer": "Huseman Group",
-   "location": "OH",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 21:14",
-   "url": "https://veritahire.com/j/145821443"
-  },
-  {
-   "title": "Social Work/Counseling Intern-Outpatient",
-   "employer": "Silver Oaks Behavioral Hospital",
-   "location": "IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 20:55",
-   "url": "https://veritahire.com/j/145816551"
-  },
-  {
-   "title": "Social Work/Counseling Intern-Inpatient",
-   "employer": "Silver Oaks Behavioral Hospital",
-   "location": "IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 20:55",
-   "url": "https://veritahire.com/j/145816550"
-  },
-  {
-   "title": "Agronomy Internship",
-   "employer": "Premier Cooperative",
-   "location": "WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 20:33",
-   "url": "https://veritahire.com/j/145793747"
-  },
-  {
-   "title": "Summer Intern - Quantitative Modeling",
-   "employer": "S&P Global",
-   "location": "Amsterdam, NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:39",
-   "url": "https://veritahire.com/j/145778650"
-  },
-  {
-   "title": "FY25 Graduate Assistant Intern - Women's Wrestling (385)",
-   "employer": "Friends University",
-   "location": "KS",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:53",
-   "url": "https://veritahire.com/j/145761866"
-  },
-  {
-   "title": "Human Service Intern/Extern",
-   "employer": "Eac Network",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 19:10",
-   "url": "https://veritahire.com/j/145670392"
-  },
-  {
-   "title": "Student Intern",
-   "employer": "Norton Sound Health Corporation",
-   "location": "AK",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:47",
-   "url": "https://veritahire.com/j/145657713"
-  },
-  {
-   "title": "Teller I Intern (College) - Part-Time",
-   "employer": "Southside Bank",
-   "location": "TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:31",
-   "url": "https://veritahire.com/j/145623000"
-  },
-  {
-   "title": "Alexander Youth Network Internship (non-paid)",
-   "employer": "Alexander Youth Network",
-   "location": "NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:31",
-   "url": "https://veritahire.com/j/145622342"
-  },
-  {
-   "title": "Dynamic Personal Training Intern",
-   "employer": "Life Time",
-   "location": "Urbandale, IA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-28 02:26",
-   "url": "https://veritahire.com/j/145622118"
-  },
-  {
-   "title": "Data Science Intern - Summer 2027",
-   "employer": "Meijer Great Lakes LP",
-   "location": "Grand Rapids, MI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:28",
-   "url": "https://veritahire.com/j/145621411"
-  },
-  {
-   "title": "2027 MoMA Summer Internship - Retail, Finance",
-   "employer": "MoMA",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:19",
-   "url": "https://veritahire.com/j/145615580"
-  },
-  {
-   "title": "2027 CUNY Conservation Training Summer Internship Program",
-   "employer": "MoMA",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:19",
-   "url": "https://veritahire.com/j/145615481"
-  },
-  {
-   "title": "Early Childhood Education Internship Program",
-   "employer": "Starfish Family Services",
-   "location": "MI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:09",
-   "url": "https://veritahire.com/j/145578114"
-  },
-  {
-   "title": "INTERNSHIP - Nursing",
-   "employer": "InterCommunity",
-   "location": "CT",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 17:52",
-   "url": "https://veritahire.com/j/145557342"
-  },
-  {
-   "title": "Internship - Human Resources/Recruiting",
-   "employer": "Jevs Human Services",
-   "location": "NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 17:49",
-   "url": "https://veritahire.com/j/145552649"
-  },
-  {
-   "title": "Intern - Therapy",
-   "employer": "Ucp of Central Florida",
-   "location": "FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 17:08",
-   "url": "https://veritahire.com/j/145481604"
-  },
-  {
-   "title": "Summer Internship Program",
-   "employer": "Vantage Bank",
-   "location": "TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 18:33",
-   "url": "https://veritahire.com/j/145431269"
-  },
-  {
-   "title": "Clinical Nurse Specialist or Intern",
-   "employer": "Franciscan Health",
-   "location": "Crown Point, IN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:28",
-   "url": "https://veritahire.com/j/145404971"
-  },
-  {
-   "title": "Dynamic Personal Training Intern",
-   "employer": "Life Time (careers.lifetime.life)",
-   "location": "Urbandale, IA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 15:27",
-   "url": "https://veritahire.com/j/145389639"
-  },
-  {
-   "title": "Finance & Accounting Internship (MBA, Summer 2027)",
-   "employer": "Sandisk",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:56",
-   "url": "https://veritahire.com/j/145386260"
-  },
-  {
-   "title": "Finance & Accounting Internship (Bachelors, Summer 2027)",
-   "employer": "Sandisk",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:56",
-   "url": "https://veritahire.com/j/145386259"
-  },
-  {
-   "title": "Finance & Accounting Internship (MS, Summer 2027)",
-   "employer": "Sandisk",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 23:56",
-   "url": "https://veritahire.com/j/145386257"
-  },
-  {
-   "title": "Brand Program Intern",
-   "employer": "Global Partners LP (Alltown, Miller Convenience)",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:03",
-   "url": "https://veritahire.com/j/145364374"
-  },
-  {
-   "title": "Oracle Support Intern",
-   "employer": "Global Partners LP (Alltown, Miller Convenience)",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:03",
-   "url": "https://veritahire.com/j/145364373"
-  },
-  {
-   "title": "HR Intern",
-   "employer": "Global Partners LP (Alltown, Miller Convenience)",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 22:03",
-   "url": "https://veritahire.com/j/145364372"
-  },
-  {
-   "title": "Summer 2027 - Payment Services (Fraud) Internship",
-   "employer": "Summit Logo",
-   "location": "Cottage Grove, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 14:40",
-   "url": "https://veritahire.com/j/145345351"
-  },
-  {
-   "title": "Summer 2027 - Learning Experience and Career Development Internship",
-   "employer": "Summit Logo",
-   "location": "Cottage Grove, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 14:40",
-   "url": "https://veritahire.com/j/145345350"
-  },
-  {
-   "title": "Summer 2027 - Software Engineer Internship",
-   "employer": "Summit Logo",
-   "location": "Cottage Grove, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 14:40",
-   "url": "https://veritahire.com/j/145345349"
-  },
-  {
-   "title": "Clinic Based Counselor | Internship| Accepting 2027 Students",
-   "employer": "Heritage Health (dirne Health Centers, Inc)",
-   "location": "ID",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 14:30",
-   "url": "https://veritahire.com/j/145341376"
-  },
-  {
-   "title": "Engineering Spring 2027 Internship (Toronto, Canada)",
-   "employer": "Baker Industries, A Lincoln Electric Company",
-   "location": "Toronto, OH",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 14:24",
-   "url": "https://veritahire.com/j/145332355"
-  },
-  {
-   "title": "Intern",
-   "employer": "Dollar Bank",
-   "location": "Pittsburgh, PA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 14:56",
-   "url": "https://veritahire.com/j/145305420"
-  },
-  {
-   "title": "Nurse Intern, Emergency Department, PT, 7P-4:30A",
-   "employer": "Baptist Health",
-   "location": "Miami, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:46",
-   "url": "https://veritahire.com/j/145283334"
-  },
-  {
-   "title": "Video Collection Cataloging Intern",
-   "employer": "Wildlife Conservation Society",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:43",
-   "url": "https://veritahire.com/j/145264656"
-  },
-  {
-   "title": "Federal Legislative Intern",
-   "employer": "Wildlife Conservation Society",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:43",
-   "url": "https://veritahire.com/j/145264644"
-  },
-  {
-   "title": "Project TRUE Field Research Assistant Intern",
-   "employer": "Wildlife Conservation Society",
-   "location": "NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:43",
-   "url": "https://veritahire.com/j/145264643"
-  },
-  {
-   "title": "Hospitality Leader Intern- Summer 2027 (FSU-Dedman College of Hospitality ONLY)",
-   "employer": "Rosen Hotels & Resorts",
-   "location": "Orlando, FL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:48",
-   "url": "https://veritahire.com/j/145259896"
-  },
-  {
-   "title": "Pharmacy Technician Intern - $22hr",
-   "employer": "Actalent",
-   "location": "Clayton, NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 13:25",
-   "url": "https://veritahire.com/j/145227006"
-  },
-  {
-   "title": "Summer 2027 Internship - Quantum Software (QSW)",
-   "employer": "Infleqtion",
-   "location": "Chicago, IL",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-25",
-   "last_confirmed": "2026-12-27 12:47",
-   "url": "https://veritahire.com/j/145209830"
-  },
-  {
-   "title": "Intern, Marketing (multiple Hackensack Meridian locations)",
-   "employer": "Hackensack Meridian Health",
-   "location": "Edison, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18.50/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 12:00",
-   "url": "https://veritahire.com/j/145191587"
-  },
-  {
-   "title": "Medical Assistant Intern",
-   "employer": "Hackensack Meridian Health",
-   "location": "Neptune, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$17.50/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 12:00",
-   "url": "https://veritahire.com/j/145191494"
-  },
-  {
-   "title": "IVLP Intern II Spring",
-   "employer": "World Learning",
-   "location": "DC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18.40–$20.10/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 22:34",
-   "url": "https://veritahire.com/j/145157918"
-  },
-  {
-   "title": "IVLP Intern I, Spring",
-   "employer": "World Learning",
-   "location": "DC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$18.40–$20.10/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 22:34",
-   "url": "https://veritahire.com/j/145157917"
-  },
-  {
-   "title": "PHARMACY INTERN",
-   "employer": "The University of New Mexico Health Sciences Center",
-   "location": "Albuquerque, NM",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.06/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:27",
-   "url": "https://veritahire.com/j/145148624"
-  },
-  {
-   "title": "Summer 2027 IT Intern - EAPS Integration",
-   "employer": "Pseg",
-   "location": "NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$38K–$57K",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:47",
-   "url": "https://veritahire.com/j/145118251"
-  },
-  {
-   "title": "Summer 2027 IT Intern - Meter to Cash Team",
-   "employer": "Pseg",
-   "location": "NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$38K–$57K",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:47",
-   "url": "https://veritahire.com/j/145118214"
-  },
-  {
-   "title": "is Summer 2027 Staff Intern - Customer Solutions Outreach Team",
-   "employer": "Pseg",
-   "location": "NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$38K–$57K",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:47",
-   "url": "https://veritahire.com/j/145118170"
-  },
-  {
-   "title": "Software Engineering Intern",
-   "employer": "Zoll Medical Corporation",
-   "location": "Chelmsford, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$27/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 17:03",
-   "url": "https://veritahire.com/j/145097083"
-  },
-  {
-   "title": "Pharmacy Graduate Intern Non Us Education",
-   "employer": "Walgreens",
-   "location": "MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$33.50–$45.30/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 04:28",
-   "url": "https://veritahire.com/j/145075394"
-  },
-  {
-   "title": "Business Development and Corporate Strategy Intern",
-   "employer": "Neurocrine Biosciences",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$21–$28.12/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 02:30",
-   "url": "https://veritahire.com/j/145051052"
-  },
-  {
-   "title": "Pipeline Commercial Insights and Analytics Intern",
-   "employer": "Neurocrine Biosciences",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$21–$28.12/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 02:30",
-   "url": "https://veritahire.com/j/145051051"
-  },
-  {
-   "title": "Medicinal Chemistry Intern",
-   "employer": "Neurocrine Biosciences",
-   "location": "CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$21–$28.12/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 02:30",
-   "url": "https://veritahire.com/j/145051049"
-  },
-  {
-   "title": "Student Community Intern (Part-time)",
-   "employer": "El Paso Community College",
-   "location": "El Paso, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$12.50/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 05:36",
-   "url": "https://veritahire.com/j/145037537"
-  },
-  {
-   "title": "Unity Bank Internship",
-   "employer": "Unity Bank",
-   "location": "Clinton, NJ",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20 per hour",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 00:31",
-   "url": "https://veritahire.com/j/144979642"
-  },
-  {
-   "title": "ML Engineer Intern, Edge AI & Model Optimization (Summer 27)",
-   "employer": "Evolv Technologies Inc.",
-   "location": "Waltham, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20–$27/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 01:46",
-   "url": "https://veritahire.com/j/144850332"
-  },
-  {
-   "title": "Applied Scientist Intern, CV & Sensor Fusion (Summer 27)",
-   "employer": "Evolv Technologies Inc.",
-   "location": "Waltham, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$20–$27/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 01:46",
-   "url": "https://veritahire.com/j/144850329"
-  },
-  {
-   "title": "Summer 2027 Electrical Engineering Intern (May to August)",
-   "employer": "SharkNinja",
-   "location": "Needham, MA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$27–$40/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 01:37",
-   "url": "https://veritahire.com/j/144849717"
-  },
-  {
-   "title": "Mechanical Engineering Intern - Summer 2027",
-   "employer": "WSP",
-   "location": "Milwaukee, WI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$23.03–$29.96/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 01:38",
-   "url": "https://veritahire.com/j/144828572"
-  },
-  {
-   "title": "Intern, Radiography Technologist",
-   "employer": "Denver Health",
-   "location": "Denver, CO",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": "$22/hr",
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 19:03",
-   "url": "https://veritahire.com/j/144801930"
-  },
-  {
-   "title": "Management Internship",
-   "employer": "Menards",
-   "location": "COTTAGE GROVE, MN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:59",
-   "url": "https://veritahire.com/j/145190772"
-  },
-  {
-   "title": "Quality Summer Internship Positions",
-   "employer": "Cummins",
-   "location": "Columbus, IN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:49",
-   "url": "https://veritahire.com/j/145187850"
-  },
-  {
-   "title": "Networks CNS Intern",
-   "employer": "Ericsson",
-   "location": "Plano, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:48",
-   "url": "https://veritahire.com/j/145186969"
-  },
-  {
-   "title": "Audio Visual Integration Intern - Summer 2027",
-   "employer": "Rocket Companies",
-   "location": "Detroit, MI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 12:40",
-   "url": "https://veritahire.com/j/145176962"
-  },
-  {
-   "title": "Summer Intern - Wrangler Western Marketing",
-   "employer": "Kontoor Brands, Inc.",
-   "location": "Greensboro, NC",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 23:32",
-   "url": "https://veritahire.com/j/145172171"
-  },
-  {
-   "title": "Administrative Intern",
-   "employer": "Metro One LPSG",
-   "location": "Plano, TX",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 20:58",
-   "url": "https://veritahire.com/j/145170006"
-  },
-  {
-   "title": "Casual Hire - Mental Health Intern / Pre-Licensee",
-   "employer": "University of Hawai'i",
-   "location": "Honolulu, HI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 11:40",
-   "url": "https://veritahire.com/j/145154028"
-  },
-  {
-   "title": "Intern Diesel Mechanic (Paid)",
-   "employer": "United Rentals",
-   "location": "Tulsa, OK",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 10:41",
-   "url": "https://veritahire.com/j/145087273"
-  },
-  {
-   "title": "Student Intern - Alcorn Experiment Station",
-   "employer": "Alcorn State University",
-   "location": "Lorman, MS",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 10:34",
-   "url": "https://veritahire.com/j/145085331"
-  },
-  {
-   "title": "TWP (Faculty Intern)",
-   "employer": "Mt. San Jacinto College",
-   "location": "Orange County, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 10:03",
-   "url": "https://veritahire.com/j/145050392"
-  },
-  {
-   "title": "Psychological Services Intern Temporary Pool",
-   "employer": "Foothill-De Anza Community College District",
-   "location": "San Jose, CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 05:47",
-   "url": "https://veritahire.com/j/145037587"
-  },
-  {
-   "title": "R&D Intern",
-   "employer": "Enovix",
-   "location": "Fremont CA",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 16:08",
-   "url": "https://veritahire.com/j/144964566"
-  },
-  {
-   "title": "Oncology - High School Intern, Clinical",
-   "employer": "Sanford Health",
-   "location": "Bismarck, ND",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 03:23",
-   "url": "https://veritahire.com/j/144899264"
-  },
-  {
-   "title": "IT Application Analyst Intern - Manufacturing and Logistics",
-   "employer": "MillerKnoll",
-   "location": "MI",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 23:31",
-   "url": "https://veritahire.com/j/144837753"
-  },
-  {
-   "title": "Data Center Engineering & Project Management Summer 2027 Internship - Bear, DE",
-   "employer": "JLL",
-   "location": "Bear, DE",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 04:00",
-   "url": "https://veritahire.com/j/144829912"
-  },
-  {
-   "title": "Engineering Summer 2027 Internship - Brooklyn, NY",
-   "employer": "JLL",
-   "location": "Brooklyn, NY",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-28 04:00",
-   "url": "https://veritahire.com/j/144829909"
-  },
-  {
-   "title": "Pharmacy Intern",
-   "employer": "Arkansas Children's",
-   "location": "AR",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 22:40",
-   "url": "https://veritahire.com/j/144822501"
-  },
-  {
-   "title": "Student Intern Neuroscience Med Surg",
-   "employer": "Community Health Systems",
-   "location": "Fort Wayne, IN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 23:14",
-   "url": "https://veritahire.com/j/144756530"
-  },
-  {
-   "title": "Student Intern Neuro Spine Med Surg PRN",
-   "employer": "Community Health Systems",
-   "location": "Fort Wayne, IN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 23:14",
-   "url": "https://veritahire.com/j/144756529"
-  },
-  {
-   "title": "Student Intern Inpatient Ortho PRN",
-   "employer": "Community Health Systems",
-   "location": "Fort Wayne, IN",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 23:14",
-   "url": "https://veritahire.com/j/144756528"
-  },
-  {
-   "title": "Gov. Ofc. of Crime Prevention & Policy 2027 Spring Internship (Contingent Worker)",
-   "employer": "State of Maryland",
-   "location": "Annapolis, MD",
-   "remote": false,
-   "employment_type": "internship",
-   "pay_as_posted": null,
-   "first_seen": "2026-12-24",
-   "last_confirmed": "2026-12-27 22:57",
-   "url": "https://veritahire.com/j/144736808"
   }
  ]
 }
