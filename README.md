@@ -17,10 +17,145 @@ around 2.9 million live jobs free at [veritahire.com](https://veritahire.com/sea
 Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritahire/us-entry-level-jobs) · [Remote Jobs in the US](https://github.com/veritahire/remote-jobs-us) · [US Nursing Jobs (RN, LPN/LVN, NP, CNA)](https://github.com/veritahire/nursing-jobs-us) · [US Jobs That Post Their Pay](https://github.com/veritahire/jobs-with-pay-us)
 
 <!-- jobs:start -->
-**300 jobs**, updated 2026-12-29. Every one was confirmed on the employer's own career site in the last 3 days.
+**300 jobs**, updated 2026-12-30. Every one was confirmed on the employer's own career site in the last 3 days.
 
 | Role | Employer | Location | Pay (as posted) | Type | Posted | |
 |---|---|---|---|---|---|---|
+| Pharmacy Intern | Kaiser Permanente | Santa Rosa, CA | $42.55–$44.77/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151702331) |
+| Registered Nurse RN Intern Operating Room | AdventHealth (jobs.adventhealth.com) | Orlando, FL | $31.85–$52.76/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151678307) |
+| Live Operations Intern | Perdue Farms | Salisbury, MD | $21.90 - $28.13 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151620317) |
+| Refinery Operations Intern | Perdue Farms | Salisbury, MD | $21.90 - $28.13 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151620316) |
+| SURGICAL TECH INTERN | Aspirus Health | Iron River, MI | $16/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151595556) |
+| Student Internship - Brand Design - New York - Summer 2027 | Gensler | NY | $31 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151551797) |
+| Student Internship - Marketing - New York - Summer 2027 | Gensler | NY | $31 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151551796) |
+| Student Internship - Public Relations - New York - Summer 2027 | Gensler | NY | $31 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151551791) |
+| Pharmacy Underwriting Summer Internship Program | The Cigna Group | Morris Plains, NJ | $25 / hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151535309) |
+| Intern, Youth Residential | Community Solutions, Inc. (csi) | CT - SAIL Program - Meriden, CT | $16.94 - $16.94 Hourly | Internship | 2026-12-30 | [View](https://veritahire.com/j/151533829) |
+| Corporate & Institutional Banking Undergraduate Intern - Commercial & Corporate Banking | PNC Bank | Cincinnati, OH | $25.24–$42.07/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151531457) |
+| Summer 2027 Intern - Product Management, Enterprise Security | Salesforce | WA | $43 - $52 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151523855) |
+| Intern | Cintas | CA | $18.30 - $24.71 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151489567) |
+| ESE/SCS Intern | Carmel Clay Parks & Recreation | Carmel, IN | $12/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151481112) |
+| Software Engineer, Embedded (Internship) | Woven By Toyota | Ann Arbor, MI | $30 - $55 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151478603) |
+| Pharmacy Intern | Cleveland Clinic | Akron, OH | $23/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151473136) |
+| Conservation Tourism Intern | World Wildlife Fund, Inc | Remote (DC) | $23 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151455802) |
+| Wildlife and Conservation Tourism Intern | World Wildlife Fund, Inc | Remote (DC) | $21 per hour | Internship | 2026-12-30 | [View](https://veritahire.com/j/151455801) |
+| Summer Sales Intern | ADP | Allentown, PA | $15.53/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151455367) |
+| Hospitality Intern | Clayton Homes | Maryville, TN | $22.34–$27.93/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151403690) |
+| Corporate Accounting Intern | Clayton Homes | Maryville, TN | $22.34–$27.93/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151403688) |
+| PHARMACIST GRADUATE INTERN | Kroger | Westerville, OH | $20–$30/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151398952) |
+| Construction Intern - Preferred Projects Group - Chicago Summer 2027 | F.H. Paschen | Chicago, IL | $24 - $26/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151397495) |
+| Pharmacy Intern | Walgreens | Dayton, OH | $16.50/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151390420) |
+| Pharmacy Intern Grad | Walgreens | Glendale, AZ | $33.50–$45.30/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151389706) |
+| Pharmacy Graduate Intern Non Us Education | Walgreens | AZ | $33.50–$45.30/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151389482) |
+| Engineering Intern | SEL | WA | $24.25–$33/hr | Internship | 2026-12-30 | [View](https://veritahire.com/j/151385526) |
+| Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | Teradyne | North Reading, MA | $25.50–$47/hr | - | 2026-12-30 | [View](https://veritahire.com/j/151538255) |
+| EHS Co-Op, Spring/Fall 2027 | Precision Castparts Corp. | Niskayuna, NY | $20–$22/hr | - | 2026-12-30 | [View](https://veritahire.com/j/151478697) |
+| Biomedical Technician Intern | Agiliti | El Paso, TX | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151722893) |
+| Client Services Intern | Knights of Columbus | MA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151710970) |
+| 2027 Paid Summer Internship - Sales Representative at Premier Roofing | Premier Roofing Company | KS | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151710845) |
+| Registered Nurse (RN)-OR Internship | Premier Health Partners | DAYTON, OH | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151702622) |
+| Electrical Engineering Intern - Summer 2027 | Salas O'Brien | Houston, TX | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151689501) |
+| Mechanical Engineer Intern | Salas O'Brien | Charlotte, NC | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151689500) |
+| Global Marketing Intern | Pacific Seafood | OR | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151663525) |
+| Bilingual Training & Development Intern | Pacific Seafood | OR | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151663520) |
+| Internal Audit Intern | PrimeLending, A PlainsCapital Company - Irvine | Dallas, TX | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151662308) |
+| Pharmacy Intern (Per Diem) | Hartford HealthCare | Bridgeport, CT | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151658566) |
+| Clinical Intern | Recovery Centers of America | Westminster, MA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151621178) |
+| Civil Engineering Intern | Pennoni | Warrington, PA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151620919) |
+| Mechanical Engineer (Intern)) | Barry-wehmiller | Flagstaff, AZ | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151605009) |
+| IT Service & Support Intern | Green Bay Packaging | Green Bay, WI | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151562041) |
+| Rosen College Hospitality Intern Opportunities | Loews Hotels & Co | Orlando, FL | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151547118) |
+| Intern - Accounting | ELLWOOD Group Inc | New Castle, PA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151535524) |
+| Member Outreach Undergraduate Summer Intern - FL | Centene | Remote (FL) | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151524299) |
+| Geophysics Summer Internship | Terracon | Tampa, FL | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151523076) |
+| Intern - Geotech Dept. | Terracon | Houston, TX | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151523057) |
+| Bach. of Social Work Internship - 2027 Summer Semester-Minot | Dakota Boys and Girls Ranch | Minot, ND | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151509531) |
+| Intern - Part Time | Cintas | PA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151489424) |
+| Spring 2027 Mechanical Engineering Co-op Assignment | Precision Castparts Corp. | Douglas, GA | - | Full-time | 2026-12-30 | [View](https://veritahire.com/j/151478741) |
+| Spring 2027 Operations Co-op Assignment | Precision Castparts Corp. | Douglas, GA | - | Full-time | 2026-12-30 | [View](https://veritahire.com/j/151478739) |
+| Software Engineer, Tooling (Internship) | Woven By Toyota | Ann Arbor, MI | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151478622) |
+| Technology Support Intern | Colorado Legal Services | Denver, CO | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151472150) |
+| Summer 2027 Internship: Data Center Infrastructure Management (DCIM) | QTS | Ashburn, VA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151457213) |
+| Summer 2027 Internship: Procurement and Supply Chain | QTS | Overland Park, KS | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151456656) |
+| Security Analyst Internship | Wellmark, Inc | Des Moines, IA | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151456414) |
+| Belonging & Employee Experience Graduate Intern | World Wildlife Fund, Inc | DC | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151455800) |
+| Culinary Co-Op - The Hotel Hershey | Hershey Entertainment & Resorts Company | Hershey, PA | - | Part-time | 2026-12-30 | [View](https://veritahire.com/j/151441593) |
+| Management Internship | Menards | YORKVILLE, IL | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151437254) |
+| Valuation & Modeling Intern - Summer 2027 | Grant Thornton US | Houston, TX | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151430837) |
+| Intern | Cost & Compliance Associates | Maple Grove - Minneapolis, MN | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151421134) |
+| Signal Injection Engineering Intern | Torch Technologies, Inc. | Redstone Arsenal, AL | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151420081) |
+| Strategic Growth & Marketing Internship | Charter Next Generation (internships) | Chicago, IL | - | Internship | 2026-12-30 | [View](https://veritahire.com/j/151396767) |
+| Massport Police Intern | Massachusetts Port Authority | South Boston, MA | $22.00 Hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/151376256) |
+| Maritime Business Development & Operations Intern | Massachusetts Port Authority | South Boston, MA | $22.00 Hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/151376247) |
+| Security & Emergency Preparedness Intern | Massachusetts Port Authority | East Boston, MA | $22.00 Hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/151376239) |
+| Planning Intern / Management Analyst (Part-Time) | City of Highland Park | IL | $22.24 - $27.79 Hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/151374262) |
+| Construction and Facilities Intern | Vast | Long Beach, CA | $30–$35/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151317896) |
+| Intern - Data AI/ML Engineering - Plymouth, MN - Summer 2027 | Philips | Plymouth, MN | $33–$36/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151311786) |
+| Space Vehicle Systems Engineering Intern, Summer 2027 | BAE Systems | Boulder, CO | $26.50–$35.75/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151291361) |
+| Accounting Internship Winter 2027 | BAE Systems | Kingsport, TN | $38K–$51K | Internship | 2026-12-29 | [View](https://veritahire.com/j/151291339) |
+| 2027 Summer Internship Program: AI/ML for Drug Discovery Intern | Takeda (incl. BioLife Plasma) | Cambridge, MA | $46/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151228899) |
+| Pharmacy Intern, Chartwell Infusion Pharmacy | UPMC | Oakdale, PA | $ 20.8-31.94 USD | Internship | 2026-12-29 | [View](https://veritahire.com/j/151183502) |
+| Physical AI Technical Marketing Engineering Intern, Events and Program - Fall 2027 | NVIDIA USA | CA | $20–$94/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151178726) |
+| Pharmacy Intern | Intermountain Health | UT | $23.58/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151168987) |
+| AI & Automation Summer Intern | Sharp Electronics | Montvale, NJ | $23/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151164028) |
+| 2027 Engineering Intern GST061 | Wiregrass Georgia Technical College | GA | $20–$23/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151158687) |
+| Ascend Intern - Parks & Recreation Business Services | City of Sioux Falls | City of Sioux Falls, SD | $18.85 Hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/151150696) |
+| Spring Marketing Intern | Greater Green Bay Ymca | Association Office - Green Bay, WI | $15/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151137563) |
+| Plumbing Engineering Summer Intern | Syska Hennessy Group | San Diego, CA | $23–$27/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151135997) |
+| Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship - Summer 2027 (San Diego or Boulder) / US CITIZENSHIP REQUIRED | Qualcomm | San Diego, CA | $17–$98/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151133060) |
+| Thermal Engineering Intern | Futurewei Technologies, Inc. | CA | $18 to $59, | Internship | 2026-12-29 | [View](https://veritahire.com/j/151124871) |
+| Summer Intern - Operations (US Brokerage) | Fedex | Memphis, TN | $25/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/151105692) |
+| Intern, Sustainability | Global Infrastructure Solutions (TYLin, Silman ...) | CA | $20 to $30 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/151099885) |
+| Registered Nurse RN Intern Operating Room | AdventHealth | Orlando, FL | $31.85–$52.76/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151034825) |
+| Real Estate Intern, Acquisitions (NY-based, London Track) - Summer 2028 | Sculptor Capital | NY | $115K–$125K | Internship | 2026-12-29 | [View](https://veritahire.com/j/151034639) |
+| Mechanical Engineering Intern - Summer 2027 | TTM Technologies Santa Ana | Syracuse, NY | $33K–$50K | Internship | 2026-12-29 | [View](https://veritahire.com/j/151033459) |
+| Supply Chain Intern - Summer 2027 | TTM Technologies Santa Ana | Syracuse, NY | $36K–$57K | Internship | 2026-12-29 | [View](https://veritahire.com/j/151033440) |
+| Internship Program - Colorado Region 2026 - 2027 | The Walsh Group | Colorado Springs, CO | $19.00/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/151001121) |
+| Intern Therapist, Idaho | Paradigm Treatment Centers | Coeur d'Alene, ID | $20/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150984768) |
+| Social Media Producer Intern (Summer 2027) | Formlabs | Somerville, MA | $58K–$75K | Internship | 2026-12-29 | [View](https://veritahire.com/j/150961669) |
+| Student Opportunities - Learning & Development Internship - Summer 2027 (Hybrid) | The Cincinnati Insurance Companies | Fairfield, OH | $18/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150961007) |
+| Human Resources Assistant (Internship) | Global, A 1st Flagship Company | Waipahu, HI | $19 - $25 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150960593) |
+| 2027 Summer Intern, Operations/Engineering | Reworld | FL | $17.12–$22.74/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150944821) |
+| Pharmacy Intern | CVS Health | New Orleans, LA | $20–$23.75/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150944105) |
+| Aerosol Inhalation Scientist Internship (Summer 2027) | Battelle | Columbus, OH | $20.00 - $40.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150934788) |
+| Chemistry Internship (Summer 2027) | Battelle | Columbus, OH | $20.00 - $40.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150934757) |
+| Summer Real Estate Internship Program - Revenue Management | Pyramid Management Group | Syracuse, NY | $17 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150910445) |
+| Summer Real Estate Internship Program - Accounting | Pyramid Management Group | Syracuse, NY | $17 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150910443) |
+| Summer Real Estate Internship Program - Leasing | Pyramid Management Group | Syracuse, NY | $17 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150910428) |
+| Manufacturing Engineering Intern - Summer 2027 | ABB | Hackettstown, NJ | $20 - $34 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150906449) |
+| School Psychologist (Intern) | Maricopa Unified School District | Maricopa, AZ | $55,000 Per Year | Internship | 2026-12-29 | [View](https://veritahire.com/j/150890057) |
+| Production Intern | Martin Marietta | Idaho Springs, CO | $25–$30/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150880894) |
+| Workforce Analytics Department Intern | CareSource | Remote (OH) | $42K–$67K | Internship | 2026-12-29 | [View](https://veritahire.com/j/150868533) |
+| Intern - Year Round (Facilities Management) | Navy Federal Credit Union | Pensacola, FL | $17.21 - $29.76 hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/150841184) |
+| Intern - Range Education and Operations (Summer) | State of South Dakota | Piedmont, SD | $19.09/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150828339) |
+| Sales Tech Internship- Summer 2027 | CrowdStrike | USA - Sunnyvale, CA | $28–$32/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150812537) |
+| Workforce Analytics Department Intern | Commonwealth Care Alliance | Dayton, OH | $42K–$67K | Internship | 2026-12-29 | [View](https://veritahire.com/j/150780848) |
+| College/Student Intern | Quest Diagnostics | Cincinnati, OH | $20/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150780481) |
+| Clinical Laboratory Summer Internship | Quest Diagnostics | Saint Louis, MO | $20/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150780444) |
+| Architecture Intern | Cushing Terrell | Minneapolis, MN | $21.00 to $26.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150758609) |
+| 2027 Summer Intern, Learning Solutions Designer (Reston, VA) | ICF International | Reston, VA | $23/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150753571) |
+| Sales Intern | University At Albany | Henderson, CO | $22/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150752662) |
+| Loss Prevention Internship (Summer 2027) - Modesto, CA | TJX Companies | Modesto, CA | $24.00 to $26.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150743840) |
+| UI/UX Design Intern (Summer 2027) | Draper | Cambridge, MA | $20–$45/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150732516) |
+| Intern - Roanoke College Scholar - IS (Summer 2027) - (ET26156) | TMEIC Corporation Americas | Roanoke, VA | $56K–$83K | Internship | 2026-12-29 | [View](https://veritahire.com/j/150725976) |
+| Infrastructure Construction Engineering Intern | Fluor | College Station, TX | $39K–$53K | Internship | 2026-12-29 | [View](https://veritahire.com/j/150690772) |
+| Spec Administrative Intern UGRD Y3 | Johns Hopkins Medicine | Baltimore, MD | $24.88/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150643134) |
+| Intern, Identity and Access Management | The Clearing House | NY | $23–$25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150627631) |
+| 2027 Summer Operations Internship- Colorado Region | Murphy-Hoffman Company (MHC Kenworth) | Denver, CO | $15–$23/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150591547) |
+| 2027 Summer Operations Internship- North Carolina Region | Murphy-Hoffman Company (MHC Kenworth) | Raleigh, NC | $15–$23/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150591544) |
+| Data Analytics-Bachelors-Intern | Kaiser Permanente | Tustin, CA | $25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150568104) |
+| Finance - Intern (1617) | Arlington Heights Park District | Arlington Heights, IL | $15.00 - $18.00 Hourly | Internship | 2026-12-29 | [View](https://veritahire.com/j/150532228) |
+| Intern - Finance (Summer 2027) | Strategic Education | VA | $19.50–$29.75/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150511538) |
+| Operations Intern | Perdue Farms | Salisbury, MD | $21.90 - $28.13 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150491429) |
+| Pharmacy Intern | Giant Eagle | Pittsburgh, PA | $18.50- $19.25 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150466568) |
+| LV STUDENT INTERN - ADMINISTRATION | Aspirus Health | Two Harbors, MN | $16.39/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150457554) |
+| Equipment Engineer Intern - Kiewit Equipment Services (Summer 2027) 1 | Kiewit | Vancouver, WA | $18–$25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150443928) |
+| Business Operations Intern | Expeditors International | Hawthorne, CA | $20.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150415248) |
+| Data and Analytics Intern | Ensign-Bickford Industries, Inc | Simsbury, CT | $19.29–$22/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150411728) |
+| Total Rewards Intern | Ensign-Bickford Industries, Inc | Denver, CO | $19.29–$22/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150411726) |
+| TRMCi Paid Intern Program (Full-Time, Temporary) - Electronics Technician Intern (Associate Degree or Certificate) | Asrc Federal | MI | $20.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150404274) |
+| TRMCi Paid Intern Program (Full-Time, Temporary) - Aircraft Manufacturing Technician Intern (Associate Degree or Certificate) | Asrc Federal | MI | $20.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150404273) |
+| TRMCi Paid Intern Program (Full-Time, Temporary) - IT and Network Technician Intern (Associate Degree or Certificate) | Asrc Federal | MI | $20.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150404272) |
 | General Manager - Cissna Park Co-op - Cissna Park, IL | Growmark, Inc. | IL | $125K–$155K | Full-time | 2026-12-29 | [View](https://veritahire.com/j/150403985) |
 | Pharmacist Intern Behavioral Health | UnitedHealth Group | Johnson City, TN | $18 - $25 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150358524) |
 | Technology Development Program Internship | UnitedHealth Group | Eden Prairie, MN | $18.00 to $32.00 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150358520) |
@@ -29,40 +164,123 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Intern Support Technician - Communications Division - Austin, TX | Texas Department of Transportation | Austin, TX | $15.54–$22.77/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150333688) |
 | Human Resources Internship | Flexco | Downers Grove, IL | $20/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150314938) |
 | Digital Marketing Internship | Flexco | Downers Grove, IL | $20/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150314937) |
-| Pharmacy Intern Grad | Walgreens | Amarillo, TX | $33.50–$45.30/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150314131) |
-| Pharmacy Graduate Intern (Non-US Education) | Walgreens | Newberg, OR | $33.50–$45.30/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150314013) |
-| Pharmacy Intern | Walgreens | Statesboro, GA | $19.50/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150314039) |
 | Space Food Systems Intern | Vast | Long Beach, CA | $30–$35/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150267678) |
 | Engineering Co-Op | Thermo Fisher Scientific | Allentown, PA | $21–$22/hr | Full-time | 2026-12-29 | [View](https://veritahire.com/j/150267255) |
 | Engineering Internship | Conagra Brands | Russellville, AR | $20–$28/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150256478) |
 | Future Capabilities & Strategy Intern, Summer 2027 | BAE Systems | Broomfield, CO | $26.50–$37.75/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150240301) |
 | Viticulture Internship 2027 - Rombauer Vineyards | E. & J. Gallo Winery | CA | $25.50–$26.50/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150219792) |
-| Safety Analysis Intern | X-energy | MD | $25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150189616) |
 | Commercial Strategy & Ops Intern | X-energy | Rockville, MD | $25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150189651) |
-| Operations Intern | X-energy | Oak Ridge, TN | $25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150189609) |
-| Operations Finance Intern | Carpenter Technology | Latrobe, PA | $20–$23/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150180568) |
-| Design Engineer Intern | Carpenter Technology | Latrobe, PA | $22–$26/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150180574) |
+| Growth & Strategy Intern | X-energy | Gaithersburg, MD | $25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150189626) |
+| Systems Engineering Intern | X-energy | Gaithersburg, MD | $25/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150189625) |
 | Mechanical Engineering Intern | Carpenter Technology | Reading, PA | $22–$26/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150180579) |
+| Design Engineer Intern | Carpenter Technology | Latrobe, PA | $22–$26/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150180574) |
+| Operations Finance Intern | Carpenter Technology | Latrobe, PA | $20–$23/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150180568) |
 | Product Management MBA Intern, Gaming, Content Creation, and PC AI - Summer 2027 | NVIDIA USA | CA | $38–$94/hr | Internship | 2026-12-29 | [View](https://veritahire.com/j/150164506) |
-| Pharmacy Pre-Grad Intern - WM | Ssi (us) Inc | Vancouver, WA | $23.0 - $36.0 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150158551) |
-| Pharmacy Grad Intern (Hrly) - $40,000 Sign On Bonus (2027 Grad Sign On Program) | Ssi (us) Inc | Owatonna, MN | $18.0 - $37.0 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150158454) |
-| Pharmacy Grad Intern (Hrly) - $25,000 Sign On Bonus (2027 Grad Sign On Program) | Ssi (us) Inc | Cambridge, MD | $18.0 - $37.0 per hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150158433) |
 | Software Application Developer Intern for GOES-R Series Satellites | Trinzic | Silver Spring, MD | $19.86 to $29.81/hour | Internship | 2026-12-29 | [View](https://veritahire.com/j/150157295) |
+| BWH Neurosurgery Co-Op Admin | Mass General Brigham | MA | $17.71–$24.28/hr | - | 2026-12-29 | [View](https://veritahire.com/j/151286244) |
+| Co-Op Student- Gas Engineer | Wec Energy Group | WI | $23.10/hr | - | 2026-12-29 | [View](https://veritahire.com/j/151084269) |
+| NASA Internship Coordinator | HX5 | Houston, Texas, TX | - | Full-time | 2026-12-29 | [View](https://veritahire.com/j/151374360) |
+| Research Intern | Memorial Hermann | Houston, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151371976) |
+| Construction Intern | Fervo Energy | Houston, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151345772) |
+| Sales Intern - Paid | United Rentals | Westlake, LA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151342422) |
+| Facilities Management Summer 2027 Internship - Jersey City, NJ | JLL | NY | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151323078) |
+| Integrated Account Services (IAS) Administrator - HSSE Summer 2027 Internship - New York, NY | JLL | NY | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151323077) |
+| HVAC Technician Summer 2027 Internship - Spartanburg, SC | JLL | Spartanburg, SC | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151323068) |
+| Interior Design Intern | AECOM | Boston, MA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151288841) |
+| Administrative Internship | Great Plains Health | North Platte, NE | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151281104) |
+| Digital Marketing Intern - Spring 2027 | Mall of America | Bloomington, MN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151229756) |
+| Corporate Social Responsibility Intern - Spring 2027 | Mall of America | Bloomington, MN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151229747) |
+| Marketing Intern - Spring 2027 | Mall of America | Bloomington, MN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151229737) |
+| Food & Beverage Intern Summer 2027 | Marriott International | Hilton Head Island, SC | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151212822) |
+| Food & Beverage Intern | Marriott International | Portland, OR | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151212764) |
+| Radiology Technologist Intern, Diagnostic Radiology, PRN, Baptist Downtown | Baptist Health (Jacksonville, FL) | Prudential Dr Jacksonville, FL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151175271) |
+| Architectural Co-Op | Burgess & Niple | Cincinnati, OH | - | Part-time | 2026-12-29 | [View](https://veritahire.com/j/151133523) |
+| Human Resources Intern | Frontier Door & Cabinet | Tacoma, WA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151121671) |
+| Intern - Microwave Engineer - Summer 2027 | Commonwealth Fusion Systems | Devens, MA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151105787) |
+| Transportation Intern | HDR | Houston, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151101183) |
+| Summer Intern - Richmond Times Dispatch | Bh Media Group | Richmond, VA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151097254) |
+| Intern- Gas Storage Engineering | Wec Energy Group | IL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151084270) |
+| General Intern - Quality & Safety | CoxHealth | Springfield, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151041946) |
+| General Intern - IT Software Engineer | CoxHealth | Springfield, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151041945) |
+| General Intern - Springfield Hospital Group | CoxHealth | Springfield, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151041944) |
+| Internship Program - Central Texas Region 2026 - 2027 | The Walsh Group | Kyle, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/151001130) |
+| HHPC2 Internship | Craig Technologies | Houston, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150950860) |
+| Intern - CRC | CRC | Franklin, TN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150923571) |
+| Intern | CRC | TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150923570) |
+| Events & Catering Intern | New Holland Brewing Company | Grand Rapids, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150914325) |
+| AI Engineering Internship | IBM | Casablanca, MA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150911417) |
+| Hardware Developer Intern 2027 -Tucson, AZ | IBM | Tucson | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150910796) |
+| Construction Internship Program | Tremco Roofing and Building Maintenance | Austin, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150901211) |
+| Talent Development Intern | CalPortland | NV | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150895602) |
+| Reliability Engineer Intern | CalPortland | AZ | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150895586) |
+| Marketing Intern - Sewell Family of Companies | Sewell Family of Companies, Inc. | Odessa, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150891098) |
+| Mechanical Engineer Intern | Legrand North America | Concord, NC | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150889450) |
+| Branding & Project Management Intern | Ironman Xc Xclusive Challenge | Hamburg, FL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150888685) |
+| Research Assistant Intern (temporary) | University of Miami School of Education and Human Development | Miami, FL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150878391) |
+| Graphic Design Intern | Integra Mission Critical | Akron, OH | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150866925) |
+| Summer 2027 Intern - Safety - Construction | Integra Mission Critical | Houston, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150866913) |
+| Intern - Operations Engineering | Integra Mission Critical | Akron, OH | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150866899) |
+| Weiler Abrasives Internship | Weiler Career Opportunities | Cresco, PA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150865442) |
+| TDI-Strategy & Performance-Program Specialist I-(Temporary -Intern-Part-time 20 hours) | State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...) | Austin, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150852611) |
+| Culinary Intern | The Resort At Pelican Hill | Lake Buena Vista, FL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150835673) |
+| Finance Intern | BD | Covington, GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150835278) |
+| Software Development Intern | Northpoint Development | Kansas City, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150828305) |
+| Business Development Intern | Interstates | Sioux Center, IA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150825539) |
+| Human Resources Intern | Zachry Hotels | San Antonio, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150820941) |
+| Counselor Internship - Unpaid | Behavioral Health Group - Bhg | Corbin, KY | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150816019) |
+| Full-Time Paid Intern - Temple Department | The Church of Jesus Christ of Latter-day Saints | Salt Lake City, UT | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150799252) |
+| Software Engineering Intern, Digital Solutions | Maximus | Princeton, NJ | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150783183) |
+| Pharmacy Intern | Meijer Great Lakes LP | Livonia, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150765947) |
+| Investment Intern | Fargo Public Schools | Bismarck, ND | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150759637) |
+| Respiratory Intern | McLaren Health Care | Bay City, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150753861) |
+| Internship Financial Advising, Austin, TX | University At Albany | Ausin, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150752659) |
+| Hospitality Intern | Detroit Athletic Club | Main Work Location - Detroit, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150752645) |
+| Loss Prevention Internship (Summer 2027) - La Mesa, CA | TJX Companies | La Mesa, CA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150746531) |
+| Heart Monitoring Unit Internship - Full Time Nights | Nebraska Medicine | Omaha, NE | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150727934) |
+| 1239 - Quality Intern | Black & Veatch | Field Assignment, KS | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150727734) |
+| Accounting Intern | Ashley Furniture Industries | Arcadia, WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150722180) |
+| Intern-Cyber Security | St. Luke's Health System | Boise, ID | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150714223) |
+| Information Technology Support 2027 Spring Intern (Part-time) - CMH Health | Milliman | Brookfield, WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150714208) |
+| Administration Specialist Intern | Fuyao Glass Corporation of America | Moraine, OH | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150714172) |
+| Operational Excellence Intern | Lincoln Industries | Lincoln, NE | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150713734) |
+| Operations Management Internship (Enerfab Modular) - Spring 2027 | Enerfab | Sharonville, OH | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150705946) |
+| Intern- Integrated Production Services Design | AMETEK | CA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150675425) |
+| Intern - Insights & Analytics - Summer 2027 | Herschend | Peachtree Corners, GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150644465) |
+| Finance Intern | Baylor Scott & White Health | Plano, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150642497) |
+| Engineering Co-Op | Morton Salt | Weeks Island, LA | - | Part-time | 2026-12-29 | [View](https://veritahire.com/j/150638965) |
+| S&P Global Energy Summer Intern - (Commercial and CX team) - Houston | S&P Global | TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150638193) |
+| 2027 Summer Intern - FCRS (IMPACT) | S&P Global | TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150638191) |
+| 2027 Summer Intern - GPCS (IMPACT) | S&P Global | TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150638190) |
+| Legal Intern | The Clearing House | NC | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150627633) |
+| Intern, Client Implementations | The Clearing House | NC | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150627630) |
+| Commercial Marketing Intern | R.J. Corman Railroad Group | Nicholasville, KY | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150556898) |
+| Investment Intern | State of North Dakota | Bismarck, ND | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150556457) |
+| IT Project Management Intern | Savilinx | Brunswick, ME | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150506367) |
+| IT Cloud Administrator Intern | Savilinx | Brunswick, ME | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150506171) |
+| Spring 2027 Retail Management Internship, King of Prussia Mall | KnitWell Group | King of Prussia, PA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150495879) |
+| ENGINE RELIABILITY & DASHBOARD INTERN | Air Transport Services Group, Inc. | Wilmington, OH | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150494801) |
+| Pharmacy Intern - Bridgeville Giant Eagle | Giant Eagle | Bridgeville, PA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150466561) |
+| Clinical Research Intern | Cook Children's Health Care System | Fort Worth, TX | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150459194) |
+| IMAGING INTERN - RADIOLOGY | Aspirus Health | Portage, WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150457565) |
+| Intern - Global Supply Chain - Technology | Cintas | OH | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150451505) |
+| Reinforcement Learning Engineer Intern | Intuitive | Sunnyvale, CA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150440290) |
+| Respiratory Care Intern, Part time, Evenings | East Tennessee Children's Hospital (Dolly Parton Children's) | Knoxville, TN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150415111) |
+| IT Intern- 6 Month Temporary Role, No Benefits | East Tennessee Children's Hospital (Dolly Parton Children's) | Knoxville, TN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150415051) |
+| Engineering Intern | Ensign-Bickford Industries, Inc | Aurora, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150412003) |
 | Counterparty Risk Management Intern - Summer 2027 | Rocket Companies | Detroit, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150365362) |
 | Culinary Internship Program Manager | Ccarc, Inc. | Berlin, CT | - | Full-time | 2026-12-29 | [View](https://veritahire.com/j/150362974) |
 | Intern-Marketing & Communications | Itc Holdings Corp. | Novi, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150360396) |
 | Summer Internship: Solutions Engineering | Cologix | Denver, CO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150355173) |
-| Summer Internship - IT Helpdesk | Cologix | Denver, CO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150355151) |
-| Summer Internship - Billing Financial Systems | Cologix | Denver, CO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150355131) |
+| Summer Internship: Business Intelligence & Data Analytics | Cologix | Denver, CO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150355164) |
+| Summer Internship - IT Project Management / Analyst | Cologix | Denver, CO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150355158) |
 | Document Control / Environmental Health & Safety (EHS) Intern | Vobev | UT | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150350294) |
-| Management Internship | Menards | INDEPENDENCE, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150350187) |
 | Intern & Co-op - Electrical/Controls Engineer - Whitehall, MI (2027) | Howmet Aerospace | Whitehall, MI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150346576) |
 | Intern: Warehouse Associate | EquipmentShare | Columbia, MO | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150333129) |
 | Medical Assistant Internship | Latham Centers, Inc. | Brewster, MA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150318480) |
 | Project Management Intern | Springs Window Fashions | Middleton, WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150315541) |
 | Intern, Business Performance | Goto Foods | Atlanta, GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150313675) |
 | Intern, Supply Chain | Goto Foods | Atlanta, GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150313670) |
-| Intern, Training | Goto Foods | Atlanta, GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150313660) |
+| Intern, Talent & Culture | Goto Foods | Atlanta, GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150313667) |
 | BSH (Bosch) Intern, Credit | BSH Home Appliances (Thermador, Bosch, Gaggenau) | Irvine, CA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150309686) |
 | Intern- Marketing | Orrstown Bank | Harrisburg, PA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150308504) |
 | Student Intern- Performance Measurement & Improvement | Blue Cross Blue Shield of Massachusetts | Boston, MA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150307709) |
@@ -74,57 +292,24 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Student Intern Advanced Cardiac Therapy | Community Health Systems | Fort Wayne, IN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150269922) |
 | AEO Digital Marketing Intern | Dycom | FL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150249430) |
 | Tax and Audit Intern - Winter 2028 - Indianapolis, IN | CliftonLarsonAllen | Indianapolis, IN | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150225833) |
-| Facilities Management Summer 2027 Internship - Brooklyn, NY | JLL | NY | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150223554) |
-| Consulting Summer 2027 Internship - Pleasanton, CA | JLL | San Francisco, CA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150223544) |
-| Occupancy Planning Summer 2027 Internship - Charlotte, NC | JLL | Charlotte, NC | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150223549) |
+| Manufacturing Engineering Intern | Ariensco | WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150213094) |
 | Credit Intern | Ariensco | WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150213093) |
-| Strategic Sourcing/Supply Chain Intern | Ariensco | WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150213081) |
-| Manufacturing Operations Intern | Ariensco | WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150213086) |
+| Industrial Engineering Intern | Ariensco | WI | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150213091) |
 | Research Intern - AI Frameworks | Microsoft | WA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150206128) |
 | Finance Intern | Liberator Medical | GA | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150169531) |
 | Culinary Intern | Marriott International | Lake Buena Vista, FL | - | Internship | 2026-12-29 | [View](https://veritahire.com/j/150156144) |
+| Mechanical or Quality Engineering Spring/Fall Co-op 2027 (Hattiesburg, MS) | Ssi (us) Inc | Hattiesburg, MS | - | - | 2026-12-29 | [View](https://veritahire.com/j/151215454) |
+| Co-Op Engineer - Natural Gas- Gas Engineering | Wec Energy Group | WI | - | - | 2026-12-29 | [View](https://veritahire.com/j/151084271) |
 | Sales Intern - Houston, TX | Atlas Copco Certified Pre-owned North America | TX | $20/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150101867) |
 | Kids and Aquatics Operations Intern | Life Time | MN | $15.50/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150069856) |
 | Corporate Affairs Intern | Zoetis | NJ | $16/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150064503) |
 | Pharmaceutical Formulations Intern | Zoetis | MI | $16/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150064487) |
 | Program Management Intern | Trace3 | Colorado Springs, CO | $17–$21/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150061664) |
 | Geology Intern - Summer 2027 | WSP | Morristown, NJ | $23.47–$30.53/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150034441) |
-| Mechanical Engineering Intern - Summer 2027 | WSP | San Diego, CA | $23.90–$31.11/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150034274) |
+| Mechanical Engineering Intern - Summer 2027 | WSP | Boston, MA | $24.76–$32.22/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150034275) |
 | Summer Intern - Ascendis 2027 | Ascendis Pharma | Princeton, NJ | $26-38/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150032144) |
-| AI Software Engineering Summer Intern | Intel | AZ | $133K–$134K | Internship | 2026-12-28 | [View](https://veritahire.com/j/150015817) |
-| Intern - Energy Analytics | Wec Energy Group | WI | $23.10/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150012479) |
-| Intern - Property Accounting | Wec Energy Group | WI | $21.30/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150012477) |
-| Intern - Construction Safety | Wec Energy Group | IL | $21.30/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/150012478) |
-| Pharmacy Intern | CVS Health | Williston, VT | $20–$42/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149885378) |
-| Foreign Pharmacy Grad - International Pharmacy Intern | CVS Health | Aloha, OR | $30–$42/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149885358) |
-| Events Marketing Intern (2027) | PTC | Boston, MA | $25–$27/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149874731) |
-| Summer 2027 Intern - Supervision | Empower | CT | $22–$24/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149869010) |
-| RNA Biology Intern | Bristol Myers Squibb | MA | $21–$30/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149867751) |
-| Recreation Intern | St. Charles Park District | IL | $16.00 - $16.00 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149864756) |
-| Plumbing Intern - Buildings (Summer 2027) | Stantec | Denver, CO | $23.47 - $34.50 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149837083) |
-| Sustainability Intern - Buildings (Summer 2027) | Stantec | Denver, CO | $23.47 - $34.50 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149837084) |
-| Mechanical Engineering Intern - Buildings (Summer 2027) | Stantec | Denver, CO | $23.47 - $34.50 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149837079) |
-| Intern, Operational Technology | TerraForm Power | NY | $25 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149828457) |
-| Intern Pharmacist- 2nd St Pharmacy (casual hours) | Dermatology Times | Duluth, MN | $20 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149746177) |
-| Intern - Pharmacist, Inpatient Pharmacy | Dermatology Times | Fargo, ND | $20 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149746167) |
-| Pharmacist Intern - Year One | Dermatology Times | Seattle, WA | $28.3 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149746138) |
-| Paid Intern (Atlantic/Cape May) - Multiple Divisions & Locations - Summer 2027 Only | New Jersey Courts | NJ | $20/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149746014) |
-| Analyst, Summer 2027 (Internship) - 10 Weeks | BMO | Chicago, IL | $45K–$95K | Internship | 2026-12-28 | [View](https://veritahire.com/j/149672778) |
-| AI Intern, Summer 2027 (Internship) - 10 weeks | BMO | Chicago, IL | $45K–$95K | Internship | 2026-12-28 | [View](https://veritahire.com/j/149672772) |
-| Intern - IT Support | Sierra Pacific Industries | Redding, CA | $21 to $23 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149509763) |
-| Intern - Diesel Mechanic | Sierra Pacific Industries | Shelton, WA | $21 to $23 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149509759) |
-| Intern, Sustainability Engineering | Ball Corporation | CO | $24–$26/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149398800) |
-| Quality Control Intern - 2027 | Seneca Foods Corporation | MN | $18.54 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149283691) |
-| Operations Intern - 2027 | Seneca Foods Corporation | MN | $18.54 per hour | Internship | 2026-12-28 | [View](https://veritahire.com/j/149283692) |
-| Student Intern II (Temporary) (Vacancy) | City of Columbus | Columbus, OH | $14.00 - $23.00 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149279451) |
-| Summer Internship - Accounting (58866) | Applied Technical Services, LLC | MARIETTA, GA | $18.00 - $18.00 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149249057) |
-| Summer Internship - Continuous Process Improvement / Quality Assurance (58868) | Applied Technical Services, LLC | MARIETTA, GA | $18.00 - $18.00 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149249053) |
-| Chemistry Lab Intern - Marietta (58867) | Applied Technical Services, LLC | MARIETTA, GA | $18.00 - $18.00 Hourly | Internship | 2026-12-28 | [View](https://veritahire.com/j/149249055) |
-| Engineering Intern | Marmon Holdings, Inc. | Hartselle, AL | $23–$27/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149173459) |
-| Newsroom Intern, KSBY | The E.w. Scripps Company | CA | $17.40/hr | Internship | 2026-12-28 | [View](https://veritahire.com/j/149104003) |
-| Laboratory Student Intern - Southwestern PA Hospitals | UPMC | Pittsburgh, PA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150132119) |
-| Laboratory Student Intern - Northcentral PA Hospitals | UPMC | Coudersport, PA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150132102) |
 | Laboratory Student Intern - Northwestern PA Hospitals | UPMC | Pittsburgh, PA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150132126) |
+| Laboratory Student Intern - Southwestern PA Hospitals | UPMC | Pittsburgh, PA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150132119) |
 | Summer 2027 - Human Resources Intern | Shamrock Foods | Phoenix, AZ | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150112120) |
 | Spring 2027 Corporate Tax Intern | Shaw Industries | Dalton, GA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150110791) |
 | Operations Associate Intern | The Voleon Group | Remote (Berkeley, CA) | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150104930) |
@@ -132,195 +317,10 @@ Other daily lists: [US Entry-Level and New-Grad Jobs](https://github.com/veritah
 | Intern - Maintenance Technician | Centro, Inc. | North Liberty, IA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150062150) |
 | Electrical Engineering Intern | Burgess & Niple | Roanoke, VA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150061966) |
 | Optics and Photonics Research Intern | Futurewei Technologies, Inc. | NJ | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150058731) |
-| Summer IT Help Desk Internship | Celsius | Boca Raton, FL | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150032745) |
-| Field Sales Internship - Tampa | Celsius | Remote (FL) | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150032738) |
-| Field Sales Intern - Boston | Celsius | Remote (MA) | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150032733) |
+| Field Sales Internship - Philadelphia | Celsius | Remote (PA) | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150032737) |
+| Field Sales Internship - Dallas | Celsius | Remote (TX) | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150032736) |
 | Business Development Representative Intern | Malin | Addison, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150027651) |
 | Structural Engineering Intern | HDR | Providence, RI | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150019337) |
-| Architecture Intern (Charlotte) | HDR | Charlotte, NC | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150019238) |
-| Architecture Intern (Raleigh) | HDR | Raleigh, NC | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/150019239) |
-| ERS - Actuarial Analyst Intern | State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...) | Austin, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149981328) |
-| ERS - Investment Accounting Intern | State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...) | Austin, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149981331) |
-| ERS - Operations Support Intern | State of Texas (CAPPS: TDCJ, OAG, TJJD, DPS ...) | Austin, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149981334) |
-| FW FTL Intern | Sandisk | Milpitas, CA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149971223) |
-| Summer Sales Intern | Glatfelter Insurance Group | York, PA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149955367) |
-| Technical Sales Intern | Hydrite | Cleveland, OH | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149955227) |
-| FT Pharmacy Intern (Unpaid) | Hannaford Supermarkets | Gorham, ME | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149943993) |
-| Facilities Intern | U.s. Autoforce | Appleton, WI | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149938427) |
-| Seasonal - Summer Program Internship - Bryant Pond 4-H Learning Center | University of Maine At Augusta | Bryant Pond, ME | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149919522) |
-| Enterprise Solution Specialist Co-Op | Motorola Solutions | Chicago, IL | - | Full-time | 2026-12-28 | [View](https://veritahire.com/j/149899399) |
-| Retail Pharmacy Intern | Hy-Vee | Lawrence, KS | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149893811) |
-| PHARMACY/PHARMCST-INTERN (300) | Kroger | Hutchinson, KS | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149890808) |
-| Social Media Intern | Lima One Capital, LLC | SC | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149867406) |
-| Serving Internship Program- Top Of The Gate | The Watergate Hotel | DC | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149867366) |
-| Operations Engineering Intern | Legrand North America | Mascoutah, IL | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149862949) |
-| Internship | The Fort Miller Group, Inc. | Greenwich, NY | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149861372) |
-| Civil Engineering Intern - Summer 2027 | Bolton & Menk | ROCHESTER, MN | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149829145) |
-| Intern, Projects and Optimization | TerraForm Power | NY | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149828460) |
-| Intern, Finance | TerraForm Power | NY | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149828463) |
-| Graphic Design Intern | Trinity Industries, Inc. | Dallas, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149802062) |
-| F&B Intern | StepStone Hospitality | MO | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149782905) |
-| Intern - Data Analytics | Cintas | OH | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149764639) |
-| Mechanical Engineering Intern | Powell | Houston, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149643939) |
-| Manufacturing Engineering Intern | Powell | Northlake, IL | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149643942) |
-| Electrical Engineering Intern | Powell | Houston, TX | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149643940) |
-| Legal Intern - Board of Appeal | Commonwealth of Massachusetts | Boston, MA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149623054) |
-| Intern - Global Supply Chain - Sourcing | Cintas | OH | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149585539) |
-| Corporate Communications Intern | Proofpoint | Sunnyvale, CA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149461067) |
-| Field Marketing Programs Intern | Proofpoint | Sunnyvale, CA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149461070) |
-| Talent Planning & Intelligence Intern | Proofpoint | Sunnyvale, CA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149461081) |
-| College Intern - Technical | Teledyne Technologies | US - Woodridge, IL | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149188138) |
-| Culinary Internship/Externship Summer 2027 | Salamander Resort & Spa | Middleburg, VA | - | Internship | 2026-12-28 | [View](https://veritahire.com/j/149182894) |
-| Athens Manufacturing, Summer 2027 Co-Op | Johnson & Johnson | Athens, GA | - | - | 2026-12-28 | [View](https://veritahire.com/j/149682173) |
-| GTO Manufacturing Engineering Co-op, Summer 2027 | Johnson & Johnson | Cornelia, GA | - | - | 2026-12-28 | [View](https://veritahire.com/j/149682171) |
-| Intern | Veolia North America | Seymour, CT | $17.48/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/148760506) |
-| 2027 Technical Sales Intern - Services (Jacksonville, FL) | Texas Woman's University | Jacksonville, FL | $21–$30/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/148708120) |
-| Social Media and Marketing Intern | Chanhassen Dinner Theatres | Chanhassen, MN | $15.00 an hour | Internship | 2026-12-27 | [View](https://veritahire.com/j/148216239) |
-| 2027 Intern - GTM AI Engineer Intern | Adobe | San Jose, CA | $38.00 - $51.00 hourly | Internship | 2026-12-27 | [View](https://veritahire.com/j/148179503) |
-| 2027 Intern - GTM AI Product Management Intern | Adobe | San Jose, CA | $38.00 - $51.00 hourly | Internship | 2026-12-27 | [View](https://veritahire.com/j/148179501) |
-| 2027 Intern - User Researcher | Adobe | San Jose, CA | $45.00 - $55.00 hourly | Internship | 2026-12-27 | [View](https://veritahire.com/j/148179477) |
-| Strategic Operations Intern | CLEAR - Corporate | NY | $26 per hour | Internship | 2026-12-27 | [View](https://veritahire.com/j/147922857) |
-| Revenue Operations Intern | CLEAR - Corporate | NY | $26 per hour | Internship | 2026-12-27 | [View](https://veritahire.com/j/147922856) |
-| Engineering Intern | CLEAR - Corporate | NY | $50 per hour | Internship | 2026-12-27 | [View](https://veritahire.com/j/147922851) |
-| Forward Deployment Engineering Intern | Equinix | CA | $25–$40/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147919342) |
-| Summer Internship Program, Media Network, Summer 2027 | Havas North America | Boston, MA | $18–$22/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147918751) |
-| Summer Internship Program, Creative Network (Creative Roles), Summer 2027 | Havas North America | NY | $18–$22/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147918696) |
-| Summer Internship Program, Health Network (General Roles), Summer 2027 | Havas North America | Chicago, IL | $18–$22/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147918690) |
-| Meteorology Intern | Shell | TX | $62K–$67K | Internship | 2026-12-27 | [View](https://veritahire.com/j/147916633) |
-| Digital Technology Intern | Shell | TX | $117K–$124K | Internship | 2026-12-27 | [View](https://veritahire.com/j/147916598) |
-| Supply Chain Intern - Spring Semester | Avnet | Tempe, AZ | $20/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147916419) |
-| Electrical Engineer Intern (Dynapower) - Summer 2027 | Sensata Technologies | Dynapower South Burlington, VT | $25/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147915121) |
-| Mechanical Engineer Intern (Aerospace) - Summer 2027 | Sensata Technologies | Thousand Oaks, CA | $25/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147915119) |
-| Mechanical Engineer Intern (Dynapower) - Summer 2027 | Sensata Technologies | Dynapower South Burlington, VT | $25/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147915122) |
-| Information Services Intern - Epic (Per Diem, temporary) | Enloe | Chico, CA | $18.35–$24.78/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147881452) |
-| Admissions Marketing Intern | Student Employment | GA | $10/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147878696) |
-| Social Work Internship Navigator (temporary hourly) | MSU Denver | Denver, CO | $27–$35/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147876120) |
-| Inpatient Pharmacist Student (PharmD Candidate or Pharmacist Intern) | Careers Home | Grand Forks, ND | $16.26–$24.38/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147875633) |
-| Human Resources Intern | JM | OH | $42K–$53K | Internship | 2026-12-27 | [View](https://veritahire.com/j/147875117) |
-| Sales Internship- Roofing Systems | JM | Remote (NV) | $42K–$53K | Internship | 2026-12-27 | [View](https://veritahire.com/j/147875140) |
-| 2027 Summer Intern - Client Management Account Analyst, US | PIMCO | NY | $43.26/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147874268) |
-| 2027 Summer Intern - PhD Quant Research Analyst, Client Solutions & Analytics, US | PIMCO | Newport Beach, CA | $205K | Internship | 2026-12-27 | [View](https://veritahire.com/j/147874257) |
-| 2027 Summer Intern - Trade Support Analyst | PIMCO | Newport Beach, CA | $43.26/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147874265) |
-| Quality - Safety Intern | Taylor Corporation | IL | $17/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147824900) |
-| Client Tech Summer Intern | Trinity Life Sciences | Waltham, MA | $35/hour | Internship | 2026-12-27 | [View](https://veritahire.com/j/147824762) |
-| Civil Engineering Intern / Manassas, VA | IMEG | DC | $22.50–$24.50/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147819837) |
-| Upstream Weekend Bioprocess Associate Co-Op (Part-Time) | Bristol Myers Squibb | MA | $24–$45/hr | Full-time | 2026-12-27 | [View](https://veritahire.com/j/147765565) |
-| Summer 2027 Intern, Cell Therapy Drug Product Process Development | Bristol Myers Squibb | WA | $24–$45/hr | Internship | 2026-12-27 | [View](https://veritahire.com/j/147765563) |
-| Project Management Office Co-Op | Veolia North America | Boston, MA | $27/hr | - | 2026-12-27 | [View](https://veritahire.com/j/148760599) |
-| Energy Management Co-Op | Veolia North America | Boston, MA | $24/hr | - | 2026-12-27 | [View](https://veritahire.com/j/148760596) |
-| Healthcare Marketing Digital Strategy and Community Relations Intern | Homewell Care Services | Norcross, GA | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/148772594) |
-| Program Management Intern | American Sentinel University | Brighton or Novi, MI | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/148750933) |
-| Capital Markets Intern | American Sentinel University | Charlotte, NC | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/148750932) |
-| Summer Internship Program | PruittHealth | NORCROSS, GA | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/148333229) |
-| Summer Intern | Dycom | CO | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/148153043) |
-| New Product Development Engineering Intern | Littelfuse, Inc. | IL | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147918970) |
-| Shell Assessed Internship Program 2027 - United States | Shell | LA | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147916692) |
-| Marketing Intern 2027 (Product & Digital Marketing) | Rehlko (formerly Kohler Energy) | Milwaukee, WI | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147906212) |
-| Supply Chain, Purchasing & Procurement Intern 2027 | Rehlko (formerly Kohler Energy) | Sheboygan, WI | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147906210) |
-| Intern | Adolfson & Peterson Construction | Dallas, TX | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147904805) |
-| Risk Management Intern | Clune Construction Company | Chicago, IL | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147904467) |
-| Sustainability Internship | Strategic Materials | WV | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147904361) |
-| Jr. IT Support Specialist Intern | Centrak | FL | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147903111) |
-| Operations Intern | Agropur US | WI | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147902407) |
-| Whey Ingredients Technical Services Intern | Agropur US | MN | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147902410) |
-| 2027 Modeling, Analytics, & Simulation Sciences (MASS) Engineer Intern | Radiance Technologies | Beavercreek, OH | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147890115) |
-| Mechanical Engineer Intern | Radiance Technologies | Huntsville, AL | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147890102) |
-| Intern, Supply Chain | Endo | Hobart, NY | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147880441) |
-| Student Internship (Pre-ETS Candidates Only) | ServiceSource | VA | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147874551) |
-| Summer Intern - Commercial Strategy, London (Hybrid) | Trinity Life Sciences | KY | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147824769) |
-| Summer Intern, Insights - London, Hybrid | Trinity Life Sciences | KY | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147824768) |
-| Structural Engineering Intern / Houston, TX | IMEG | Dallas, TX | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147819862) |
-| Transportation Engineering Intern / Fort Lauderdale, FL | IMEG | Fort Lauderdale, FL | - | Internship | 2026-12-27 | [View](https://veritahire.com/j/147819858) |
-| Mechanical Engineering Spring/Fall Co-op 2027 (Wisconsin) | Rehlko (formerly Kohler Energy) | Milwaukee, WI | - | - | 2026-12-27 | [View](https://veritahire.com/j/147906206) |
-| Engineering Technician Co-op | Radiance Technologies | OH | - | - | 2026-12-27 | [View](https://veritahire.com/j/147890122) |
-| Summer 2027 Business Planning and Strategic Initiatives MBA Internship / Titleist | Acushnet Holdings Corp | Fairhaven, MA | $40/hr | Internship | 2026-12-26 | [View](https://veritahire.com/j/147384941) |
-| Fall 2027 Baking and Pastry and Culinary Arts Internship | Biltmore | NC | $18.00 hourly | Internship | 2026-12-26 | [View](https://veritahire.com/j/146988624) |
-| Intern, AI for Material Science | Futurewei Technologies, Inc. | CA | $18 to $59, | Internship | 2026-12-26 | [View](https://veritahire.com/j/146964600) |
-| Intern, Electrical Engineering (Thermal) | Invenergy | Chicago, IL | $22–$27/hr | Internship | 2026-12-26 | [View](https://veritahire.com/j/146777735) |
-| REGISTERED NURSE (Mott Childrens Hospital- Graduate Nurse Internship- 11W) | University of Michigan (incl. Michigan Medicine) | Ann Arbor, MI | $43.46–$67.40/hr | Internship | 2026-12-26 | [View](https://veritahire.com/j/146436749) |
-| 2027 Digital Product Management & Transformation Summer Intern | Amherst Pierpont Securities LLC | FL | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/147607090) |
-| 2027 Data & Analytics Summer Intern | Amherst Pierpont Securities LLC | NY | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/147607088) |
-| 2027 Digital Product Management Summer Intern | Amherst Pierpont Securities LLC | MA | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/147607075) |
-| Tax Analyst Co-Op | Cencora | Remote (PA) | - | Part-time | 2026-12-26 | [View](https://veritahire.com/j/147466758) |
-| Intern, Operational Maintenance Technician | Cencora | Roanoke, TX | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/147466639) |
-| Engineering Intern - MS Level | Viavi Solutions | Bothell, WA | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/147064036) |
-| Applied Heritage Internship (Summer 2027) | Biltmore | NC | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/146988423) |
-| Financial Planning & Analysis Intern I (Summer 2027) | Mclane Company, Inc. | Temple, TX | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/146626117) |
-| Corporate HR Intern I (Summer 2027) | Mclane Company, Inc. | Temple, TX | - | Internship | 2026-12-26 | [View](https://veritahire.com/j/146626125) |
-| Software Engineering Co-Op | Viavi Solutions | Bothell, WA | - | - | 2026-12-26 | [View](https://veritahire.com/j/147064023) |
-| Summer 2027 MD Internship- Human Genetics & Translational Research | Regeneron Pharmaceuticals | NY | $17.90-$50.90 per hour | Internship | 2026-12-25 | [View](https://veritahire.com/j/146383519) |
-| Technical Intern (Public Works) | City of Redding | Redding, CA | $35,152.00 - $44,865.60 Annually | Internship | 2026-12-25 | [View](https://veritahire.com/j/146249315) |
-| Recreation Intern - Seasonal | City of Clive, Iowa | Clive Harbach Center, IA | $18.00 - $24.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146236356) |
-| Parks and Recreation Intern | City of Rock Island | IL | $15.00 - $16.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146232789) |
-| Administrative Records Management Intern | City of Rock Island | IL | $15.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146232781) |
-| Administrative Intern II - Real Estate Development and Acquisitions | Hacla | Los Angeles, CA | $24.33 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146229240) |
-| Administrative Intern I | Hacla | Various Locations, CA | $19.67 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146229238) |
-| Administrative Intern II | Hacla | Various Locations, CA | $24.33 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146229239) |
-| THORPE UNDERGRADUATE INTERNSHIP - SPRING SEMESTER | Town of Chapel Hill, Nc | Chapel Hill, NC | $20.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146221568) |
-| TOWN MANAGER'S OFFICE GRADUATE SUMMER INTERNSHIP | Town of Chapel Hill, Nc | Chapel Hill, NC | $24.00 - $26.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146221569) |
-| Engineering Intern | City of Burnsville | City Hall Burnsville, MN | $21.40 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146220199) |
-| Civil Engineering Intern | City of Coon Rapids | Coon Rapids, MN | $17.00 - $19.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146216817) |
-| Internship: Elections | Ottawa County | West Olive, MI | $15.34 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213727) |
-| Utilities Accounting Specialist Intern | La Crosse Center | La Crosse, WI | $17.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213682) |
-| Police Intern | City of Dublin, Ohio USA | Dublin, OH | $15.00 - $17.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213579) |
-| Sustainability Intern IV | Cupertino Union School District | Cupertino, CA | $28.70 - $32.70 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146208129) |
-| PAID INTERNSHIP (ACTIVE LIVING & PARKS DEPARTMENT) | Cabarrus County North Carolina | Cabarrus County, NC | $15.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146206508) |
-| SOCIAL AND HUMAN SERVICES ASSISTANT INTERN (RCCC STUDENTS) | Cabarrus County North Carolina | Cabarrus County, NC | $15.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146206517) |
-| Administrative Intern (As-Needed) | City of Santa Monica | Santa Monica, CA | $25.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146201787) |
-| Career Readiness and Internship Coordinator (CS27-036) | Southern Illinois University Edwardsville | Edwardsville, IL | $47,000.00 - $50,000.00 Annually | Internship | 2026-12-25 | [View](https://veritahire.com/j/146180894) |
-| 2027 Summer Intern - MEP Project Management & Estimating Intern - Roanoke, VA | Branch Highways, Inc. | Roanoke, VA | $18/hr | Internship | 2026-12-25 | [View](https://veritahire.com/j/146178582) |
-| Student Employee - UCM PepsiCo Marketing Intern - Spring 2027 | University of Central Missouri | UCMO - Warrensburg, MO | $15.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146168801) |
-| Internship Coordinator | Southern Utah University | Cedar City, UT | $47,000.00 Annually | Internship | 2026-12-25 | [View](https://veritahire.com/j/146168458) |
-| Technology Solutions Intern | Hewlett Packard Enterprise (HPE) | Sunnyvale, CA | $35–$41/hr | Internship | 2026-12-25 | [View](https://veritahire.com/j/146168297) |
-| PT IT/Cybersecurity Intern *INTERNAL ONLY* *POOL POSITION* | Johnston Community College | Main Campus - Smithfield, NC | $15.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146157536) |
-| 2026 Summer Internship Program | Dynamic Aviation | Bridgewater, VA | $13.75 per hour | Internship | 2026-12-25 | [View](https://veritahire.com/j/146155989) |
-| Faculty Diversity Intern (FDIP) | Laney College | College of Alameda - Alameda, CA | $75.32 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146152984) |
-| Undergraduate Student Intern | Collier County Government | Naples, FL | $18.00 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146149977) |
-| Student - Treasury Services Intern | Utah Valley University | Orem, UT | $16.50 Hourly | Internship | 2026-12-25 | [View](https://veritahire.com/j/146149863) |
-| Undergraduate Intern - Capitol Reef, Natural Resources | Utah Valley University | Orem, UT | $16/hr | Internship | 2026-12-25 | [View](https://veritahire.com/j/146149868) |
-| Undergraduate Intern - Capitol Reef, Cultural Resources | Utah Valley University | Orem, UT | $16/hr | Internship | 2026-12-25 | [View](https://veritahire.com/j/146149866) |
-| Human Resources (HR) Intern - Summer 2027 | MacLean-Fogg (Metform) | Savanna, IL | $26 per hour | Internship | 2026-12-25 | [View](https://veritahire.com/j/146042135) |
-| Engineering Intern - Summer 2027 | MacLean-Fogg (Metform) | Buffalo, NY | $28 per hour | Internship | 2026-12-25 | [View](https://veritahire.com/j/146042138) |
-| Supply Chain Intern - Summer 2027 | MacLean-Fogg (Metform) | Plymouth, MI | $26 per hour | Internship | 2026-12-25 | [View](https://veritahire.com/j/146042130) |
-| Summer Undergraduate Research Internship | Endeavor Health Clinical Operations | IL | $17.35–$24.29/hr | Internship | 2026-12-25 | [View](https://veritahire.com/j/146025478) |
-| Outpatient Pharmacy Intern | Beth Israel Lahey Health | MA | $21/hr | Internship | 2026-12-25 | [View](https://veritahire.com/j/146013282) |
-| Bureau of Bridges - Civil Engineer Intern | City of New York (cityjobs.nyc.gov) | NY | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146417049) |
-| FDC Graduate Intern | City of New York (cityjobs.nyc.gov) | NY | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146417051) |
-| Tax Audit Intern | City of New York (cityjobs.nyc.gov) | NY | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146417055) |
-| Environmental Intern | Stafford County Government | Stafford County, VA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146240684) |
-| Finance Summer Internship Positions | Cummins | Columbus, IN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146232852) |
-| Accounting Summer Internship Positions | Cummins | Columbus, IN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146232849) |
-| AI and Automation Engineer Intern | Ericsson | Plano, TX | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146232833) |
-| Summer Intern | Harris County Toll Road Authority | Houston, TX | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146229264) |
-| Product Engineer Internship (University Placement Year 2027) | SEMTECH | TN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146226480) |
-| Test Engineer Internship (University Placement Year 2027) | SEMTECH | TN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146226479) |
-| Student Intern | Southern Nevada Health District | Las Vegas, NV | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146218252) |
-| Mayor Intern | La Crosse Center | La Crosse, WI | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213678) |
-| Judicial Law Student Intern | Contra Costa Superior Court | CA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213568) |
-| Marketing and Public Relations Intern | 4c Health #4dayworkweekemployer | IN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213368) |
-| New Vehicle Sales Intern | Transource, Inc. | NC | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213082) |
-| HR Intern | Transource, Inc. | NC | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146213081) |
-| Hofstetter Elementary School Student Teacher/Intern | Colville School District 115 | Colville, WA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146206538) |
-| Junior High School Student Teacher/Intern | Colville School District 115 | Colville, WA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146206540) |
-| Colville High School Student Teacher/Intern | Colville School District 115 | Colville, WA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146206531) |
-| Campus Security Student Intern | Central Wyoming College | Riverton, WY | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146206419) |
-| City of Fairfax High School Internship - Various Departments | City of Fairfax, Virginia | VA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146204592) |
-| City of Fairfax College Internship - Various Departments | City of Fairfax, Virginia | VA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146204572) |
-| Service Technician Intern | Lasseter Tractor Co., Inc. | GA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146202086) |
-| Therapist Intern Masters Level with Stipend! (25934) | Thrive Behavioral Health, LLC | MD | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146201231) |
-| VOLUNTEER/VENDOR/INTERN BACKGROUND SCREENING | University School of Nashville | TN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146199895) |
-| Intern | United Community Center | WI | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146188341) |
-| Internship | Lauren Concrete | TX | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146186964) |
-| Student Position - CBL Marketing Intern | Eastern University | St. Davids, PA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146157591) |
-| Student Position - Student Research Assistant / Intern | Eastern University | St. Davids, PA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146157612) |
-| Nurse Intern L, 6p-6a, PRN, Float Pool | Unity Health | AR | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146156682) |
-| Internship-Professional | Community Care of West Virginia | WV | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146137697) |
-| Intern | Josiah White's | IN | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146131484) |
-| Finance Intern | NCR Atleos | BELGRADE, MT | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146098025) |
-| Intern - Warehousing & Inventory Control | The Port of Virginia | VA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146036173) |
-| Intern - Operations | The Port of Virginia | VA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146036172) |
-| Intern - Reliability Engineering | The Port of Virginia | VA | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146036170) |
-| Internship Pharmacy Technician | Hire It People, Inc | Austin, TX | - | Internship | 2026-12-25 | [View](https://veritahire.com/j/146034310) |
 <!-- jobs:end -->
 
 ## Data and reuse
